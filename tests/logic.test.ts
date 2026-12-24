@@ -1,7 +1,9 @@
 import { describe, expect, test } from 'vitest'
 import { addDays, bump, dayTotal, dueCards, emptyDoc, learn, merge, review, stable, tallyKey, toDoc, today, type Doc } from '../src/doc'
 import { check, missing } from '../src/grade'
+import { missing as missingJa } from '../src/grade-ja'
 import { missing as missingZh } from '../src/grade-zh'
+import { romaji } from '../src/kana'
 import zh from '../src/content/zh/index'
 import { build, lessons } from '../src/lessons'
 import { nextLesson } from '../src/steps'
@@ -17,6 +19,32 @@ describe('채점', () => {
     expect(check('Hello', ['Can I get a latte?'])).toBe('wrong'); expect(check('  ', ['Yes'])).toBe('wrong')
   })
   test('빠진 단어 표시', () => expect(missing('Can I get latte', 'Can I get a latte?').filter(x => x.miss).map(x => x.text)).toEqual(['a']))
+})
+describe('일본어 채점', () => {
+  const py = new Map([['駅はどこですか？', ['駅[えき]|は{わ}|どこ|です|か？']], ['四百五十円です。', ['四[よん]百[ひゃく]五[ご]十[じゅう]円[えん]|です。']], ['お水をください', ['お水[みず]|を|ください']], ['九時半に会いましょう。', ['九[く]時半[じはん]|に|会[あ]いましょう。']], ['大きいのはありますか？', ['大[おお]きい|の|は{わ}|あります|か？']], ['はい、いいですね。', ['はい、|いい|です|ね。']]])
+  const grade = (a: string, b: string, spoken = false) => check(a, [b], spoken, 'ja', py)
+  test('한자, 가나, 가타카나, 숫자 표기를 가리지 않는다', () => {
+    for (const a of ['駅はどこですか', 'えきはどこですか？', '駅は、どこですか。', '駅はドコですか']) expect(grade(a, '駅はどこですか？'), a).toBe('right')
+    for (const a of ['450円です', '四百五十円です', 'よんひゃくごじゅうえんです']) expect(grade(a, '四百五十円です。'), a).toBe('right')
+    for (const a of ['お水を下さい', 'おみずをください']) expect(grade(a, 'お水をください'), a).toBe('right')
+    for (const a of ['9時半に会いましょう', '9:30に会いましょう', '九時30分に会いましょう']) expect(grade(a, '九時半に会いましょう。'), a).toBe('right')
+    expect(grade('いいです', 'はい、いいですね。')).toBe('right')
+  })
+  test('로마자로 답할 수 있다', () => {
+    for (const a of ['eki wa doko desu ka', 'Eki ha doko desuka?', 'ekiwadokodesuka']) expect(grade(a, '駅はどこですか？'), a).toBe('right')
+    for (const a of ['ōkii no wa arimasu ka', 'ookii no wa arimasu ka', 'okii no ha arimasuka']) expect(grade(a, '大きいのはありますか？'), a).toBe('right')
+    expect(grade('omizu wo kudasai', 'お水をください')).toBe('right')
+    expect(grade('mizu', '駅はどこですか？')).toBe('wrong')
+  })
+  test('다른 말은 틀렸거나 비슷하다고 알려 준다', () => {
+    expect(grade('銀行はどこですか', '駅はどこですか？')).not.toBe('right')
+    expect(grade('駅がどこですか', '駅はどこですか？')).toBe('close')
+    expect(grade('ありがとう', '駅はどこですか？')).toBe('wrong')
+    expect(missingJa('大きいのがありますか', '大きいのはありますか？', py).filter(x => x.miss).map(x => x.text)).toEqual(['は'])
+  })
+  test('로마자 표기', () => {
+    for (const [k, r] of [['がっこう', 'gakkō'], ['おも/う', 'omou'], ['い/って', 'itte'], ['ビール', 'bīru'], ['しんゆう', "shin'yū"], ['こんにち/わ', 'konnichiwa'], ['チェック', 'chekku'], ['パーティー', 'pātī'], ['まっちゃ', 'matcha'], ['きょう', 'kyō'], ['ファイル', 'fairu']]) expect(romaji(k)).toBe(r)
+  })
 })
 describe('중국어 채점', () => {
   const py = new Map([['我要一杯拿铁', 'wǒ yào yì bēi ná tiě'.split(' ')], ['我去旅行。', 'wǒ qù lǚ xíng'.split(' ')]])
@@ -34,7 +62,8 @@ describe('중국어 채점', () => {
 test('두 과정의 학습 시간과 시작 위치는 따로 센다', () => {
   let d = bump(emptyDoc(), tallyKey('pc', 'en'), t => { t.s = 60 }, '2026-12-24')
   d = bump(d, tallyKey('pc', 'zh'), t => { t.s = 90 }, '2026-12-24')
-  expect([dayTotal(d, '2026-12-24').s, dayTotal(d, '2026-12-24', 'zh').s]).toEqual([60, 90])
+  d = bump(d, tallyKey('pc', 'ja'), t => { t.s = 30 }, '2026-12-24')
+  expect([dayTotal(d, '2026-12-24').s, dayTotal(d, '2026-12-24', 'zh').s, dayTotal(d, '2026-12-24', 'ja').s]).toEqual([60, 90, 30])
   const china = build(zh, 'zh').lessons
   d.settings.start = 'w3d1'; d.settings.startZh = 'z5d1'; d = toDoc(JSON.parse(JSON.stringify(d)))!
   expect([nextLesson(d, lessons)!.id, nextLesson(d, china)!.id]).toEqual(['w3d1', 'z5d1'])

@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { fetchClip } from './audio'
 import { clipsOf } from './course'
-import { today } from './doc'
+import { today, type Yomi } from './doc'
 import { lang } from './lang'
 import { lessons } from './lessons'
 import { nextLesson } from './steps'
@@ -44,15 +44,17 @@ export function Settings() {
       <p className="hint">목표를 채우면 알려 드려요. 더 하거나 덜 해도 괜찮고, 하던 자리는 항상 저장됩니다.</p>
       <Pick label="음성 속도" value={settings.slow} options={[[false, '보통'], [true, '천천히']]} onChange={slow => setSettings({ slow })} />
       {lang === 'zh' && <Pick label="병음 표시" value={!settings.noPinyin} options={[[true, '보기'], [false, '숨기기']]} onChange={show => setSettings({ noPinyin: !show })} />}
+      {lang === 'ja' && <Pick label="읽기 표시" value={settings.yomi} options={[[undefined, '후리가나'], ['romaji', '로마자'], ['none', '숨기기']] as [Yomi | undefined, string][]} onChange={yomi => setSettings({ yomi })} />}
       <button type="button" onClick={() => go('/placement')}>시작 위치 다시 찾기</button></section>
     <section><h2>기록과 저장</h2>
-      <div className="row"><button type="button" onClick={() => download(true)}>다음 4주 음원 받기</button><button type="button" onClick={() => download(false)}>전체 받기 (약 {lang === 'zh' ? 83 : 70}MB)</button></div>
+      <div className="row"><button type="button" onClick={() => download(true)}>다음 4주 음원 받기</button><button type="button" onClick={() => download(false)}>전체 받기 (약 {{ en: 70, zh: 83, ja: 85 }[lang]}MB)</button></div>
       <p className="hint" role="status">{down || '미리 받아 두면 인터넷 없이도 듣고 데이터를 아낄 수 있어요. 한 번 들은 소리는 저절로 저장됩니다.'}</p>
       <div className="row"><button type="button" onClick={save}>기록 내보내기</button><button type="button" onClick={() => file.current?.click()}>기록 불러오기</button>
         <input ref={file} type="file" accept="application/json,.json" hidden onChange={e => { void restore(e.target.files?.[0]); e.target.value = '' }} /></div>
-      <p className="hint">기록 파일에는 영어와 중국어 기록이 함께 들어갑니다. 직접 쓴 답변과 음성은 저장하거나 전송하지 않으므로 들어 있지 않습니다.</p>
-      <button type="button" className="danger" onClick={() => { if (confirm('영어와 중국어 학습 기록을 모두 지울까요? 계정에 연결했다면 다른 기기의 기록도 함께 지워지며 되돌릴 수 없습니다.')) { resetAll(); void sync(); setNote('기록을 초기화했습니다.') } }}>전체 초기화</button>
+      <p className="hint">기록 파일에는 영어, 중국어, 일본어 기록이 함께 들어갑니다. 직접 쓴 답변과 음성은 저장하거나 전송하지 않으므로 들어 있지 않습니다.</p>
+      <button type="button" className="danger" onClick={() => { if (confirm('영어, 중국어, 일본어 학습 기록을 모두 지울까요? 계정에 연결했다면 다른 기기의 기록도 함께 지워지며 되돌릴 수 없습니다.')) { resetAll(); void sync(); setNote('기록을 초기화했습니다.') } }}>전체 초기화</button>
       <p role="status">{note}</p></section>
+    {lang === 'ja' && <p className="hint">일본어 음성: VOICEVOX Nemo</p>}
   </>
 }
 function Pick<T>({ label, value, options, onChange }: { label: string; value: T; options: [T, string][]; onChange: (v: T) => void }) {

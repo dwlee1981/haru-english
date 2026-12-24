@@ -12,6 +12,8 @@
     "audio": "node scripts/make-audio.mjs",
     "pinyin": "node scripts/make-pinyin.mjs",
     "audio:zh": "python scripts/make-audio-zh.py",
+    "yomi": "python scripts/make-yomi.py",
+    "audio:ja": "python scripts/make-audio-ja.py",
     "deploy": "npm test && npm run build && wrangler deploy"
   },
   "keywords": [],

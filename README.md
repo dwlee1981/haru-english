@@ -1,13 +1,14 @@
-# 하루 영어 · 하루 중국어
+# 하루 영어 · 하루 중국어 · 하루 일본어
 
-한국어 사용자를 위한 생활 영어·중국어 학습 웹앱입니다. 화면 위의 버튼으로 두 과정을 오갑니다. 휴대폰과 PC 브라우저에서 같은 화면을 쓰고, 홈 화면에 설치할 수 있습니다.
+한국어 사용자를 위한 생활 영어·중국어·일본어 학습 웹앱입니다. 화면 위의 버튼으로 세 과정을 오갑니다. 휴대폰과 PC 브라우저에서 같은 화면을 쓰고, 홈 화면에 설치할 수 있습니다.
 
 - 52주 과정. 생활 영어(1~8주), 업무 영어(9~16주), 여행과 관계, 설명과 요약, 의견과 협상, 종합 프로젝트(49~52주)
 - 과정마다 수업 364개, 표현 936개, 문장마다 음원
 - 중국어는 간체자와 병음을 함께 보여 주고, 한자나 병음 어느 쪽으로 답해도 됩니다. 성조와 발음은 과정 탭의 발음 길잡이에서 익힙니다
+- 일본어는 한자 위에 후리가나(또는 로마자)를 붙여 보여 주고, 한자·가나·로마자 어느 쪽으로 답해도 됩니다. 과정 탭에 소리가 나는 가나 표가 있습니다
 - 듣기 → 새 표현 → 단어 바꿔 말하기 → 역할극 → (읽기) → 실전 과제
 - 배운 표현은 1·3·7·14·30·60일 간격으로 복습
-- 로그인 없이 사용 가능. 로그인하면 기기 간 기록이 자동으로 합쳐짐. 두 과정의 진도와 복습은 따로 셈
+- 로그인 없이 사용 가능. 로그인하면 기기 간 기록이 자동으로 합쳐짐. 세 과정의 진도와 복습은 따로 셈
 
 ## 실행
 
@@ -24,6 +25,7 @@ npm run dev
 | `npm run e2e` | Edge로 전체 흐름 시험(모의 서버 사용). Chrome은 `E2E_BROWSER=chrome` |
 | `npm run fonts` | 화면과 수업에 쓰인 글자만 담아 글꼴 다시 만들기 |
 | `npm run pinyin` | 중국어 수업의 병음 다시 만들기 |
+| `npm run yomi` | 일본어 수업의 읽기 다시 만들기 |
 | `npm run build` | 타입 검사 후 `dist` 생성 |
 | `npm run deploy` | 시험, 빌드, Cloudflare 배포 |
 
@@ -53,7 +55,7 @@ npm run deploy
 
 ## 수업 고치기
 
-영어는 `src/content/w1.txt`~`w52.txt`, 중국어는 `src/content/zh/w1.txt`~`w52.txt`에 주차별 수업이 들어 있습니다. 두 과정의 형식은 같습니다. 줄 첫 글자가 종류를 뜻합니다.
+영어는 `src/content/w1.txt`~`w52.txt`, 중국어는 `src/content/zh`, 일본어는 `src/content/ja` 폴더의 같은 이름 파일에 주차별 수업이 들어 있습니다. 세 과정의 형식은 같습니다. 줄 첫 글자가 종류를 뜻합니다.
 
 | 표시 | 내용 |
 |---|---|
@@ -90,6 +92,21 @@ KOKORO_ZH_DIR=../kokoro-multi-lang-v1_1 npm run audio:zh
 만든 뒤 [check-audio-zh.py](scripts/check-audio-zh.py)를 `fix`로 실행하면 짧은 말 첫머리의 군소리를 잘라 냅니다. `fix` 없이 실행하면 음성 인식 결과가 다른 음원을 적습니다.
 
 중국어 음성은 [Kokoro-82M v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh)(Apache-2.0)의 zf_001, zm_009로 만들었습니다. 병음은 pinyin-pro(MIT)로 만든 뒤 틀린 곳을 바로잡았습니다.
+
+### 일본어 수업을 고쳤을 때
+
+1. 읽기를 다시 만듭니다. `pip install pyopenjtalk-plus` 뒤 `npm run yomi`. 틀린 읽기는 [make-yomi.py](scripts/make-yomi.py)의 `FIX`에 더합니다.
+2. `npm run fonts`를 실행합니다. 한자와 가나는 기기의 일본어 글꼴로 보이므로 담지 않습니다.
+3. 음원을 만듭니다. [VOICEVOX CORE](https://github.com/VOICEVOX/voicevox_core) 0.17의 파이썬 패키지, ONNX Runtime, Nemo 음성 모델 `n0.vvm`이 필요합니다.
+
+```sh
+pip install lameenc numpy pyopenjtalk-plus
+VOICEVOX_DIR=../voicevox npm run audio:ja
+```
+
+양이 많으면 `python scripts/make-audio-ja.py 0/4`부터 `3/4`까지 함께 실행합니다. 엔진이 잘못 읽는 문장은 [speak-ja.json](scripts/speak-ja.json)에 읽힐 글을 적습니다. [check-audio-ja.py](scripts/check-audio-ja.py)는 음성 인식 결과가 수업의 읽기와 다른 음원을 적습니다.
+
+일본어 음성은 **VOICEVOX Nemo**의 여성 1, 남성 2로 만들었습니다. 음원을 다시 쓸 때는 'VOICEVOX Nemo'를 표기하고 [이용 규약](https://voicevox.hiroshiba.jp/nemo/term/)을 따라야 합니다. 기계 학습에는 쓸 수 없습니다.
 
 영어 음성은 [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)(Apache-2.0)으로 만들었습니다. 글꼴은 Jua, Gowun Dodum, Nunito, M PLUS Rounded 1c(병음)이며 라이선스(OFL)는 `src/fonts`에 있습니다.
 

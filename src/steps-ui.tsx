@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { canListen, listen, play, stop } from './audio'
-import { missionClip, voiceOf, type Lesson, type Line, type Phrase } from './course'
+import { tileOf, missionClip, voiceOf, type Lesson, type Line, type Phrase } from './course'
 import type { Input, Result } from './doc'
+import { bitsOf } from './kana'
 import { course, lang } from './lang'
+import { pinyin } from './lessons'
 import { check, missing, words, type Verdict } from './grade'
 import { setSettings, tally, useDoc } from './store'
 import { Choice, Face, Icon, Next, Note, Say, Sound } from './ui'
@@ -95,9 +97,9 @@ export function Learn({ phrase, onDone }: { phrase: Phrase; onDone: () => void }
 }
 function Tiles({ phrase, onDone }: { phrase: Phrase; onDone: () => void }) {
   const pieces = useMemo(() => {
-    // 중국어는 글자가 아니라 단어 단위로 놓는다. at은 문장 안의 위치로, 병음을 찾는 데 쓴다.
+    // 중국어와 일본어는 글자가 아니라 단어 단위로 놓는다. at은 문장 안의 위치로, 읽기를 찾는 데 쓴다.
     let end = 0
-    const parts = phrase.words.map(w => { const at = phrase.en.indexOf(w, end); end = at + w.length; return { text: w.replace(/[.,!?，。？！：“”]/g, ''), at } }).filter(w => w.text)
+    const parts = phrase.words.map(w => { const at = phrase.en.indexOf(w, end), text = tileOf(w); end = at + w.length; return { text, at: at + w.indexOf(text) } }).filter(w => w.text)
     const all = parts.map(w => w.text)
     const order = all.map((text, i) => ({ text, i }))
     for (let n = 0; n < 8; n++) {
@@ -107,7 +109,7 @@ function Tiles({ phrase, onDone }: { phrase: Phrase; onDone: () => void }) {
     return { all, order, parts }
   }, [phrase])
   const [used, setUsed] = useState<number[]>([]), [wrong, setWrong] = useState(false)
-  const Piece = ({ i }: { i: number }) => { const { text, at } = pieces.parts[i]; return lang === 'zh' ? <Say text={phrase.en} from={at} to={at + text.length} /> : <>{text}</> }
+  const Piece = ({ i }: { i: number }) => { const { text, at } = pieces.parts[i]; return lang !== 'en' ? <Say text={phrase.en} from={at} to={at + text.length} /> : <>{text}</> }
   const full = used.length === pieces.all.length
   const right = full && used.every((u, k) => pieces.all[u] === pieces.all[k])
   useEffect(() => { if (full) { setWrong(!right); if (right) void play('m', phrase.en) } }, [full, right])
@@ -123,6 +125,8 @@ function Tiles({ phrase, onDone }: { phrase: Phrase; onDone: () => void }) {
   </>
 }
 
+/** 일본어 힌트로 보일 첫 단어의 길이 */
+const headOf = (text: string) => { const w = bitsOf(pinyin.get(text)?.[0] ?? text), len = (n: number) => w.slice(0, n).flat().reduce((n, b) => n + b.t.length, 0); return len(1) > 1 || w.length < 3 ? len(1) : len(2) }
 // ── 떠올리기: 한국어 상황만 보고 배우는 말로 답한다 ─────────────
 const modes: [Input, string][] = [['type', '쓰기'], ['speak', '말하기'], ['think', '혼자 말하기']]
 export function Recall({ phrase, swap, title, onDone }: { phrase: Phrase; swap: boolean; title: string; onDone: (r: Result) => void }) {
@@ -131,7 +135,7 @@ export function Recall({ phrase, swap, title, onDone }: { phrase: Phrase; swap: 
   return <>
     <h2>{title}</h2>
     <p className="cue"><Note text={cue} /></p>
-    {hint && <p className="hint">첫머리: <b lang={course.html}>{lang === 'zh' ? <Say text={target} to={2} /> : target.split(' ').slice(0, 2).join(' ')} …</b></p>}
+    {hint && <p className="hint">첫머리: <b lang={course.html}>{lang === 'zh' ? <Say text={target} to={2} /> : lang === 'ja' ? <Say text={target} to={headOf(target)} /> : target.split(' ').slice(0, 2).join(' ')} …</b></p>}
     <Answer targets={swap ? [target] : [target, ...phrase.alts]} voice={swap ? 'f' : 'm'} hint={hint} onHint={() => setHint(true)}
       note={swap ? <>바탕 표현: <span lang={course.html}><Say text={phrase.en} /></span></> : <Note text={phrase.note} />}
       onDone={(v, input) => {
@@ -156,7 +160,7 @@ function Answer({ targets, voice, hint, onHint, note, onDone }: {
       {text && <p className="mine"><small>내 답</small><span lang={course.html}>{text}</span></p>}
       <div className={'card result ' + verdict}>
         <p role="status">{verdict === 'right' ? '맞았어요!' : verdict === 'wrong' ? '이렇게 말해요' : verdict === 'close' ? '거의 비슷해요. 표시한 부분을 비교해 보세요' : '예시와 비교해 보세요'}</p>
-        <p className="phrase" lang={course.html}>{lang === 'zh' ? <Marked target={target} answer={text && verdict !== 'right' ? text : ''} /> : (text && verdict !== 'right' ? missing(text, target) : [{ text: target, miss: false }]).map((w, i) => <span key={i}>{w.miss ? <u>{w.text}</u> : w.text} </span>)}</p>
+        <p className="phrase" lang={course.html}>{lang !== 'en' ? <Marked target={target} answer={text && verdict !== 'right' ? text : ''} /> : (text && verdict !== 'right' ? missing(text, target) : [{ text: target, miss: false }]).map((w, i) => <span key={i}>{w.miss ? <u>{w.text}</u> : w.text} </span>)}</p>
         <Sound voice={voice} text={target} auto label="정답 듣기" />
       </div>
       <p className="note">{note}</p>
@@ -170,7 +174,7 @@ function Answer({ targets, voice, hint, onHint, note, onDone }: {
     <div className="segment" role="group" aria-label="답하는 방법">{modes.filter(([m]) => m !== 'speak' || canListen).map(([m, label]) =>
       <button key={m} type="button" aria-pressed={mode === m} onClick={() => choose(m)}>{label}</button>)}</div>
     {mode === 'type' && <form onSubmit={e => { e.preventDefault(); if (words(text).length) setVerdict(check(text, targets)) }}>
-      <input className="field" lang={course.html} autoFocus aria-label={course.name + '로 쓰기'} placeholder={lang === 'zh' ? '한자나 병음으로 써 보세요' : '영어로 써 보세요'} value={text} onChange={e => setText(e.target.value)} autoCapitalize="sentences" autoComplete="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" />
+      <input className="field" lang={course.html} autoFocus aria-label={course.name + '로 쓰기'} placeholder={{ en: '영어로 써 보세요', zh: '한자나 병음으로 써 보세요', ja: '일본어나 로마자로 써 보세요' }[lang]} value={text} onChange={e => setText(e.target.value)} autoCapitalize="sentences" autoComplete="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" />
       <div className="dock"><button className="primary" disabled={!words(text).length}>확인</button></div>
     </form>}
     {mode === 'speak' && <Speak text={text} setText={setText} onDone={() => setVerdict(check(text, targets, true))} />}
@@ -180,7 +184,7 @@ function Answer({ targets, voice, hint, onHint, note, onDone }: {
   </>
 }
 
-/** 중국어 정답. 답안과 다른 글자에 밑줄을 긋는다. */
+/** 중국어·일본어 정답. 답안과 다른 글자에 밑줄을 긋는다. */
 function Marked({ target, answer }: { target: string; answer: string }) {
   let at = 0
   return <>{(answer ? missing(answer, target) : [{ text: target, miss: false }]).map((w, i) => {

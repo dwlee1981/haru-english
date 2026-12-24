@@ -62,7 +62,7 @@ export async function play(voice: Voice, text: string, slow = false): Promise<Pl
 }
 // 음원을 받을 수 없을 때는 기기에 내장된 음성을 쓴다
 function speak(text: string, slow: boolean): Promise<Played> {
-  const native = lang === 'zh' ? /^(zh|cmn)/ : /^en/
+  const native = { en: /^en/, zh: /^(zh|cmn)/, ja: /^ja/ }[lang]
   if (!('speechSynthesis' in window) || !speechSynthesis.getVoices().some(v => native.test(v.lang))) return Promise.resolve('error')
   return new Promise(resolve => {
     finish = resolve

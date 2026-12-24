@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { play, stop } from './audio'
 import { hanOf, type Quiz, type Voice } from './course'
+import { bitsOf, romaji, sound } from './kana'
 import { course, lang } from './lang'
 import { pinyin } from './lessons'
 import { useDoc } from './store'
@@ -23,7 +24,9 @@ export const Face = ({ who, talk = false, on = false }: { who: 'A' | 'B'; talk?:
 </svg>
 
 /** 배우는 언어의 문장. 중국어는 글자마다 병음을 얹고, 문장부호는 앞 글자와 떨어지지 않게 묶는다. from~to로 일부만 보일 수 있다. */
-export function Say({ text, from = 0, to = text.length }: { text: string; from?: number; to?: number }) {
+type Part = { text: string; from?: number; to?: number }
+export const Say = (p: Part) => lang === 'ja' ? <SayJa {...p} /> : <SayZh {...p} />
+function SayZh({ text, from = 0, to = text.length }: Part) {
   const py = pinyin.get(text)
   if (!py) return <>{text.slice(from, to)}</>
   const out: { c: string; tail: string; py?: string }[] = []
@@ -38,9 +41,36 @@ export function Say({ text, from = 0, to = text.length }: { text: string; from?:
   })
   return <>{out.map((x, i) => x.py ? <span key={i} className="han"><ruby>{x.c}<rt aria-hidden="true">{x.py}</rt></ruby>{x.tail}</span> : <span key={i}>{x.c + x.tail}</span>)}</>
 }
-/** 한국어 설명 속의 한자를 중국어 글꼴로 보인다 */
+/** 일본어 문장. 설정에 따라 한자 위에 후리가나를, 또는 단어 위에 로마자를 얹는다. */
+function SayJa({ text, from = 0, to = text.length }: Part) {
+  const { settings } = useDoc(), line = pinyin.get(text)?.[0]
+  if (!line || settings.yomi === 'none') return <>{text.slice(from, to)}</>
+  const out: { t: string; tail: string; r?: string }[] = []
+  const push = (t: string, r?: string) => {
+    const body = t.replace(/[。、？！」』）…]+$/, ''), tail = t.slice(body.length), last = out.at(-1)
+    if (!body && last) last.tail += tail
+    else if (!r && last && !last.r && !last.tail) { last.t += body; last.tail = tail }
+    else out.push({ t: body, tail, r })
+  }
+  let at = 0
+  for (const word of bitsOf(line)) {
+    // 원문과 자리를 맞춰 from~to에 걸친 부분만 남긴다
+    const bits = word.flatMap(b => {
+      const start = at, end = at += b.t.length
+      if (end <= from || start >= to) return []
+      return [b.y ? b : { ...b, t: b.t.slice(Math.max(0, from - start), to - start) }]
+    })
+    if (!bits.length) continue
+    if (settings.yomi === 'romaji') {
+      const t = bits.map(b => b.t).join(''), r = romaji(sound(bits)).replace(/[^a-zāīūēō'\- ]/gi, '')
+      push(t, /[ぁ-ヺ一-鿿々〇]/.test(t) ? r : undefined)
+    } else for (const b of bits) push(b.t, b.y)
+  }
+  return <>{out.map((x, i) => x.r ? <span key={i} className="han"><ruby>{x.t}<rt aria-hidden="true">{x.r}</rt></ruby>{x.tail}</span> : <span key={i}>{x.t + x.tail}</span>)}</>
+}
+/** 한국어 설명 속의 한자와 가나를 배우는 말의 글꼴로 보인다 */
 export const Note = ({ text }: { text: string }) => lang === 'en' ? <>{text}</>
-  : <>{text.split(/([\u4e00-\u9fff]+)/).map((s, i) => i % 2 ? <span key={i} lang="zh-CN">{s}</span> : s)}</>
+  : <>{text.split(lang === 'ja' ? /([\u3040-\u30ff\u4e00-\u9fff々〇]+)/ : /([\u4e00-\u9fff]+)/).map((s, i) => i % 2 ? <span key={i} lang={course.html}>{s}</span> : s)}</>
 
 export function Sound({ voice, text, label = '듣기', auto = false, big = false }: { voice: Voice; text: string; label?: string; auto?: boolean; big?: boolean }) {
   const { settings } = useDoc()

@@ -13,10 +13,10 @@ export function build({ files, outline, pinyin }: Source, lang: Lang) {
     lessonById: new Map(lessons.map(l => [l.id, l])),
     phraseById: new Map<string, Phrase>(lessons.flatMap(l => l.phrases.map(p => [p.id, p] as const))),
     plan: outline ? outline.map((r, i) => ({ week: i + 1, unit: r[1], goal: r[2], output: r[4] })) : weeks.map(w => ({ week: w.week, unit: w.unit, goal: w.title, output: w.about })),
-    /** 문장 → 한자마다의 병음. 영어 과정에서는 비어 있다. */
-    pinyin: new Map(pinyin ? textsOf(lessons).map((t, i) => [t, (lines[i] ?? '').split(' ')] as const) : [])
+    /** 문장 → 한자마다의 병음. 일본어는 읽기를 적은 문장 하나가 들어 있고(kana.ts), 영어 과정에서는 비어 있다. */
+    pinyin: new Map(pinyin ? textsOf(lessons).map((t, i) => [t, lang === 'ja' ? [lines[i] ?? ''] : (lines[i] ?? '').split(' ')] as const) : [])
   }
 }
 // 배우는 과정의 본문만 내려받는다
-const source: Source = lang === 'zh' ? (await import('./content/zh/index')).default : (await import('./content/en')).default
+const source: Source = lang === 'zh' ? (await import('./content/zh/index')).default : lang === 'ja' ? (await import('./content/ja/index')).default : (await import('./content/en')).default
 export const { weeks, lessons, lessonById, phraseById, plan, pinyin } = build(source, lang)

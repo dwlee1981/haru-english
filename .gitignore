@@ -7,3 +7,5 @@ dist/
 # 개인 작업 문서
 *.xlsx
 AGENTS.md
+__pycache__/
+*.tsbuildinfo

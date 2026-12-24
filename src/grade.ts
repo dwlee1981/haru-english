@@ -1,4 +1,5 @@
 import { lang } from './lang'
+import * as ja from './grade-ja'
 import * as zh from './grade-zh'
 import { pinyin } from './lessons'
 
@@ -10,6 +11,7 @@ const numbers: Record<string, string> = {
 const optional = new Set(['please', 'sorry', 'oh', 'um', 'uh', 'yes', 'okay', 'ok', 'well'])
 
 export function words(text: string, course = lang): string[] {
+  if (course === 'ja') return ja.words(text)
   if (course === 'zh') return zh.isPinyin(text) ? [text] : zh.words(text)
   const all = text.toLowerCase().normalize('NFKC').replace(/[’‘`´]/g, "'")
     .replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not')
@@ -20,7 +22,7 @@ export function words(text: string, course = lang): string[] {
   return core.length ? core : all
 }
 
-function lcs(a: string[], b: string[]) {
+export function lcs(a: string[], b: string[]) {
   const t = Array.from({ length: a.length + 1 }, () => new Array<number>(b.length + 1).fill(0))
   for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--)
     t[i][j] = a[i] === b[j] ? t[i + 1][j + 1] + 1 : Math.max(t[i + 1][j], t[i][j + 1])
@@ -35,6 +37,7 @@ export type Verdict = 'right' | 'close' | 'wrong'
 /** 말하기는 음성 인식 오차를 고려해 기준을 낮춘다. close는 학습자가 직접 판단한다. */
 export function check(answer: string, targets: string[], spoken = false, course = lang, spelling = pinyin): Verdict {
   if (!words(answer, course).length) return 'wrong'
+  if (course === 'ja') return ja.check(answer, targets, spoken, spelling)
   const typed = course === 'zh' && zh.isPinyin(answer) ? zh.plain(answer) : ''
   const best = Math.max(...targets.map(t => {
     if (!typed) return similarity(answer, t, course)
@@ -49,6 +52,7 @@ export function check(answer: string, targets: string[], spoken = false, course 
 /** 정답 문장에서 답안에 빠졌거나 다르게 쓴 단어를 표시한다. */
 export function missing(answer: string, target: string): { text: string; miss: boolean }[] {
   if (lang === 'zh') return zh.missing(answer, target)
+  if (lang === 'ja') return ja.missing(answer, target, pinyin)
   const have = words(answer)
   let from = 0
   return target.split(' ').map(text => {

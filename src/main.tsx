@@ -14,6 +14,7 @@ import { startSync, useSync } from './sync'
 import { Face, Icon, minutes, Say, Sound } from './ui'
 import './style.css'
 
+const guide = lang === 'ja' ? '글자와 발음 길잡이' : '발음 길잡이'
 const usePath = () => useSyncExternalStore(f => { addEventListener('hashchange', f); return () => removeEventListener('hashchange', f) }, () => location.hash.replace(/^#/, '') || '/')
 
 function App() {
@@ -27,17 +28,17 @@ function App() {
   if (page === 'placement') return <Placement />
   const tabs = [['/', 'today', '오늘'], ['/course', 'course', '과정'], ['/review', 'review', '복습'], ['/growth', 'growth', '성장']] as const
   return <div className="shell">
-    <header className="top"><div className="switch" role="group" aria-label="과정 바꾸기">{brands.map(b => <button key={b.id} type="button" aria-pressed={b.id === lang} onClick={() => b.id === lang ? go('/') : switchTo(b.id)}>{b.brand}</button>)}</div>
+    <header className="top"><div className="switch" role="group" aria-label="과정 바꾸기">{brands.map(b => <button key={b.id} type="button" aria-label={b.brand} aria-pressed={b.id === lang} onClick={() => b.id === lang ? go('/') : switchTo(b.id)}><span>하루 </span>{b.brand.slice(3)}</button>)}</div>
       <nav aria-label="주 메뉴">{tabs.map(([to, icon, name]) => <a key={to} href={'#' + to} aria-current={'/' + (page ?? '') === to ? 'page' : undefined}><Icon name={icon} /><span>{name}</span></a>)}</nav>
       <a className="round plain" href="#/settings" aria-label="설정" aria-current={page === 'settings' ? 'page' : undefined}><Icon name="gear" /></a></header>
-    <main className="page">{<SaveNotice />}{page === 'course' ? <Course /> : page === 'review' ? <Review /> : page === 'growth' ? <Growth /> : page === 'settings' ? <Settings /> : page === 'sounds' && lang === 'zh' ? <Sounds /> : <Today />}</main>
+    <main className="page">{<SaveNotice />}{page === 'course' ? <Course /> : page === 'review' ? <Review /> : page === 'growth' ? <Growth /> : page === 'settings' ? <Settings /> : page === 'sounds' && lang !== 'en' ? <Sounds /> : <Today />}</main>
   </div>
 }
 const SaveNotice = () => useSaveError() ? <p role="alert" className="alert">이 브라우저에 기록을 저장할 수 없습니다. 사생활 보호 모드를 끄거나 저장 공간을 확인해 주세요. 학습은 할 수 있지만 닫으면 기록이 사라집니다.</p> : null
 
 /** 두 친구가 그 수업의 한마디를 나누는 그림 */
 function Art({ lesson }: { lesson?: Lesson }) {
-  const line = lesson?.lines.flatMap(l => l.en.split(/(?<=[.!?]) |(?<=[。？！])/).filter(en => en.length > (lang === 'zh' ? 2 : 4)).map(en => ({ who: l.who, en })))
+  const line = lesson?.lines.flatMap(l => l.en.split(/(?<=[.!?]) |(?<=[。？！])(?!」)/).filter(en => en.length > (lang === 'en' ? 4 : 2)).map(en => ({ who: l.who, en })))
     .reduce((a, b) => b.en.length < a.en.length ? b : a) ?? { who: 'A' as const, en: course.hello }
   return <div className="art" aria-hidden="true"><span className={'say ' + line.who.toLowerCase()} lang={course.html}>{line.en}</span><Face who="A" talk={line.who === 'A'} /><Face who="B" talk={line.who === 'B'} /></div>
 }
@@ -53,7 +54,7 @@ function Today() {
     <p>듣고, 떠올리고, 직접 말해 봅니다. 배운 표현은 잊을 즈음 다시 물어볼게요.</p>
     <div className="choices"><button type="button" className="primary" onClick={() => { unlock(); setSettings({ [course.start]: course.first }); go('/learn/' + course.first) }}>처음부터 시작하기</button>
       <button type="button" onClick={() => go('/placement')}>내 수준에 맞춰 시작하기 (1~7분)</button></div>
-    {lang === 'zh' && <p className="hint">성조와 병음이 처음이라면 <a href="#/sounds">발음 길잡이</a>를 먼저 들어 보세요.</p>}
+    {lang !== 'en' && <p className="hint">{lang === 'zh' ? '성조와 병음이' : '히라가나가'} 처음이라면 <a href="#/sounds">{guide}</a>를 먼저 들어 보세요.</p>}
     <p className="hint">이미 계정이 있다면 <a href="#/settings">설정에서 로그인</a>하세요.</p>
   </div>
   const count = Math.min(due, reviewCap(doc.settings.goal))
@@ -89,7 +90,7 @@ function Course() {
   const doc = useDoc(), current = nextLesson(doc, lessons), here = useRef<HTMLDetailsElement>(null)
   const units = [...new Set(weeks.map(w => w.unit))]
   return <><h1>52주 과정</h1><p>{weeks.length < plan.length && `1~${weeks.length}주 수업을 바로 할 수 있어요. `}순서와 상관없이 골라도 됩니다.</p>
-    {lang === 'zh' && <p><a className="button" href="#/sounds">발음 길잡이</a></p>}
+    {lang !== 'en' && <p><a className="button" href="#/sounds">{guide}</a></p>}
     {current && current.week > 4 && <button type="button" onClick={() => { here.current?.scrollIntoView({ block: 'center' }); here.current?.querySelector('summary')?.focus({ preventScroll: true }) }}>지금 배우는 {current.week}주로 가기</button>}
     {units.map((unit, u) => <div key={unit}><h2 className="unit">{unit}</h2><div className="course">
       {weeks.filter(w => w.unit === unit).map(w => <details key={w.week} ref={w.week === current?.week ? here : undefined} open={w.week === (current?.week ?? 1)} className="week" data-hue={u % 4}><summary><span><small>{w.week}주</small><b>{w.title}</b></span><em>{w.lessons.filter(l => doc.lessons[l.id]?.done).length}/7</em></summary>

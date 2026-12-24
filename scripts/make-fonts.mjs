@@ -4,13 +4,13 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import subsetFont from 'subset-font'
 
-const files = ['index.html', 'src/content/year.json', ...readdirSync('src').filter(f => /\.tsx?$/.test(f)).map(f => 'src/' + f), ...['src/content', 'src/content/zh'].flatMap(d => readdirSync(d).filter(f => /\.(txt|ts)$/.test(f)).map(f => d + '/' + f))]
+const files = ['index.html', 'src/content/year.json', ...readdirSync('src').filter(f => /\.tsx?$/.test(f)).map(f => 'src/' + f), ...['src/content', 'src/content/zh', 'src/content/ja'].flatMap(d => readdirSync(d).filter(f => /\.(txt|ts)$/.test(f)).map(f => d + '/' + f))]
 const ascii = Array.from({ length: 95 }, (_, i) => String.fromCharCode(32 + i)).join('')
-const chars = [...new Set(files.map(f => readFileSync(f, 'utf8')).join('') + ascii + '·…‘’“”–—~×')].filter(c => c >= ' ' && !/[\u3007\u4e00-\u9fff]/.test(c)).sort().join('') // 한자는 기기의 중국어 글꼴로 보인다
+const chars = [...new Set(files.map(f => readFileSync(f, 'utf8')).join('') + ascii + '·…‘’“”–—~×')].filter(c => c >= ' ' && !/[\u3005\u3007\u3040-\u30ff\u4e00-\u9fff]/.test(c)).sort().join('') // 한자와 가나는 기기의 글꼴로 보인다
 const cache = join(tmpdir(), 'haru-fonts'); mkdirSync(cache, { recursive: true })
 for (const [name, path, { only = chars, ...options }] of [
   ['jua', 'jua/Jua-Regular.ttf', {}], ['gowundodum', 'gowundodum/GowunDodum-Regular.ttf', {}], ['nunito', 'nunito/Nunito%5Bwght%5D.ttf', { variationAxes: { wght: { min: 500, max: 900 } } }],
-  ['pinyin', 'mplusrounded1c/MPLUSRounded1c-Medium.ttf', { only: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ '·-āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüĀÁǍÀĒÉĚÈŌÓǑÒ" }] // 병음 전용
+  ['pinyin', 'mplusrounded1c/MPLUSRounded1c-Medium.ttf', { only: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ '·-āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüĀÁǍÀĒÉĚÈŌÓǑÒ" }] // 병음과 로마자 전용
 ]) {
   const local = join(cache, name + '.ttf')
   if (!existsSync(local)) { const r = await fetch('https://raw.githubusercontent.com/google/fonts/main/ofl/' + path); if (!r.ok) throw Error(name + ' ' + r.status); writeFileSync(local, Buffer.from(await r.arrayBuffer())) }

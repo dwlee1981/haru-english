@@ -1,12 +1,14 @@
 import type { Lang } from './course'
 
-// 학습 기록 문서. 영어와 중국어 기록을 함께 담고, 수업 번호 앞 글자(w·z)로 구분한다. 기기마다 따로 학습해도 merge 한 번으로 손실 없이 합쳐지도록 설계했다.
+// 학습 기록 문서. 세 과정의 기록을 함께 담고, 수업 번호 앞 글자(w·z·j)로 구분한다. 기기마다 따로 학습해도 merge 한 번으로 손실 없이 합쳐지도록 설계했다.
 export type Card = { due: string; streak: number; miss: boolean; at: number }
 export type Skill = 'L' | 'R' | 'S' | 'W'
 /** 기기별 하루 누계. 값이 늘기만 하므로 병합할 때 큰 값을 택하면 된다. */
 export type Tally = { s: number; done: number; rev: number } & Record<Skill, [ok: number, total: number]>
 export type LessonState = { step: number; done?: string; at: number }
-export type Settings = { goal: 10 | 20 | 30; input: Input; slow: boolean; speech: boolean; start: string; startZh?: string; noPinyin?: boolean; at: number }
+export type Settings = { goal: 10 | 20 | 30; input: Input; slow: boolean; speech: boolean; start: string; startZh?: string; startJa?: string; noPinyin?: boolean; yomi?: Yomi; at: number }
+/** 일본어 읽기 표시. 정하지 않으면 후리가나 */
+export type Yomi = 'romaji' | 'none'
 export type Input = 'type' | 'speak' | 'think'
 export type Doc = {
   v: 2; epoch: number; settings: Settings
@@ -49,12 +51,12 @@ export const dueCards = (doc: Doc, date = today()) => Object.entries(doc.cards)
 
 // ── 집계 ──────────────────────────────────────────────────
 const skills: Skill[] = ['L', 'R', 'S', 'W']
-/** 하루 누계도 과정마다 따로 센다. 중국어는 기기 이름 뒤에 표시를 붙여 저장한다. */
-export const tallyKey = (device: string, lang: Lang) => lang === 'zh' ? device + ':zh' : device
+/** 하루 누계도 과정마다 따로 센다. 영어가 아니면 기기 이름 뒤에 표시를 붙여 저장한다. */
+export const tallyKey = (device: string, lang: Lang) => lang === 'en' ? device : device + ':' + lang
 export function dayTotal(doc: Doc, date: string, lang: Lang = 'en'): Tally {
   const sum = emptyTally()
   for (const [key, t] of Object.entries(doc.days[date] ?? {})) {
-    if (key.endsWith(':zh') !== (lang === 'zh')) continue
+    if ((/:(zh|ja)$/.exec(key)?.[1] ?? 'en') !== lang) continue
     sum.s += t.s; sum.done += t.done; sum.rev += t.rev
     for (const k of skills) { sum[k][0] += t[k][0]; sum[k][1] += t[k][1] }
   }
@@ -128,7 +130,7 @@ export function toDoc(raw: unknown, legacyIds?: { lessons: string[]; phrase: (en
     goal: ([10, 20, 30] as const).find(g => g === s.goal) ?? 20,
     input: (['type', 'speak', 'think'] as const).find(i => i === s.input) ?? 'type',
     slow: s.slow === true, speech: s.speech === true, start: typeof s.start === 'string' ? s.start.slice(0, 12) : '', at: num(s.at),
-    ...(typeof s.startZh === 'string' && s.startZh ? { startZh: s.startZh.slice(0, 12) } : {}), ...(s.noPinyin === true ? { noPinyin: true } : {})
+    ...(typeof s.startZh === 'string' && s.startZh ? { startZh: s.startZh.slice(0, 12) } : {}), ...(typeof s.startJa === 'string' && s.startJa ? { startJa: s.startJa.slice(0, 12) } : {}), ...(s.yomi === 'romaji' || s.yomi === 'none' ? { yomi: s.yomi } : {}), ...(s.noPinyin === true ? { noPinyin: true } : {})
   }
   for (const [id, v] of Object.entries(obj(r.lessons))) {
     const l = obj(v)

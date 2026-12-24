@@ -1,6 +1,6 @@
-// 수업 텍스트(영어 src/content/w*.txt, 중국어 src/content/zh/w*.txt)를 구조화한다. 앱, 음원 생성, 검수 테스트가 같은 파서를 쓴다.
-// en, swapEn에는 배우는 언어의 문장이 들어간다. 중국어 표현은 원본에서 단어마다 띄어 쓰고 words에 나눠 담는다.
-export type Lang = 'en' | 'zh'
+// 수업 텍스트(영어 src/content/w*.txt, 중국어 zh/w*.txt, 일본어 ja/w*.txt)를 구조화한다. 앱, 음원 생성, 검수 테스트가 같은 파서를 쓴다.
+// en, swapEn에는 배우는 언어의 문장이 들어간다. 중국어와 일본어 표현은 원본에서 단어마다 띄어 쓰고 words에 나눠 담는다.
+export type Lang = 'en' | 'zh' | 'ja'
 export type Voice = 'f' | 'm'
 export type Line = { who: 'A' | 'B'; en: string; ko: string }
 export type Quiz = { q: string; options: string[] } // options[0]이 정답이며 화면에서 섞는다
@@ -16,9 +16,14 @@ export type Lesson = {
 }
 export type Week = { week: number; title: string; unit: string; about: string; lessons: Lesson[] }
 
-/** 수업 번호 앞 글자. 두 과정의 기록이 한 문서에서 섞이지 않게 한다. */
-export const prefix: Record<Lang, string> = { en: 'w', zh: 'z' }
-const joinZh = (s: string) => s.replace(/ (?=[^A-Za-z0-9])|(?<=[^A-Za-z0-9]) /g, '')
+/** 수업 번호 앞 글자. 과정끼리 기록이 한 문서에서 섞이지 않게 한다. */
+export const prefix: Record<Lang, string> = { en: 'w', zh: 'z', ja: 'j' }
+/** 단어 조각에 보일 글자. 양 끝의 부호를 떼고, 짝이 맞는 낫표는 남긴다. */
+export const tileOf = (w: string) => {
+  const t = w.replace(/^[.,!?，。？！：“”、]+|[.,!?，。？！：“”、]+$/g, '')
+  return t.includes('「') && t.includes('」') ? t : t.replace(/^[「」]+|[「」]+$/g, '')
+}
+const join = (s: string) => s.replace(/ (?=[^A-Za-z0-9])|(?<=[^A-Za-z0-9]) /g, '')
 /** 병음을 붙일 한자 목록 */
 export const hanOf = (s: string) => s.match(/[\u4e00-\u9fff〇]/g) ?? []
 
@@ -46,7 +51,7 @@ export function parseWeek(source: string, week: number, lang: Lang = 'en'): Week
     else if (tag === 'P') {
       need(5)
       lesson.phrases.push({
-        id: `${lesson.id}p${lesson.phrases.length + 1}`, en: lang === 'zh' ? joinZh(f[0]) : f[0], words: f[0].split(' '), ko: f[1], note: f[2], swapKo: f[3], swapEn: f[4],
+        id: `${lesson.id}p${lesson.phrases.length + 1}`, en: lang === 'en' ? f[0] : join(f[0]), words: f[0].split(' '), ko: f[1], note: f[2], swapKo: f[3], swapEn: f[4],
         alts: (f[5] ?? '').split(';').map(s => s.trim()).filter(Boolean)
       })
     }
@@ -54,6 +59,12 @@ export function parseWeek(source: string, week: number, lang: Lang = 'en'): Week
     else if (tag === 'M') { need(3); lesson.mission = { ko: f[0], checks: f[1].split(';').map(s => s.trim()), sample: f[2] } }
     else throw Error(`w${week}.txt ${i + 1}행: 알 수 없는 표시 ${tag}`)
   })
+  // 일본어는 말끝까지 갖춰 답하는 일이 많으므로 표현이 들어 있는 대화 문장 전체도 정답으로 본다
+  if (lang === 'ja') for (const l of out.lessons) for (const p of l.phrases) {
+    const core = p.en.replace(/[。？！]$/, '')
+    const full = l.lines.flatMap(x => x.en.match(/[^。？！]+[。？！]*/g) ?? []).find(s => s.includes(core))?.replace(/[。！]$/, '')
+    if (full && full !== core && !p.alts.includes(full)) p.alts.push(full)
+  }
   return out
 }
 
@@ -70,7 +81,7 @@ export function clipsOf(l: Lesson): [Voice, string][] {
 }
 export const missionClip = (l: Lesson) => spoken(l.mission.sample)
 
-/** 병음이 필요한 중국어 문장. 이 순서대로 pinyin.txt에 한 줄씩 저장한다. */
+/** 읽기가 필요한 중국어·일본어 문장. 이 순서대로 pinyin.txt와 yomi.txt에 한 줄씩 저장한다. */
 export const textsOf = (lessons: Lesson[]) => [...new Set(lessons.flatMap(l => [
   ...l.lines.map(x => x.en), ...l.phrases.flatMap(p => [p.en, p.swapEn, ...p.alts]), ...(l.read ? [l.read.text] : []), l.mission.sample
 ]))]
