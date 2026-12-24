@@ -1,0 +1,90 @@
+W 지연 대응 | 이동 | 늦는 이유와 도착 시각을 알리고 새 경로를 찾습니다.
+
+# 늦는다고 알리기 | 길이 막혀 약속에 늦을 것 같습니다.
+B Hi, it's me. I'm running a little late. | 여보세요, 나야. 조금 늦을 것 같아.
+A No problem. Where are you? | 괜찮아. 어디야?
+B I'm stuck in traffic near the airport. | 공항 근처인데 차가 막혀서 꼼짝 못 해.
+A How long do you think it'll take? | 얼마나 걸릴 것 같아?
+B I should be there in about twenty minutes. | 20분쯤이면 도착할 거야.
+A Okay. I'll order us some drinks. | 알았어. 마실 거 시켜 둘게.
+Q 남자는 왜 늦고 있나요? | 차가 막혀서 | 비행기가 늦어서 | 길을 잃어서
+P I'm running a little late. | 조금 늦을 것 같아. | 이미 약속에 늦어지고 있을 때 가장 많이 쓰는 말이에요. | 회의가 조금 늦어지고 있어요. | The meeting is running a little late. | I'm running a bit late; I'm going to be a little late
+P I'm stuck in traffic near the airport. | 공항 근처인데 차가 막혀서 꼼짝 못 해. | stuck은 '갇힌, 꼼짝 못 하는'이에요. | 회의에 붙잡혀서 꼼짝 못 해. | I'm stuck in a meeting. | I'm stuck in traffic by the airport
+P I should be there in about twenty minutes. | 20분쯤이면 도착할 거야. | in 뒤의 시간은 '지금부터 그만큼 뒤'예요. | 한 시간쯤이면 준비될 거야. | I should be ready in about an hour. | I'll be there in about twenty minutes
+M 버스가 늦게 와서 저녁 약속에 늦습니다. 친구에게 이유와 도착할 시간을 알리세요. | 늦는다고 했다;이유를 말했다;도착 예상 시간을 말했다 | Hi, I'm running a little late. My bus came late. I should be there in about fifteen minutes.
+
+# 지연 안내 묻기 | 역 안내소에서 기차가 언제 오는지 묻습니다.
+A Excuse me, is the ten o'clock train delayed? | 실례합니다, 10시 기차가 지연되나요?
+B Yes, it's running about forty minutes behind. | 네, 40분쯤 늦어지고 있어요.
+A What's causing the delay? | 왜 지연되는 거예요?
+B There's a problem with the signals. | 신호기에 문제가 있어요.
+A Will I still make my connection at one? | 그래도 1시 환승편을 탈 수 있을까요?
+B You should, if nothing else goes wrong. | 다른 문제가 없으면 타실 수 있을 거예요.
+Q 기차가 늦어진 원인은 무엇인가요? | 신호기 문제 | 나쁜 날씨 | 승객 사고
+P Is the ten o'clock train delayed? | 10시 기차가 지연되나요? | 교통편이 늦어지면 is delayed라고 해요. | 3시 비행기가 취소됐나요? | Is the three o'clock flight canceled? | Has the ten o'clock train been delayed?
+P What's causing the delay? | 왜 지연되는 거예요? | 원인을 물을 때 why보다 부드러운 질문이에요. | 왜 소음이 나는 거예요? | What's causing the noise? | What is the reason for the delay?; Why is it delayed?
+P Will I still make my connection at one? | 그래도 1시 환승편을 탈 수 있을까요? | make a connection은 '갈아탈 차를 놓치지 않고 타다'예요. | 그래도 마지막 버스를 탈 수 있을까요? | Will I still make the last bus? | Can I still make my connection at one?
+M 비행기가 늦어지고 있습니다. 직원에게 지연 여부, 이유, 환승이 가능한지 물어보세요. | 지연되는지 물었다;이유를 물었다;환승을 확인했다 | Is the six o'clock flight delayed? What's causing the delay? Will I still make my connection at nine?
+
+# 놓쳤을 때 | 연결편 버스를 놓치고 창구에 왔습니다.
+B I missed my bus because my train was late. | 기차가 늦어서 버스를 놓쳤어요.
+A I'm sorry about that. Where are you headed? | 죄송합니다. 어디로 가시나요?
+B Denver. Is there another one today? | 덴버요. 오늘 다른 버스가 있나요?
+A Yes, the last one leaves at six thirty. | 네, 막차가 6시 30분에 떠나요.
+B Can I use the same ticket? | 같은 표를 쓸 수 있나요?
+A Yes, I'll just stamp it for you. | 네, 도장만 찍어 드릴게요.
+Q 남자는 다음 버스를 타려면 무엇이 필요한가요? | 기존 표에 받은 도장 | 새 표 | 기차 회사의 편지
+P I missed my bus because my train was late. | 기차가 늦어서 버스를 놓쳤어요. | because로 내 탓이 아닌 이유를 바로 붙여요. | 비행기가 늦어서 회의를 놓쳤어요. | I missed the meeting because my flight was late. | My train was late, so I missed my bus
+P Is there another one today? | 오늘 다른 버스가 있나요? | 같은 종류의 다른 것은 another one이에요. | 내일 다른 버스가 있나요? | Is there another one tomorrow? | Are there any more today?; Is there another bus today?
+P Can I use the same ticket? | 같은 표를 쓸 수 있나요? | 다시 사야 하는지 확인할 때 이렇게 물어요. | 같은 방을 쓸 수 있나요? | Can I use the same room? | Can I still use this ticket?
+M 버스가 늦어서 기차를 놓쳤습니다. 창구에서 상황을 말하고 다음 편과 표에 대해 물어보세요. | 놓친 이유를 말했다;다음 편을 물었다;표를 다시 쓸 수 있는지 물었다 | I missed my train because my bus was late. Is there another one today? Can I use the same ticket?
+
+# 우회 공지 이해하기 | 공사 때문에 버스 노선이 바뀌었습니다.
+A This stop is closed until Friday. | 이 정류장은 금요일까지 폐쇄예요.
+B Oh no. Where does the bus stop now? | 이런. 지금은 버스가 어디에 서요?
+A In front of the library, two blocks away. | 도서관 앞이요, 두 블록 떨어져 있어요.
+B Is it still on the same schedule? | 시간표는 그대로인가요?
+A Almost, but allow an extra ten minutes. | 거의요. 하지만 10분 더 넉넉히 잡으세요.
+B Thanks for letting me know. | 알려 주셔서 고마워요.
+Q 금요일까지 버스는 어디에 서나요? | 도서관 앞 | 원래 정류장 | 공사장 옆
+P Where does the bus stop now? | 지금은 버스가 어디에 서요? | 여기서 stop은 '서다'라는 동사예요. | 셔틀은 어디에 서요? | Where does the shuttle stop? | Where is the bus stopping now?
+P Allow an extra ten minutes. | 10분 더 넉넉히 잡으세요. | allow는 시간을 '여유 있게 잡다'라는 뜻으로도 써요. | 30분 더 넉넉히 잡으세요. | Allow an extra thirty minutes. | Allow ten extra minutes; Please allow an extra ten minutes
+P Is it still on the same schedule? | 시간표는 그대로인가요? | on schedule은 '예정된 시간에 맞춰'라는 뜻이에요. | 여전히 같은 승강장인가요? | Is it still on the same platform? | Is it on the same schedule?; Is the schedule still the same?
+R 노선 변경 공지 | Bus 12 detour, June 3 to 9: Because of the street market, bus 12 will not stop at Main Square. Please use the stop on Park Lane. Night buses are not affected. Allow an extra 15 minutes for your trip. | 야간 버스는 어떻게 되나요? | 평소대로 운행한다 | 15분 늦게 출발한다 | 운행하지 않는다
+M 읽은 공지를 보고, 내일 12번 버스를 탈 친구에게 정류장 변경과 걸리는 시간을 알려 주세요. | 서지 않는 곳을 말했다;새 정류장을 말했다;시간을 더 잡으라고 했다 | Bus twelve doesn't stop at Main Square this week because of the market. Please use the stop on Park Lane, and allow an extra fifteen minutes.
+
+# 다른 길 찾기 | 지하철 운행이 멈춰 동료에게 전화합니다.
+B The subway isn't running. What should I do? | 지하철이 안 다녀요. 어떻게 해야 하죠?
+A Where are you now? | 지금 어디예요?
+B I'm at Central Station with a lot of angry people. | 센트럴역이요. 화난 사람이 많아요.
+A Can you share a taxi with someone? | 누구랑 택시를 같이 탈 수 있어요?
+B The line is really long. I might be better off walking. | 줄이 정말 길어요. 걷는 게 나을지도 몰라요.
+A It's thirty minutes on foot. We'll start without you. | 걸어서 30분이에요. 먼저 시작하고 있을게요.
+Q 남자는 어떻게 하려고 하나요? | 걸어가기 | 택시 줄에 서기 | 지하철을 기다리기
+P The subway isn't running. | 지하철이 안 다녀요. | 교통편이 운행하는 것을 run으로 말해요. | 오늘은 여객선이 안 다녀요. | The ferry isn't running today. | The subway is not running
+P I might be better off walking. | 걷는 게 나을지도 몰라요. | better off 뒤에 -ing를 붙여 '~하는 편이 낫다'를 나타내요. | 기다리는 게 나을지도 몰라요. | I might be better off waiting. | It might be better to walk
+P We'll start without you. | 먼저 시작하고 있을게요. | 늦는 사람을 안심시키며 기다리지 않겠다고 하는 말이에요. | 먼저 먹고 있을게요. | We'll eat without you. | We will start without you
+M 기차가 멈췄습니다. 회사 동료에게 상황을 알리고, 대신 어떻게 갈지와 먼저 시작해 달라고 말하세요. | 운행하지 않는다고 했다;새 방법을 말했다;먼저 시작하라고 했다 | The train isn't running, so I might be better off taking a taxi. I should be there by ten. Please start without me.
+
+# 새 계획 전달하기 | 비행기가 취소되어 마중 나올 사람에게 연락합니다.
+A Bad news. My flight was canceled. | 안 좋은 소식이야. 비행기가 취소됐어.
+B Oh no. When's the next one? | 저런. 다음 비행기는 언제야?
+A They put me on a flight tomorrow morning. | 내일 아침 비행기로 바꿔 줬어.
+B What time do you land? | 몇 시에 도착해?
+A Around noon, so there's no need to pick me up tonight. | 정오쯤. 그러니까 오늘 밤엔 안 데리러 와도 돼.
+B Got it. I'll come tomorrow instead. | 알았어. 대신 내일 갈게.
+Q 여자는 언제 도착하나요? | 내일 정오쯤 | 오늘 밤 늦게 | 내일 저녁
+P My flight was canceled. | 비행기가 취소됐어. | 내가 취소한 것이 아니므로 was canceled로 말해요. | 수업이 취소됐어. | My class was canceled. | They canceled my flight; My flight got canceled
+P They put me on a flight tomorrow morning. | 내일 아침 비행기로 바꿔 줬어. | 항공사가 좌석을 옮겨 줄 때 put someone on을 써요. | 더 늦은 기차로 바꿔 줬어. | They put me on a later train. | They moved me to a flight tomorrow morning
+P There's no need to pick me up tonight. | 오늘 밤엔 안 데리러 와도 돼. | no need to는 상대의 부담을 덜어 주는 표현이에요. | 나 때문에 안 기다려도 돼. | There's no need to wait for me. | You don't need to pick me up tonight; No need to pick me up tonight
+M 비행기가 취소되어 모레 저녁에 도착합니다. 마중 나올 친구에게 새 계획을 알리세요. | 취소됐다고 했다;새 도착 시간을 말했다;오늘은 나오지 않아도 된다고 했다 | My flight was canceled. They put me on a flight on Friday, and I land around seven in the evening. There's no need to pick me up tonight.
+
+# 19주차 도전 | 역에서 나오는 안내 방송입니다. 처음 듣는 말이에요.
+A Attention, please. The eleven fifteen train to Leeds has been canceled because of heavy snow. | 안내 말씀 드립니다. 11시 15분 리즈행 열차가 폭설로 취소되었습니다.
+A A free bus will leave from the east exit at eleven forty. | 무료 버스가 11시 40분에 동쪽 출구에서 출발합니다.
+A The trip will take about ninety minutes longer than usual. | 평소보다 90분쯤 더 걸리겠습니다.
+A Passengers who don't want to travel today can get a full refund. | 오늘 이동을 원하지 않으시는 승객은 전액 환불받으실 수 있습니다.
+A Please bring your ticket to the main office. | 표를 가지고 본관 사무실로 오시기 바랍니다.
+Q 오늘 리즈에 가려는 승객은 어떻게 해야 하나요? | 동쪽 출구에서 무료 버스를 타기 | 11시 15분 열차를 기다리기 | 사무실에서 새 표를 사기
+R 항공사 문자 | Flight 208 update: Your flight now leaves at 7:45 p.m., not 4:10 p.m. The new gate is C9. Your bags do not need to be checked again. If you miss a connection, visit the help desk near gate C4. | 연결편을 놓치면 어디로 가야 하나요? | C4 게이트 근처 안내 데스크 | C9 게이트 | 수하물 접수대
+M 읽은 문자를 바탕으로, 도착지에서 기다리는 사람에게 새 출발 시간과 늦어진 정도를 알리세요. | 지연됐다고 했다;새 출발 시간을 말했다;기다리는 사람에게 필요한 말을 했다 | My flight is delayed. It now leaves at seven forty-five, about three and a half hours later. There's no need to wait at the airport. I'll text you when I land.

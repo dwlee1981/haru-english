@@ -1,0 +1,91 @@
+W 관점 구분 | 정보 파악 | 누가 무엇을 주장하는지 나누고, 공통점과 차이를 정리합니다.
+
+# 서로 다른 후기 | 같은 식당의 후기 두 개를 봅니다.
+A One review gives it five stars, and another gives it one. | 한 후기는 별 다섯 개, 다른 후기는 하나를 줬어.
+B What does the bad one say? | 나쁜 후기는 뭐래?
+A That the service was slow. | 서비스가 느렸대.
+B And the good one? | 좋은 후기는?
+A It says the staff took their time. They never rushed anyone. | 직원들이 여유 있게 했대. 아무도 재촉하지 않았대.
+B Ha! They're describing the same thing. | 하하! 같은 걸 말하고 있네.
+Q 두 후기에 대한 설명으로 맞는 것은 무엇인가요? | 같은 특징을 다르게 평가했다 | 서로 다른 식당을 평가했다 | 둘 다 음식이 맛없다고 했다
+P One review gives it five stars, and another gives it one. | 한 후기는 별 다섯 개, 다른 후기는 하나를 줬어. | one ~, another ~로 두 의견을 나란히 놓아요. | 한 사람은 좋아하고 다른 사람은 싫어해. | One person likes it, and another hates it. | One review gives five stars, and another gives one
+P They never rushed anyone. | 아무도 재촉하지 않았대. | rush는 '재촉하다, 서두르게 하다'예요. | 우리를 재촉하지 마. | Don't rush us. | They didn't rush anyone
+P They're describing the same thing. | 같은 걸 말하고 있네. | 평가가 달라도 사실은 같을 수 있음을 짚어요. | 그들은 다른 시간대를 말하고 있어. | They're describing different times. | They are describing the same thing
+M 한 호텔 후기에는 '조용해서 좋다', 다른 후기에는 '할 일이 없다'고 되어 있습니다. 두 의견을 정리해 말하세요. | 첫 의견을 말했다;둘째 의견을 말했다;공통된 사실을 짚었다 | One review says it's nice and quiet, and another says there's nothing to do. I think they're describing the same thing. It's far from the city.
+
+# 주장한 사람 밝히기 | 회의에서 나온 의견을 정리합니다.
+A Who wanted to raise the price? | 누가 가격을 올리자고 했죠?
+B Paul did. He argued that costs have gone up. | 폴이요. 비용이 올랐다고 주장했어요.
+A Did Nadia agree with him? | 나디아도 동의했나요?
+B Not really. She was worried about losing customers. | 그렇진 않아요. 고객을 잃을까 걱정했어요.
+A So she's against it? | 그럼 반대인가요?
+B Not exactly. She wants to wait until summer. | 꼭 그렇진 않아요. 여름까지 기다리길 원해요.
+Q 나디아의 입장은 무엇인가요? | 여름까지 기다렸다가 올리자 | 절대 올리지 말자 | 지금 바로 올리자
+P He argued that costs have gone up. | 비용이 올랐다고 주장했어요. | argue that은 근거를 들어 '주장하다'예요. | 그녀는 그 계획이 위험하다고 주장했어요. | She argued that the plan is risky. | He argued that costs had gone up
+P She was worried about losing customers. | 고객을 잃을까 걱정했어요. | worried about 뒤에는 명사나 -ing가 와요. | 그는 시간이 모자랄까 걱정했어요. | He was worried about running out of time. | She's worried about losing customers
+P Not exactly. | 꼭 그렇진 않아요. | 상대가 의견을 지나치게 단순하게 정리했을 때 바로잡아요. | 항상 그렇진 않아요. | Not always. | Well, not exactly
+M 회의에서 톰은 사무실을 늘리자고 했고, 유진은 비용을 걱정해 내년까지 기다리자고 했습니다. 두 사람의 주장을 구분해 전하세요. | 톰의 주장과 이유를 말했다;유진의 걱정을 말했다;유진의 입장을 정확히 전했다 | Tom argued that we need a bigger office, because the team is growing. Eugene was worried about the cost. Is she against it? Not exactly. She wants to wait until next year.
+
+# 사실과 의견 가르기 | 영화 평을 읽고 이야기합니다.
+B This critic says the film is three hours of nothing. | 이 평론가는 영화가 세 시간 동안 아무 일도 없대요.
+A The three hours part is a fact. The rest is opinion. | 세 시간은 사실이죠. 나머지는 의견이고요.
+B True. Another critic called it peaceful. | 맞아요. 다른 평론가는 평화롭다고 했어요.
+A It depends on what you're looking for. | 무엇을 바라느냐에 달렸네요.
+B Personally, I like slow films. | 개인적으로 저는 느린 영화를 좋아해요.
+A Then you might love it. | 그럼 아주 좋아할지도 몰라요.
+Q 대화에서 사실로 볼 수 있는 것은 무엇인가요? | 영화의 길이 | 영화가 지루하다는 것 | 영화가 평화롭다는 것
+P The rest is opinion. | 나머지는 의견이고요. | 사실과 의견을 가르는 짧고 분명한 말이에요. | 나머지는 추측이고요. | The rest is a guess. | Everything else is opinion
+P Another critic called it peaceful. | 다른 평론가는 평화롭다고 했어요. | call A B로 어떤 평가를 붙였는지 전해요. | 한 손님은 그걸 완벽하다고 했어요. | One guest called it perfect. | Another critic said it was peaceful
+P Personally, I like slow films. | 개인적으로 저는 느린 영화를 좋아해요. | Personally로 내 취향임을 밝혀요. | 개인적으로 저는 책을 더 좋아해요. | Personally, I prefer the book. | Personally, I like slow movies
+M 최근에 본 영화나 드라마에 대해 사실 하나, 다른 사람의 의견 하나, 내 의견 하나를 구분해 말하세요. | 사실을 말했다;다른 사람의 의견을 말했다;내 의견임을 밝혔다 | The show has ten episodes, and that's a fact. My brother called it boring. Personally, I like it, because the people feel real. The rest is opinion, so watch it yourself.
+
+# 공통점 찾기 | 두 전문가의 인터뷰를 비교합니다.
+A Do the two experts disagree about everything? | 두 전문가는 모든 것에 의견이 다른가요?
+B No, both of them think children need more sleep. | 아니요, 둘 다 아이들이 더 자야 한다고 생각해요.
+A Then where do they differ? | 그럼 어디서 갈리죠?
+B Dr. Reed blames phones, while Dr. Shah blames homework. | 리드 박사는 휴대폰을, 샤 박사는 숙제를 탓해요.
+A Do they give any evidence? | 근거를 제시하나요?
+B Only Dr. Shah does. She studied six schools. | 샤 박사만요. 학교 여섯 곳을 연구했어요.
+Q 두 전문가가 갈리는 지점은 무엇인가요? | 잠이 부족한 원인 | 아이들에게 필요한 잠의 양 | 연구한 학교의 수
+P Both of them think children need more sleep. | 둘 다 아이들이 더 자야 한다고 생각해요. | 차이를 말하기 전에 공통점부터 밝혀요. | 둘 다 가격이 너무 높다고 생각해요. | Both of them think the price is too high. | They both think children need more sleep
+P Where do they differ? | 어디서 갈리죠? | differ는 '의견이 다르다, 차이가 있다'예요. | 두 계획은 어떻게 다르죠? | How do the two plans differ? | Then where do they differ?; How are they different?
+P Dr. Reed blames phones, while Dr. Shah blames homework. | 리드 박사는 휴대폰을, 샤 박사는 숙제를 탓해요. | while로 두 사람의 주장을 한 문장에서 대비해요. | 한 사람은 서비스를 칭찬하고, 다른 사람은 음식을 칭찬해요. | One praises the service, while the other praises the food. | Dr. Reed blames phones, but Dr. Shah blames homework
+R 두 사람의 인터뷰 | Should our town ban cars from the center? Shop owner: "I like clean air, but my older customers can't walk far. Close it on weekends only." Bus driver: "Clean air matters, and buses would be faster. Close it every day, but add more stops." | 두 사람의 공통된 생각은 무엇인가요? | 깨끗한 공기가 중요하다 | 매일 차를 막아야 한다 | 주말에만 차를 막아야 한다
+M 읽은 두 사람의 공통점과 의견 차이를 각각 누구의 말인지 밝혀 정리하세요. | 공통점을 말했다;가게 주인의 주장을 말했다;버스 기사의 주장을 말했다 | Both of them think clean air is important. But they differ on when to close the center. The shop owner wants weekends only, while the bus driver wants every day with more bus stops.
+
+# 숨은 입장 읽기 | 이해관계가 있는 말을 살펴봅니다.
+B This article says sugar isn't that bad for you. | 이 기사는 설탕이 그렇게 나쁘지 않대.
+A Who wrote it? | 누가 썼는데?
+B Someone from a soda company. | 탄산음료 회사 사람이.
+A Then I'd take it with a grain of salt. | 그럼 나는 걸러서 듣겠어.
+B That doesn't mean it's wrong, though. | 그렇다고 틀렸다는 뜻은 아니잖아.
+A No, but I'd want to see another source. | 그렇지, 하지만 다른 출처도 보고 싶어.
+Q 여자가 기사를 조심스럽게 받아들이는 이유는 무엇인가요? | 글쓴이가 탄산음료 회사 사람이라서 | 기사에 오류가 많아서 | 너무 오래된 글이라서
+P I'd take it with a grain of salt. | 나는 걸러서 듣겠어. | 그대로 믿지 않고 '감안해서 듣는다'는 관용 표현이에요. | 그의 조언은 걸러서 듣겠어. | I'd take his advice with a grain of salt. | I would take that with a grain of salt
+P That doesn't mean it's wrong. | 그렇다고 틀렸다는 뜻은 아니야. | 의심과 부정을 구분하는 공정한 표현이에요. | 그렇다고 쉽다는 뜻은 아니야. | That doesn't mean it's easy. | It doesn't mean it's wrong
+P I'd want to see another source. | 다른 출처도 보고 싶어. | source는 정보의 '출처'예요. | 두 번째 의견도 듣고 싶어. | I'd want to hear a second opinion. | I would like to see another source
+M 여행사 블로그가 '이 섬은 1년 내내 날씨가 완벽하다'고 합니다. 친구에게 어떻게 받아들일지 조언하세요. | 누가 쓴 글인지 짚었다;걸러서 보라고 했다;다른 출처를 권했다 | A travel company wrote it, so I'd take it with a grain of salt. That doesn't mean it's wrong, though. I'd want to see another source, like a weather website.
+
+# 관점 정리해 전하기 | 갈등을 들은 뒤 팀장에게 보고합니다.
+A So what's the problem between design and sales? | 그래서 디자인팀과 영업팀 사이의 문제가 뭐죠?
+B Design feels that they're always asked at the last minute. | 디자인팀은 늘 막판에 요청받는다고 느껴요.
+A And what does sales say? | 영업팀은 뭐라고 해요?
+B According to sales, customers keep changing their minds. | 영업팀에 따르면 고객들이 자꾸 마음을 바꾼대요.
+A So neither side is really wrong. | 그러니까 어느 쪽도 정말 잘못한 건 아니네요.
+B Right. They just see different parts of the problem. | 맞아요. 문제의 다른 부분을 보고 있을 뿐이에요.
+Q 두 팀의 갈등에 대한 결론은 무엇인가요? | 서로 문제의 다른 면을 보고 있다 | 디자인팀의 잘못이다 | 고객을 바꿔야 한다
+P They're always asked at the last minute. | 늘 막판에 요청받는대요. | at the last minute은 '마감 직전에, 막판에'예요. | 회의가 막판에 취소됐어요. | The meeting was canceled at the last minute. | They are always asked at the last minute
+P Customers keep changing their minds. | 고객들이 자꾸 마음을 바꾼대요. | keep -ing는 '자꾸 ~하다'예요. | 그녀는 자꾸 같은 질문을 해요. | She keeps asking the same question. | The customers keep changing their minds
+P Neither side is really wrong. | 어느 쪽도 정말 잘못한 건 아니네요. | neither는 '둘 다 아닌'이고 단수로 취급해요. | 어느 계획도 완벽하진 않네요. | Neither plan is perfect. | So neither side is really wrong
+M 학생들은 숙제가 너무 많다고 하고, 교사들은 학생들이 막판에 시작한다고 합니다. 교장에게 두 입장을 공정하게 전하세요. | 학생의 입장을 말했다;교사의 입장을 말했다;공정한 정리를 했다 | The students feel that they get too much homework. According to the teachers, they keep starting at the last minute. Neither side is really wrong. They see different parts of the problem.
+
+# 39주차 도전 | 라디오 토론에서 두 사람이 이야기합니다. 처음 듣는 대화예요.
+A Working from home saved my family. I can finally eat dinner with my kids. | 재택근무가 우리 가족을 살렸어요. 이제야 아이들과 저녁을 먹어요.
+B I'm happy for you. But as a new worker, I learned almost nothing at home. | 잘됐네요. 하지만 신입인 저는 집에서 거의 아무것도 못 배웠어요.
+A Couldn't you ask questions online? | 온라인으로 물어볼 수 없었나요?
+B I could, but I didn't know what to ask. In the office, you overhear things. | 있었죠, 하지만 뭘 물을지 몰랐어요. 사무실에서는 어깨너머로 듣잖아요.
+A That's a fair point. Maybe it depends on where you are in your career. | 일리 있네요. 경력의 어느 시기냐에 따라 다를지도요.
+B I think so. Give new people an office, and give parents a choice. | 그런 것 같아요. 신입에게는 사무실을, 부모에게는 선택권을 주는 거죠.
+Q 남자가 집에서 일할 때 어려웠던 점은 무엇인가요? | 무엇을 물어야 할지도 몰랐던 것 | 가족 때문에 시끄러웠던 것 | 저녁 시간이 없었던 것
+R 상반된 후기 | Language app reviews. Kim: "I use it on the bus. Five minutes a day is easy, and I've learned 600 words." Alvaro: "It's fun, but after a year I still can't order food in English. It teaches words, not conversation." | 두 사람이 모두 인정할 만한 내용은 무엇인가요? | 단어를 배우는 데 도움이 된다 | 대화를 잘하게 된다 | 하루에 많은 시간이 필요하다
+M 이 앱을 쓸지 고민하는 친구에게 두 후기의 관점을 구분해 전하고, 친구의 목표에 따라 조언하세요. | 킴의 의견을 말했다;알바로의 의견을 말했다;목표에 따른 조언을 했다 | Kim says it's easy and she has learned six hundred words. Alvaro likes it too, but he argued that it doesn't teach conversation. So it depends on your goal. If you want to speak, I'd look for something else.

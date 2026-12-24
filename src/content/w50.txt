@@ -1,0 +1,91 @@
+W 자료 통합 | 종합 프로젝트 | 여러 자료의 관점을 견주고, 내 의견과 구분해 개요를 만듭니다.
+
+# 믿을 만한 자료 고르기 | 자료가 너무 많아 고르는 기준을 세웁니다.
+B I've collected fourteen articles. I'm drowning. | 기사 열네 개를 모았어요. 허우적대고 있어요.
+A Which ones are from the last three years? | 최근 3년 자료는 어떤 거예요?
+B About half. | 절반쯤이요.
+A Keep those, and check who paid for each study. | 그것만 남기고, 각 연구의 비용을 누가 댔는지 확인해요.
+B That gets me down to four. | 그럼 네 개로 줄어드네요.
+A Four good ones beat fourteen you haven't read. | 읽지 않은 열네 개보다 좋은 네 개가 나아요.
+Q 여자가 알려 준 자료 고르는 기준은 무엇인가요? | 발표 시기와 연구비를 댄 곳 | 글의 길이와 사진 | 글쓴이의 유명세
+P I'm drowning. | 허우적대고 있어요. | 일이나 자료에 '파묻혀 감당이 안 된다'는 비유예요. | 이메일에 파묻혀 있어요. | I'm drowning in emails. | I'm drowning in articles
+P Check who paid for each study. | 각 연구의 비용을 누가 댔는지 확인해요. | 누가 돈을 냈는지 알면 자료의 시선이 보여요. | 누가 이 글을 썼는지 확인해요. | Check who wrote this article. | Check who funded each study
+P That gets me down to four. | 그럼 네 개로 줄어드네요. | get down to는 줄여서 '~에 이르다'예요. | 그럼 두 가지 선택으로 줄어드네요. | That gets us down to two choices. | That leaves me with four
+M 건강 정보 기사 열 개를 모았습니다. 어떤 기준으로 줄일지 두 가지를 말하고 결과를 설명하세요. | 많아서 힘들다고 했다;기준 두 가지를 말했다;결과를 말했다 | I'm drowning in articles about coffee. First, I'll keep only the ones from the last five years. Then I'll check who paid for each study. If a coffee company did, I'll be careful with it. That gets me down to three.
+
+# 출처 밝혀 옮기기 | 다른 사람의 말을 내 글에 넣습니다.
+A This sentence sounds different from the rest. | 이 문장은 나머지와 느낌이 달라요.
+B I copied it from the report. | 보고서에서 베꼈어요.
+A Then put it in quotation marks, or say it in your own words. | 그럼 따옴표를 쓰거나 자기 말로 바꿔요.
+B "The author claims that most waste happens at home." | "글쓴이는 쓰레기 대부분이 가정에서 나온다고 주장한다."
+A Good. Now the reader knows whose idea it is. | 좋아요. 이제 누구 생각인지 독자가 알겠네요.
+B I'll add the page number, too. | 쪽수도 넣을게요.
+Q 여자가 고치게 한 문제는 무엇인가요? | 남의 문장을 출처 없이 쓴 것 | 문장이 너무 긴 것 | 쪽수가 틀린 것
+P Say it in your own words. | 자기 말로 바꿔요. | in your own words는 '베끼지 않고 자기 표현으로'예요. | 네 말로 설명해 줘. | Explain it in your own words. | Say that in your own words; Put it in your own words
+P The author claims that most waste happens at home. | 글쓴이는 쓰레기 대부분이 가정에서 나온다고 주장한다. | claim은 '아직 입증된 것은 아닌 주장'이라는 거리를 둬요. | 그 회사는 자사 차가 안전하다고 주장한다. | The company claims that its cars are safe. | The writer claims that most waste happens at home
+P The reader knows whose idea it is. | 누구 생각인지 독자가 알아요. | whose로 생각의 주인을 물어요. | 나는 이것이 누구의 가방인지 안다. | I know whose bag this is. | Now the reader knows whose idea it is
+M 'Sleeping late on weekends does not repair a week of lost sleep.' (Dr. Stone) 이 문장을 자기 말로 바꾸고 출처를 밝히세요. | 출처를 밝혔다;자기 말로 바꿨다;뜻이 달라지지 않았다 | Dr. Stone claims that you can't make up for a bad week of sleep on Sunday. In other words, sleeping late on weekends isn't enough. I put it in my own words, so the reader knows whose idea it is.
+
+# 두 자료 견주기 | 강연과 보고서의 관점이 다릅니다.
+B I compared the speaker and the report. They don't quite agree. | 강연자와 보고서를 견줘 봤어요. 꼭 맞지는 않아요.
+A On what? | 어떤 점에서요?
+B The speaker sees waste as a habit. The report sees it as a price problem. | 강연자는 낭비를 습관으로 보고, 보고서는 가격 문제로 봐요.
+A Could both be right? | 둘 다 맞을 수도 있지 않을까요?
+B Maybe. Cheap prices create the habit. | 그럴지도요. 싼 가격이 습관을 만드니까요.
+A That's your own idea. Say so clearly. | 그건 당신의 생각이네요. 분명히 그렇다고 밝혀요.
+Q 남자의 고유한 의견은 무엇인가요? | 싼 가격이 버리는 습관을 만든다 | 낭비는 습관이다 | 낭비는 가격 문제다
+P The speaker sees waste as a habit. | 강연자는 낭비를 습관으로 봐요. | see A as B는 'A를 B로 보다'라는 관점을 말해요. | 많은 사람이 실패를 끝으로 봐요. | Many people see failure as the end. | The speaker views waste as a habit
+P They don't quite agree. | 꼭 맞지는 않아요. | not quite로 정반대는 아니라는 점을 살려요. | 그건 꼭 같지는 않아요. | It's not quite the same. | They don't completely agree
+P Say so clearly. | 분명히 그렇다고 밝혀요. | so는 앞에서 말한 내용을 통째로 받아요. | 난 그렇게 생각해요. | I think so. | Say it clearly
+M 책은 '성공은 재능'이라 하고 인터뷰한 코치는 '성공은 시간'이라 합니다. 두 관점을 견주고 내 의견을 구분해 말하세요. | 책의 관점을 말했다;코치의 관점을 말했다;내 의견임을 밝혔다 | The book sees success as a gift, while the coach sees it as a question of time. They don't quite agree. In my own opinion, talent helps you start, but time keeps you going.
+
+# 개요 짜기 | 모은 내용을 순서대로 놓습니다.
+A Your outline has six main points. | 개요에 요점이 여섯 개네요.
+B Is that too many? | 너무 많나요?
+A For five minutes, yes. What holds them together? | 5분이면 그렇죠. 이것들을 하나로 묶는 게 뭐예요?
+B They all show that small changes work. | 모두 작은 변화가 효과 있다는 걸 보여 줘요.
+A Then that's your main point. The six are just examples. | 그럼 그게 요점이죠. 여섯 개는 예일 뿐이에요.
+B So I can pick the best two and drop the others. | 그럼 제일 좋은 둘을 고르고 나머지는 빼면 되겠네요.
+Q 남자가 찾은 진짜 요점은 무엇인가요? | 작은 변화가 효과 있다 | 예를 여섯 개 들어야 한다 | 발표는 5분이어야 한다
+P What holds them together? | 이것들을 하나로 묶는 게 뭐예요? | 흩어진 내용에서 중심 생각을 찾는 질문이에요. | 이 가족을 하나로 묶는 게 뭐예요? | What holds this family together? | What connects them?
+P They all show that small changes work. | 모두 작은 변화가 효과 있다는 걸 보여 줘요. | work는 '효과가 있다'라는 뜻으로도 자주 써요. | 두 연구 모두 휴식이 효과 있다는 걸 보여 줘요. | Both studies show that breaks work. | All of them show that small changes work
+P I can pick the best two and drop the others. | 제일 좋은 둘을 고르고 나머지는 빼면 되겠네요. | drop은 내용이나 계획에서 '빼다'예요. | 첫 부분은 두고 끝부분은 빼면 되겠네요. | I can keep the beginning and drop the ending. | So I can pick the best two and drop the rest
+R 강연과 보고서 발췌 | Talk (Lena Ortiz, chef): "I tell my students to cook less. An empty pan is a good sign." / Report (City Food Office, p. 12): "Homes that planned meals for the week threw away 40% less. Portion size had little effect." | 두 자료가 갈리는 지점은 무엇인가요? | 양을 줄이는 것이 효과가 있는지 | 음식 낭비를 줄여야 하는지 | 집에서 요리해야 하는지
+M 읽은 두 자료의 관점을 비교하는 개요를 세 줄로 쓰세요. 출처별 견해와 내 의견을 구분하세요. | 요리사의 견해를 출처와 함께 썼다;보고서의 견해를 숫자와 함께 썼다;내 의견을 따로 썼다 | First, chef Lena Ortiz sees cooking less as the answer. Second, the City Food Office claims that planning meals cut waste by forty percent, while portion size had little effect. Third, my own opinion: a plan comes first, because it tells you how much to cook.
+
+# 빈틈 찾기 | 개요에서 부족한 부분을 살핍니다.
+B What's missing from my argument? | 제 주장에서 빠진 게 뭘까요?
+A You assume everyone has a freezer. | 모두 냉동고가 있다고 가정하네요.
+B Don't they? | 다 있지 않아요?
+A Not students in shared houses. | 함께 사는 학생들은 아니죠.
+B I hadn't considered that. I'll admit it as a limit. | 그건 고려 못 했네요. 한계로 인정할게요.
+A Or offer them a different tip. | 아니면 그들에게 다른 방법을 주세요.
+Q 남자의 주장에 있던 빈틈은 무엇인가요? | 냉동고가 없는 사람을 생각하지 않았다 | 자료가 너무 오래되었다 | 결론이 없었다
+P What's missing from my argument? | 제 주장에서 빠진 게 뭘까요? | 칭찬이 아니라 빈틈을 부탁하는 질문이에요. | 이 수프에 빠진 게 뭘까요? | What's missing from this soup? | What is missing in my argument?
+P You assume everyone has a freezer. | 모두 냉동고가 있다고 가정하네요. | assume은 확인하지 않고 '당연하게 여기다'예요. | 넌 내가 돈이 있다고 가정하네. | You assume I have money. | You're assuming everyone has a freezer
+P I hadn't considered that. | 그건 고려 못 했네요. | 좋은 지적을 담백하게 받아들이는 말이에요. | 비용은 고려 못 했네요. | I hadn't considered the cost. | I didn't consider that
+M 친구가 '누구나 자전거로 출근하면 도시가 좋아진다'는 주장을 준비합니다. 가정한 것과 빠진 것을 짚고 보완책을 말하세요. | 가정을 짚었다;빠진 사람이나 상황을 말했다;보완책을 말했다 | You assume everyone lives close to work. What's missing is people with small children or bad knees. You could admit that as a limit, or offer them a different idea, like later buses.
+
+# 초고 읽고 고치기 | 쓴 글을 소리 내어 읽으며 다듬습니다.
+A Read it out loud. You'll hear the problems. | 소리 내어 읽어 봐요. 문제가 들릴 거예요.
+B "In addition, moreover, bread is also..." Oh dear. | "게다가, 더욱이, 빵은 또한..." 이런.
+A You used three words for one job. | 한 가지 일에 단어를 세 개나 썼네요.
+B I was trying to sound academic. | 학술적으로 들리게 하려고 했어요.
+A Clear is better than clever. | 멋 부린 것보다 분명한 게 나아요.
+B "Bread can also be frozen." | "빵은 얼릴 수도 있다."
+A There you go. | 바로 그거예요.
+Q 여자의 조언을 한마디로 하면 무엇인가요? | 분명하게 쓰기 | 어려운 말을 쓰기 | 길게 쓰기
+P Read it out loud. | 소리 내어 읽어 봐요. | 눈으로는 안 보이던 어색함이 귀로 들려요. | 다시 한번 읽어 봐요. | Read it one more time. | Read that out loud
+P I was trying to sound academic. | 학술적으로 들리게 하려고 했어요. | sound 뒤에는 형용사가 바로 와요. | 친절하게 들리게 하려고 했어요. | I was trying to sound friendly. | I wanted to sound academic
+P Clear is better than clever. | 멋 부린 것보다 분명한 게 나아요. | 글쓰기에서 자주 인용되는 조언이에요. | 늦는 게 안 하는 것보다 나아요. | Late is better than never. | Being clear is better than being clever
+M 다음 문장을 쉽고 분명하게 고치고 이유를 말하세요. 'It is the opinion of many people that exercise is a thing that is good.' | 짧게 고쳤다;뜻을 지켰다;고친 이유를 말했다 | Many people think exercise is good for you. I cut the extra words, because clear is better than clever. When I read the first one out loud, I could hear the problem.
+
+# 50주차 도전 | 도시의 밤을 주제로 한 강연의 일부입니다. 처음 듣는 말이에요.
+B When I was a child, I could see the Milky Way from my bedroom. | 어릴 때 저는 침실에서 은하수를 볼 수 있었습니다.
+B Today, eight out of ten people live under skies too bright to see it. | 오늘날 열 명 중 여덟 명은 너무 밝아 은하수를 볼 수 없는 하늘 아래 삽니다.
+B City planners tell me that light means safety. | 도시 계획가들은 빛이 곧 안전이라고 말합니다.
+B But one report found no drop in crime on brighter streets. | 하지만 한 보고서는 더 밝은 거리에서 범죄가 줄지 않았다고 밝혔습니다.
+B I'm not asking for darkness. I'm asking for lamps that point down, not up. | 저는 어둠을 바라는 게 아닙니다. 위가 아니라 아래를 비추는 등을 바랄 뿐입니다.
+Q 강연자가 실제로 제안한 것은 무엇인가요? | 아래를 비추는 등을 쓰기 | 밤에 등을 모두 끄기 | 거리를 더 밝게 하기
+R 보고서 발췌 | City Safety Office, 2024, p. 7: "After we installed 500 brighter lamps, crime did not change. However, 68% of residents said they felt safer, and evening walks rose by 25%. Feeling safe matters: people who walk more know their neighbors better." | 강연자와 달리 보고서가 밝은 등의 이점으로 본 것은 무엇인가요? | 주민이 더 안전하게 느끼고 더 많이 걷는다 | 범죄가 크게 줄었다 | 전기 요금이 줄었다
+M 강연과 보고서의 관점을 비교하는 짧은 개요를 쓰세요. 두 출처의 견해와 내 의견을 분명히 구분하세요. | 강연자의 견해를 썼다;보고서의 견해를 썼다;내 의견임을 밝혔다 | The speaker sees bright cities as a loss, and he wants lamps that point down. The City Safety Office agrees that crime did not change, but it claims that people felt safer and walked more. In my own opinion, both can be right. Lamps that point down could give us safe streets and dark skies.

@@ -1,0 +1,91 @@
+W 생활 종합 | 생활 요청 | 동아리에 가입하고 행사에 참여하며 지금까지 배운 말을 이어 씁니다.
+
+# 가입 문의하기 | 문화센터 접수처에서 사진 수업을 알아봅니다.
+A Hello. How can I help? | 안녕하세요. 무엇을 도와드릴까요?
+B I'd like to join the photo class. | 사진 수업에 등록하고 싶어요.
+A Great. It's on Wednesday evenings. | 좋아요. 수요일 저녁이에요.
+B How much does it cost? | 비용이 얼마예요?
+A It's thirty dollars a month. | 한 달에 30달러예요.
+B Do I need my own camera? | 제 카메라가 있어야 하나요?
+A No, a phone is fine. | 아니요, 휴대폰이면 돼요.
+Q 수업에 필요한 것은 무엇인가요? | 휴대폰만 있어도 된다 | 반드시 카메라가 있어야 한다 | 삼각대가 필요하다
+P I'd like to join the photo class. | 사진 수업에 등록하고 싶어요. | join 뒤에는 to나 in 없이 바로 모임 이름이 와요. | 등산 동아리에 가입하고 싶어요. | I'd like to join the hiking club. | I want to join the photo class; I'd like to sign up for the photo class
+P How much does it cost? | 비용이 얼마예요? | How much is it?도 같은 뜻이에요. | 시간이 얼마나 걸려요? | How long does it take? | How much is it?
+P Do I need my own camera? | 제 카메라가 있어야 하나요? | my own은 '내 소유의'라는 뜻이에요. | 표가 있어야 하나요? | Do I need a ticket? | Do I need to bring my own camera?; Do I need a camera?
+M 요리 수업에 등록하고 싶다고 말하고, 비용과 준비물을 물어보세요. | 등록하고 싶다고 했다;비용을 물었다;준비물을 물었다 | I'd like to join the cooking class. How much does it cost? Do I need my own apron?
+
+# 신청서 쓰기 | 직원이 신청서 작성을 도와줍니다.
+A Please fill out this form. | 이 신청서를 작성해 주세요.
+B Can I borrow a pen? | 펜 좀 빌릴 수 있을까요?
+A Here you go. | 여기요.
+B What should I write here? | 여기에는 뭘 써야 하나요?
+A Your phone number. | 전화번호요.
+B Okay. I think I'm done. | 네. 다 된 것 같아요.
+Q 남자가 빌린 것은 무엇인가요? | 펜 | 휴대폰 | 신청서
+P Can I borrow a pen? | 펜 좀 빌릴 수 있을까요? | 내가 빌리는 것은 borrow, 상대가 빌려주는 것은 lend예요. | 충전기 좀 빌릴 수 있을까요? | Can I borrow a charger? | Could I borrow a pen?; Can I borrow your pen?; Can you lend me a pen?
+P What should I write here? | 여기에는 뭘 써야 하나요? | should로 물으면 '어떻게 하면 좋을지' 조언을 구하는 말이 돼요. | 뭘 가져와야 하나요? | What should I bring? | What do I write here?; What should I put here?
+P I think I'm done. | 다 된 것 같아요. | I think를 붙이면 말투가 부드러워져요. | 길을 잃은 것 같아요. | I think I'm lost. | I think I'm finished; I think it's done
+M 신청서를 쓰다가 막혔습니다. 펜을 빌리고, 어느 칸에 무엇을 쓰는지 물어보세요. | 펜을 빌려 달라고 했다;무엇을 써야 하는지 물었다 | Excuse me, can I borrow a pen? And what should I write here?
+
+# 초대하기 | 친구를 주말 행사에 초대합니다.
+B Are you free this Saturday? | 이번 토요일에 시간 있어?
+A I think so. Why? | 그럴 것 같아. 왜?
+B We're having a small party. | 작은 파티를 하거든.
+B Would you like to come? | 올래?
+A I'd love to! Where is it? | 정말 가고 싶어! 어디서 해?
+B At my place, around six. | 우리 집에서, 여섯 시쯤.
+Q 파티는 어디에서 열리나요? | 말한 사람의 집 | 식당 | 문화센터
+P Are you free this Saturday? | 이번 토요일에 시간 있어? | this를 쓰면 앞에 on을 붙이지 않아요. | 오늘 밤에 시간 있어? | Are you free tonight? | Do you have time this Saturday?; Are you available this Saturday?
+P We're having a small party. | 작은 파티를 하거든. | 이미 정해진 가까운 계획은 be -ing로 말해요. | 우리 저녁 식사 모임을 하거든. | We're having a dinner. | We're going to have a small party; We are throwing a small party
+P Would you like to come? | 올래? | Do you want to come?보다 정중한 초대예요. | 같이할래? | Would you like to join us? | Do you want to come?
+M 친구를 일요일 점심에 초대하고, 장소와 시간을 알려 주세요. | 시간이 있는지 물었다;초대했다;장소나 시간을 알려 줬다 | Are you free this Sunday? We're having lunch at my place around noon. Would you like to come?
+
+# 준비물 묻기 | 파티 전날, 친구에게 연락합니다.
+B Should I bring anything? | 뭐 좀 가져갈까?
+A Maybe some drinks. | 음료 조금?
+B No problem. How many people are coming? | 좋아. 몇 명이나 와?
+A About eight. | 여덟 명쯤.
+B What time should I be there? | 몇 시까지 가면 돼?
+A Six, but you can come early. | 여섯 시인데 일찍 와도 돼.
+Q 파티에 오는 사람은 몇 명쯤인가요? | 여덟 명 | 여섯 명 | 열 명
+P Should I bring anything? | 뭐 좀 가져갈까? | 초대받았을 때 거의 항상 하는 인사예요. | 미리 전화할까? | Should I call first? | Can I bring anything?; Do I need to bring anything?; Should I bring something?
+P How many people are coming? | 몇 명이나 와? | 가까운 미래의 일이라 are coming을 써요. | 몇 명이나 기다리고 있어? | How many people are waiting? | How many people will come?
+P What time should I be there? | 몇 시까지 가면 돼? | be there는 '거기 도착해 있다'는 뜻이에요. | 몇 시에 출발하면 돼? | What time should I leave? | When should I be there?; What time should I come?; What time should I get there?
+R 동아리 공지 | Hiking Club News. This Sunday's hike starts at 8 a.m. at North Gate. Bring water and a light jacket. If it rains, we will go to the climbing gym instead. | 비가 오면 어떻게 되나요? | 실내 암장으로 간다 | 등산이 취소된다 | 시간이 늦춰진다
+M 등산 모임에 가기 전입니다. 준비물, 인원, 도착 시각을 물어보세요. | 준비물을 물었다;인원을 물었다;시각을 물었다 | Should I bring anything? How many people are coming? And what time should I be there?
+
+# 변경 알리기 | 갑자기 일이 생겨 일정을 바꿔야 합니다.
+B Hi, something came up. | 안녕, 일이 좀 생겼어.
+A Oh no. Is everything okay? | 저런. 괜찮아?
+B Yes, but I'll be thirty minutes late. | 응, 그런데 30분 늦을 것 같아.
+A That's fine. Take your time. | 괜찮아. 천천히 와.
+B Please start without me. | 나 빼고 먼저 시작해.
+A Okay. See you soon. | 알았어. 이따 봐.
+Q 남자에게 생긴 변화는 무엇인가요? | 30분 늦는다 | 오지 못한다 | 장소를 바꾼다
+P Something came up. | 일이 좀 생겼어. | 자세한 이유를 말하기 어려울 때 쓰는 편리한 표현이에요. | 문제가 좀 생겼어. | A problem came up. | Something has come up; Something's come up
+P I'll be thirty minutes late. | 30분 늦을 것 같아. | 늦는 시간은 late 바로 앞에 넣어요. | 조금 늦을 것 같아. | I'll be a little late. | I'm going to be thirty minutes late; I'll be half an hour late
+P Please start without me. | 나 빼고 먼저 시작해. | without은 '~ 없이'예요. | 나 빼고 먼저 먹어. | Please eat without me. | Start without me; You can start without me; Go ahead and start without me
+M 모임에 한 시간 늦는다고 알리고, 먼저 식사하라고 말해 보세요. | 일이 생겼다고 했다;얼마나 늦는지 말했다;먼저 먹으라고 했다 | Sorry, something came up. I'll be an hour late. Please eat without me.
+
+# 감사 인사하기 | 파티가 끝나고 집에 갈 시간입니다.
+B I should get going. | 이제 가 봐야겠어.
+A Already? Thanks for coming. | 벌써? 와 줘서 고마워.
+B Thanks for having me. | 초대해 줘서 고마워.
+A Any time. Did you try the cake? | 언제든지. 케이크 먹어 봤어?
+B Yes! Everything was delicious. | 응! 전부 맛있었어.
+A Take some home, then. | 그럼 좀 가져가.
+Q 여자가 가져가라고 한 것은 무엇인가요? | 케이크 | 음료 | 꽃
+P I should get going. | 이제 가 봐야겠어. | 자리를 뜰 때 자연스럽게 꺼내는 말이에요. | 이제 자야겠어. | I should go to bed. | I should go; I have to go; I need to get going
+P Thanks for having me. | 초대해 줘서 고마워. | 집에 초대해 준 사람에게 하는 인사예요. | 도와줘서 고마워. | Thanks for helping me. | Thank you for having me; Thanks for inviting me; Thank you for inviting me
+P Everything was delicious. | 전부 맛있었어. | everything은 단수라서 were가 아니라 was를 써요. | 전부 완벽했어. | Everything was perfect. | It was all delicious; The food was delicious
+M 저녁 초대가 끝났습니다. 가야 한다고 말하고, 감사와 음식 칭찬을 전하세요. | 가야 한다고 했다;초대에 감사했다;음식을 칭찬했다 | I should get going. Thanks for having me. Everything was delicious.
+
+# 4주차 도전 | 행사 담당자가 남긴 음성 메시지입니다. 처음 듣는 말이에요.
+A Hi, this is Grace from the photo club. | 안녕하세요, 사진 동아리 그레이스예요.
+A Our trip is still on Saturday, but the place has changed. | 나들이는 그대로 토요일이지만 장소가 바뀌었어요.
+A We're going to the old market, not the park. | 공원이 아니라 옛 시장으로 가요.
+A Let's meet at the south exit at ten. | 10시에 남쪽 출구에서 만나요.
+A Please call me back if you can't come. | 못 오시면 저에게 전화해 주세요.
+Q 바뀐 것은 무엇인가요? | 가는 장소 | 요일 | 동아리 담당자
+R 신청 확인 메일 | Thank you for joining the photo club. Your first class is on May 7 at 6:30 p.m. in Room 204. The class fee is $30. You can pay by card on the first day. | 수업료는 언제 내나요? | 첫 수업 날 | 신청할 때 | 매주 수요일
+M 그레이스에게 답장을 쓰세요. 참석한다고 하고, 만나는 장소를 확인하고, 준비물을 물으세요. | 참석한다고 했다;장소나 시각을 확인했다;준비물을 물었다 | Hi Grace, I'd love to come. Just to check, we meet at the south exit at ten? Should I bring anything?

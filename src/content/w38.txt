@@ -1,0 +1,91 @@
+W 절차 이해 | 정보 파악 | 처음 하는 사람도 따라 할 수 있게 순서를 설명합니다.
+
+# 첫 단계 알려 주기 | 새 커피 기계 사용법을 묻습니다.
+B How does this machine work? | 이 기계 어떻게 써요?
+A First, make sure there's water in the tank. | 먼저 물통에 물이 있는지 확인하세요.
+B Okay, it's full. | 네, 가득 찼어요.
+A Next, put your cup here and press the middle button. | 다음으로 컵을 여기 놓고 가운데 버튼을 누르세요.
+B Nothing's happening. | 아무 일도 안 생기는데요.
+A Give it a few seconds. It has to warm up. | 몇 초만 기다리세요. 데워져야 해요.
+Q 버튼을 눌러도 바로 커피가 나오지 않은 까닭은 무엇인가요? | 기계가 데워지는 중이라서 | 물이 없어서 | 다른 버튼을 눌러서
+P How does this machine work? | 이 기계 어떻게 써요? | work는 기계가 '작동하다'예요. | 이 앱은 어떻게 써요? | How does this app work? | How do I use this machine?
+P Make sure there's water in the tank. | 물통에 물이 있는지 확인하세요. | make sure로 꼭 확인할 것을 알려 줘요. | 방에 아무도 없는지 확인하세요. | Make sure there's nobody in the room. | First, make sure there's water in the tank
+P Give it a few seconds. | 몇 초만 기다리세요. | give it 뒤에 시간을 넣으면 '그만큼 기다려 보라'예요. | 하루만 기다려 보세요. | Give it a day. | Wait a few seconds
+M 집에 있는 기계 하나를 처음 쓰는 손님에게 설명하세요. 확인할 것, 할 일, 기다릴 시간을 넣으세요. | 먼저 확인할 것을 말했다;순서대로 말했다;기다리는 시간을 말했다 | First, make sure the washing machine door is closed. Next, turn this to forty degrees and press the green button. Give it a few seconds. It takes about an hour.
+
+# 순서와 주의점 말하기 | 요리를 가르쳐 줍니다.
+A Now add the eggs slowly. | 이제 달걀을 천천히 넣어.
+B All at once? | 한꺼번에?
+A No, add them one at a time. Otherwise, it won't mix well. | 아니, 하나씩 넣어. 안 그러면 잘 안 섞여.
+B Okay. When do I add the flour? | 알았어. 밀가루는 언제 넣어?
+A Not until the butter has cooled. | 버터가 식은 다음에.
+B Good thing I asked! | 물어보길 잘했네!
+Q 밀가루는 언제 넣어야 하나요? | 버터가 식은 뒤 | 달걀보다 먼저 | 버터가 뜨거울 때
+P Add them one at a time. | 하나씩 넣어. | at a time은 '한 번에'라는 단위예요. | 한 번에 두 명씩 불러. | Call them two at a time. | No, add them one at a time; Add them one by one
+P Otherwise, it won't mix well. | 안 그러면 잘 안 섞여. | otherwise 뒤에 지키지 않았을 때의 결과를 넣어요. | 안 그러면 우리 늦을 거야. | Otherwise, we'll be late. | If not, it won't mix well
+P When do I add the flour? | 밀가루는 언제 넣어? | 절차를 물을 때는 현재형 do I로 충분해요. | 소금은 언제 넣어? | When do I add the salt? | When should I add the flour?
+M 자신 있는 요리를 하나 골라 순서와 주의점을 설명하세요. Otherwise를 한 번 쓰세요. | 순서대로 말했다;주의점을 말했다;지키지 않을 때의 결과를 말했다 | First, boil the water with a little salt. Add the noodles slowly, not all at once. Otherwise, they'll stick together. Take them out after eight minutes.
+
+# 막힌 곳 찾기 | 프린터 연결이 되지 않습니다.
+B I followed all the steps, but it still won't print. | 순서대로 다 했는데 그래도 인쇄가 안 돼요.
+A Did you restart it after the update? | 업데이트 후에 다시 켰어요?
+B Oh, the instructions didn't mention that. | 아, 설명서에는 그런 말이 없었어요.
+A They never do. Try turning it off and on again. | 원래 안 써 있어요. 껐다가 다시 켜 보세요.
+B It's working now! | 이제 돼요!
+A Great. You should add that to the notes. | 잘됐네요. 메모에 그걸 추가해 두세요.
+Q 설명서에 빠져 있던 단계는 무엇인가요? | 업데이트 뒤 다시 켜기 | 종이 넣기 | 비밀번호 입력하기
+P I followed all the steps, but it still won't print. | 순서대로 다 했는데 그래도 인쇄가 안 돼요. | won't는 물건이 말을 듣지 않을 때도 써요. | 순서대로 다 했는데 그래도 열리지 않아요. | I followed all the steps, but it still won't open. | I followed every step, but it still won't print
+P The instructions didn't mention that. | 설명서에는 그런 말이 없었어요. | mention 뒤에는 about 없이 바로 대상이 와요. | 메일에는 가격 말이 없었어요. | The email didn't mention the price. | The instructions don't mention that
+P Try turning it off and on again. | 껐다가 다시 켜 보세요. | try -ing는 '시험 삼아 해 보다'예요. | 다른 콘센트를 써 보세요. | Try using a different outlet. | Turn it off and on again
+M 앱이 열리지 않아 고객 센터에 문의합니다. 해 본 일과 결과를 말하고 빠진 단계가 있는지 물어보세요. | 해 본 일을 말했다;아직 안 된다고 했다;빠진 단계를 물었다 | I followed all the steps, but the app still won't open. I tried turning my phone off and on again. Did I miss a step? The instructions didn't mention anything else.
+
+# 신청 절차 안내하기 | 도서관 카드 만드는 법을 설명합니다.
+A What do I need to get a library card? | 도서관 카드를 만들려면 뭐가 필요해요?
+B You need to fill out this form and show some ID. | 이 양식을 쓰고 신분증을 보여 주셔야 해요.
+A Is a student card okay? | 학생증도 되나요?
+B Yes, as long as it has your photo on it. | 네, 사진이 있기만 하면요.
+A And when can I borrow books? | 책은 언제 빌릴 수 있어요?
+B Once your card is ready, you can start right away. | 카드가 준비되면 바로 시작하실 수 있어요.
+Q 신분증으로 인정받는 조건은 무엇인가요? | 사진이 있을 것 | 주소가 있을 것 | 여권일 것
+P What do I need to get a library card? | 도서관 카드를 만들려면 뭐가 필요해요? | 절차를 시작하기 전에 준비물부터 물어요. | 계좌를 만들려면 뭐가 필요해요? | What do I need to open an account? | What do I need for a library card?
+P You need to fill out this form and show some ID. | 이 양식을 쓰고 신분증을 보여 주셔야 해요. | fill out은 빈칸을 '채워 작성하다'예요. | 이 종이에 서명하고 기다리셔야 해요. | You need to sign this paper and wait. | You have to fill out this form and show some ID
+P Once your card is ready, you can start right away. | 카드가 준비되면 바로 시작하실 수 있어요. | once는 '일단 ~하면'이라는 순서를 나타내요. | 비용을 내면 안으로 들어가실 수 있어요. | Once you pay, you can go inside. | As soon as your card is ready, you can start
+R 이용 설명서 | How to rent a city bike: 1. Download the app and add a card. 2. Scan the code on the bike. 3. Wait for the green light, then pull the bike out. 4. Return it to any station. Your trip is not finished until the light turns red. | 반납이 끝났는지 어떻게 알 수 있나요? | 불이 빨간색으로 바뀐다 | 불이 초록색으로 바뀐다 | 앱에서 전화가 온다
+M 읽은 자전거 대여 방법을 할머니께 설명해 드리세요. 네 단계를 쉬운 말로, 반납 확인 방법까지 넣으세요. | 준비 단계를 말했다;빌리는 순서를 말했다;반납 확인을 말했다 | First, get the app and add your card. Next, scan the code on the bike. Once the light turns green, pull the bike out. When you return it, make sure the light turns red. Otherwise, you'll keep paying.
+
+# 빠진 단계 보완하기 | 동료가 쓴 사용 안내를 검토합니다.
+A Can a new person follow this guide? | 처음 온 사람이 이 안내를 따라 할 수 있을까요?
+B Almost. There's a step missing between two and three. | 거의요. 2번과 3번 사이에 한 단계가 빠졌어요.
+A Which one? | 뭐가요?
+B You have to save the file before you close it. | 파일을 닫기 전에 저장해야 하잖아요.
+A Of course! I do it without thinking. | 맞네요! 저는 생각 없이 하거든요.
+B That's the hard part about writing instructions. | 설명서 쓰기가 그래서 어려운 거죠.
+Q 여자가 그 단계를 빠뜨린 까닭은 무엇인가요? | 너무 익숙해서 의식하지 못해 | 중요하지 않다고 생각해서 | 방법을 몰라서
+P There's a step missing between two and three. | 2번과 3번 사이에 한 단계가 빠졌어요. | missing을 뒤에 붙여 '빠져 있다'고 말해요. | 이 상자에 부품이 하나 빠졌어요. | There's a part missing from this box. | A step is missing between two and three
+P You have to save the file before you close it. | 파일을 닫기 전에 저장해야 해요. | before로 놓치기 쉬운 순서를 강조해요. | 들어가기 전에 손을 씻어야 해요. | You have to wash your hands before you go in. | You need to save the file before you close it
+P I do it without thinking. | 저는 생각 없이 하거든요. | without -ing는 '~하지 않고'예요. | 그녀는 묻지도 않고 떠났어요. | She left without asking. | I do that without thinking
+M 동료의 안내에 '1. 비밀번호 입력 2. 문 열기 3. 불 켜기'만 있습니다. 경보를 끄는 단계가 빠졌다고 알리고 고쳐 말하세요. | 빠진 단계가 있다고 했다;어디에 들어가야 하는지 말했다;이유나 결과를 말했다 | There's a step missing between two and three. You have to turn off the alarm before you turn on the lights. Otherwise, the police will come.
+
+# 이해했는지 확인하기 | 신입에게 마감 절차를 알려 줍니다.
+B So that's how we close the store. Any questions? | 이렇게 가게를 닫아요. 질문 있어요?
+A Can I walk through it once to make sure? | 확인차 제가 한번 처음부터 해 봐도 될까요?
+B Please do. | 그럼요.
+A I count the cash, lock the back door, and then set the alarm. | 현금을 세고, 뒷문을 잠그고, 그다음 경보를 켜요.
+B In what order do you turn off the lights? | 불은 어느 순서에 끄죠?
+A After the back door, but before the alarm. | 뒷문 다음에, 경보 전에요.
+B Perfect. You've got it. | 완벽해요. 다 아시네요.
+Q 불은 언제 꺼야 하나요? | 뒷문을 잠근 뒤 경보를 켜기 전 | 현금을 세기 전 | 경보를 켠 뒤
+P That's how we close the store. | 이렇게 가게를 닫아요. | That's how로 설명을 마무리해요. | 이렇게 우리가 만났어요. | That's how we met. | So that's how we close the store
+P Can I walk through it once to make sure? | 확인차 제가 한번 처음부터 해 봐도 될까요? | walk through는 절차를 '차례대로 짚어 보다'예요. | 확인차 그걸 다시 읽어 봐도 될까요? | Can I read it again to make sure? | Could I walk through it once to make sure?
+P You've got it. | 다 아시네요. | 상대가 제대로 이해했다고 확인해 주는 말이에요. | 거의 다 됐어요. | You've almost got it. | You got it
+M 파일을 백업하는 순서를 배웠습니다. 배운 내용을 처음부터 짚어 보며 맞는지 확인받으세요. | 짚어 보겠다고 했다;순서대로 말했다;확인을 구했다 | Can I walk through it once to make sure? I save my work, plug in the drive, and copy the folder. Then I check the date before I take the drive out. Did I miss a step?
+
+# 38주차 도전 | 비행기 안에서 나오는 안내입니다. 처음 듣는 말이에요.
+A In a few minutes, we will hand out entry cards. | 잠시 후 입국 카드를 나누어 드리겠습니다.
+A Please fill out one card per family, not one per person. | 한 사람이 아니라 한 가족에 한 장씩 작성해 주십시오.
+A Write your passport number exactly as it appears, using capital letters. | 여권 번호를 적힌 그대로 대문자로 써 주십시오.
+A Do not sign the card yet. You must sign it in front of an officer. | 아직 서명하지 마십시오. 직원 앞에서 서명하셔야 합니다.
+A If you make a mistake, please ask for a new card. Do not cross anything out. | 실수하시면 새 카드를 요청해 주십시오. 줄을 그어 지우지 마십시오.
+Q 비행기 안에서 하지 말아야 할 일은 무엇인가요? | 카드에 서명하기 | 여권 번호 쓰기 | 새 카드 요청하기
+R 설치 안내 | Wall shelf: 1. Mark two points on the wall, 40 cm apart. 2. Screw the metal bars into the wall. 3. Place the board on the bars. 4. Put your books on the shelf. Note: the shelf can hold 15 kg. Never install it above a bed. | 이 안내에서 빠졌다고 볼 수 있는 단계는 무엇인가요? | 선반 판을 막대에 고정하기 | 벽에 위치 표시하기 | 막대를 벽에 박기
+M 읽은 설치 안내를 친구에게 설명하면서 빠진 단계를 보완하고, 주의점을 하나 말하세요. | 순서대로 설명했다;판을 고정하는 단계를 넣었다;주의점을 말했다 | First, mark two points on the wall and screw in the metal bars. Next, place the board on top. There's a step missing here. You have to fix the board to the bars before you add any books. And never put it above a bed.

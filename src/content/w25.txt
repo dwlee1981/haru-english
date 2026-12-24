@@ -1,0 +1,91 @@
+W 상품 비교 | 쇼핑과 서비스 | 두 상품의 장단점을 비교하고 우선순위에 맞게 추천합니다.
+
+# 원하는 조건 말하기 | 전자 제품 매장에서 노트북을 봅니다.
+A Hi there. What are you looking for in a laptop? | 안녕하세요. 어떤 노트북을 찾으세요?
+B Something light that I can carry to work. | 출근할 때 들고 다닐 가벼운 거요.
+A Do you have a budget in mind? | 생각하신 예산이 있나요?
+B Around eight hundred, if possible. | 가능하면 800 정도요.
+A How important is battery life to you? | 배터리 시간은 얼마나 중요하세요?
+B Very. I'm often away from my desk. | 아주요. 자리를 비울 때가 많거든요.
+Q 남자에게 중요하지 않다고 볼 수 있는 것은 무엇인가요? | 큰 화면 | 가벼운 무게 | 긴 배터리 시간
+P Something light that I can carry to work. | 출근할 때 들고 다닐 가벼운 거요. | something 뒤에 형용사를 놓고 that으로 용도를 붙여요. | 매일 입을 따뜻한 거요. | Something warm that I can wear every day. | Something light I can carry to work
+P Do you have a budget in mind? | 생각하신 예산이 있나요? | have ~ in mind는 '마음에 두고 있다'예요. | 생각하신 색이 있나요? | Do you have a color in mind? | What's your budget?
+P How important is battery life to you? | 배터리 시간은 얼마나 중요하세요? | 상대의 우선순위를 알아내는 좋은 질문이에요. | 가격은 얼마나 중요하세요? | How important is the price to you? | Is battery life important to you?
+M 매장에서 가방을 찾습니다. 용도, 예산, 가장 중요한 조건을 직원에게 말하세요. | 용도를 말했다;예산을 말했다;중요한 조건을 말했다 | I'm looking for a bag. Something strong that I can take on trips. My budget is around sixty dollars. The size is very important to me.
+
+# 두 제품 비교하기 | 친구와 청소기 두 개를 견주어 봅니다.
+A This one is much quieter. | 이게 훨씬 조용해.
+B But that one has stronger power. | 하지만 저게 힘이 더 세.
+A They're almost the same price. | 가격은 거의 같아.
+B We have a cat, so power matters more. | 우린 고양이가 있으니 힘이 더 중요해.
+A True, but it isn't as easy to clean. | 맞아, 하지만 청소하기는 덜 쉬워.
+B I can live with that. | 그건 감수할 수 있어.
+Q 남자가 힘이 센 제품을 원하는 이유는 무엇인가요? | 고양이를 키워서 | 집이 넓어서 | 값이 더 싸서
+P They're almost the same price. | 가격은 거의 같아. | same 앞에 almost를 넣어 작은 차이를 나타내요. | 크기는 거의 같아. | They're almost the same size. | The prices are almost the same
+P It isn't as easy to clean. | 청소하기는 덜 쉬워. | not as ~는 '그만큼 ~하지는 않다'예요. | 쓰기는 덜 쉬워. | It isn't as easy to use. | It's not as easy to clean
+P I can live with that. | 그건 감수할 수 있어. | 마음에 꼭 들지는 않아도 참을 만하다는 말이에요. | 소음은 감수할 수 있어. | I can live with the noise. | I could live with that
+M 휴대폰 두 개를 비교합니다. 하나는 카메라가 좋고 하나는 가볍습니다. 친구에게 비교해 말하고 하나를 고르세요. | 한 제품의 장점을 말했다;다른 제품의 장점을 말했다;고른 이유를 말했다 | They're almost the same price. This one has a better camera, but it isn't as light. I take a lot of photos, so I can live with that.
+
+# 후기 읽고 판단하기 | 온라인 후기를 보며 이야기합니다.
+B According to the reviews, it breaks easily. | 후기를 보면 쉽게 고장 난대.
+A How many people said that? | 몇 명이나 그랬는데?
+B Three out of about two hundred. | 200명쯤 중에 세 명.
+A That's not many. What do the others say? | 많지는 않네. 다른 사람들은 뭐래?
+B Most of them are happy with it. | 대부분 만족한대.
+A Then I wouldn't worry too much. | 그럼 난 크게 걱정하지 않겠어.
+Q 여자가 걱정하지 않는 이유는 무엇인가요? | 불만을 쓴 사람이 적어서 | 후기를 믿지 않아서 | 보증 기간이 길어서
+P According to the reviews, it breaks easily. | 후기를 보면 쉽게 고장 난대. | According to로 정보의 출처를 밝혀요. | 직원 말로는 잘 팔린대. | According to the staff, it sells well. | The reviews say it breaks easily
+P Most of them are happy with it. | 대부분 만족한대. | 정해진 무리의 대부분은 most of them이라고 해요. | 그들 중 일부는 불만이래. | Some of them are unhappy with it. | Most people are happy with it
+P I wouldn't worry too much. | 난 크게 걱정하지 않겠어. | '내가 너라면'이라는 뜻이 담긴 부드러운 조언이에요. | 난 너무 오래 기다리지 않겠어. | I wouldn't wait too long. | Then I wouldn't worry too much
+M 사려는 의자에 좋은 후기가 많고 색이 다르다는 불만이 몇 개 있습니다. 친구에게 후기를 요약하고 의견을 말하세요. | 후기를 출처로 말했다;대부분의 의견을 말했다;자기 판단을 말했다 | According to the reviews, the color is a little different from the photo. But most of them are happy with it. I wouldn't worry too much.
+
+# 사양 확인하기 | 매장에서 카메라의 자세한 사양을 묻습니다.
+B Does this come with a memory card? | 이거 메모리 카드가 딸려 오나요?
+A No, that's sold separately. | 아니요, 그건 따로 판매해요.
+B What about the warranty? | 보증은요?
+A Two years, and it covers parts and labor. | 2년이고 부품과 수리비가 포함돼요.
+B Is it waterproof? | 방수인가요?
+A It can handle rain, but don't put it in water. | 비는 괜찮지만 물에 넣지는 마세요.
+Q 카메라에 대해 맞는 것은 무엇인가요? | 비를 맞아도 된다 | 물속에서 쓸 수 있다 | 메모리 카드가 들어 있다
+P Does this come with a memory card? | 이거 메모리 카드가 딸려 오나요? | come with는 '함께 들어 있다'예요. | 이거 충전기가 딸려 오나요? | Does this come with a charger? | Does it come with a memory card?
+P That's sold separately. | 그건 따로 판매해요. | 광고 끝에 작게 적혀 있는 표현이기도 해요. | 배터리는 따로 판매해요. | Batteries are sold separately. | No, that's sold separately; It's sold separately
+P It can handle rain. | 비는 괜찮아요. | handle은 어떤 조건을 '견뎌 내다'라는 뜻이에요. | 추운 날씨는 괜찮아요. | It can handle cold weather. | It's okay in the rain
+R 이어폰 사양표 | Model S: $49, 6 hours, 40 g, no case, 1-year warranty. Model T: $79, 10 hours, 52 g, case included, 2-year warranty. Both work with all phones. Only Model T can be used in the rain. | 두 제품의 공통점은 무엇인가요? | 모든 휴대폰에서 쓸 수 있다 | 케이스가 들어 있다 | 비 오는 날 쓸 수 있다
+M 매일 밖에서 달리는 친구에게 읽은 두 제품 가운데 하나를 추천하세요. | 추천하는 제품을 말했다;친구의 필요와 연결했다;단점이나 가격 차이도 말했다 | I'd recommend Model T, because you run outside every day. It can handle rain, and the battery lasts ten hours. It's thirty dollars more, but it comes with a case.
+
+# 추천하기 | 부모님께 드릴 선물을 고르는 손님을 돕습니다.
+B I'm trying to decide between these two tablets. | 이 두 태블릿 중에 고르고 있어요.
+A Who is it for? | 누가 쓰실 건가요?
+B My parents. They just want to watch videos. | 부모님이요. 영상만 보고 싶어 하세요.
+A In that case, I'd recommend the bigger one. | 그렇다면 더 큰 걸 추천해요.
+B Even though it's older? | 더 오래된 모델인데도요?
+A Yes. A big screen will be more useful than a fast chip. | 네. 빠른 칩보다 큰 화면이 더 유용할 거예요.
+Q 여자가 큰 태블릿을 추천한 근거는 무엇인가요? | 영상을 보는 데 큰 화면이 유용해서 | 최신 모델이라서 | 속도가 더 빨라서
+P I'm trying to decide between these two tablets. | 이 두 태블릿 중에 고르고 있어요. | 둘 사이의 선택이므로 between을 써요. | 이 두 색 중에 고르고 있어요. | I'm trying to decide between these two colors. | I can't decide between these two tablets
+P In that case, I'd recommend the bigger one. | 그렇다면 더 큰 걸 추천해요. | 들은 조건을 받아 In that case로 이어요. | 그렇다면 더 싼 걸 추천해요. | In that case, I'd recommend the cheaper one. | In that case, I recommend the bigger one
+P A big screen will be more useful than a fast chip. | 빠른 칩보다 큰 화면이 더 유용할 거예요. | 상대에게 쓸모 있는 것을 견주어 근거로 삼아요. | 새 모델보다 긴 보증이 더 유용할 거예요. | A long warranty will be more useful than a new model. | A big screen is more useful than a fast chip
+M 처음 자전거를 사는 친구가 가벼운 것과 튼튼한 것을 두고 고민합니다. 용도를 묻고 추천하세요. | 용도를 물었다;조건을 받아 추천했다;근거를 비교로 말했다 | What do you need it for? Just going to school? In that case, I'd recommend the strong one. A strong frame will be more useful than a light one.
+
+# 살지 말지 결정하기 | 마지막으로 가격을 두고 고민합니다.
+A It's nice, but it's over my budget. | 좋긴 한데 예산을 넘어요.
+B It goes on sale next week. | 다음 주에 할인해요.
+A Really? By how much? | 정말요? 얼마나요?
+B Fifteen percent off. | 15퍼센트 할인이요.
+A Then I'll hold off until next week. | 그럼 다음 주까지 미룰게요.
+B Smart. I can set one aside for you. | 현명하시네요. 하나 따로 빼 둘게요.
+Q 여자는 어떻게 하기로 했나요? | 할인할 때까지 기다리기 | 지금 바로 사기 | 다른 가게에 가기
+P It's over my budget. | 예산을 넘어요. | 비싸다고 하는 것보다 예의 있고 분명한 말이에요. | 내 한도를 넘어요. | It's over my limit. | That's over my budget
+P I'll hold off until next week. | 다음 주까지 미룰게요. | hold off는 결정을 '잠시 미루다'예요. | 가격이 내려갈 때까지 미룰게요. | I'll hold off until the price drops. | I'll wait until next week
+P I can set one aside for you. | 하나 따로 빼 둘게요. | set aside는 누군가를 위해 '따로 두다'예요. | 시간을 좀 따로 빼 둘게요. | I can set some time aside for you. | I'll set one aside for you
+M 마음에 드는 외투가 예산을 넘습니다. 직원에게 이유를 말하고, 할인 예정을 묻고, 어떻게 할지 말하세요. | 예산을 넘는다고 했다;할인을 물었다;결정을 말했다 | It's beautiful, but it's over my budget. Is it going on sale soon? Then I'll hold off until next month. Could you set one aside for me?
+
+# 25주차 도전 | 남동생이 누나에게 카메라를 고르는 일로 전화했습니다. 처음 듣는 대화예요.
+B I'm stuck. The Nova takes better pictures, but the Pico fits in my pocket. | 고민이야. 노바는 사진이 더 잘 나오는데 피코는 주머니에 들어가.
+A What will you use it for? | 뭐에 쓸 건데?
+B Mostly for hiking trips. | 주로 등산 여행.
+A Then get the small one. A camera you leave at home is useless. | 그럼 작은 걸 사. 집에 두고 다니는 카메라는 쓸모없어.
+B But the Pico's battery only lasts half a day. | 하지만 피코 배터리는 반나절밖에 안 가.
+A So buy an extra battery. It's still cheaper than the Nova. | 그럼 배터리를 하나 더 사. 그래도 노바보다 싸.
+Q 여자가 작은 카메라를 권하는 핵심 이유는 무엇인가요? | 들고 다니기 쉬워야 실제로 쓰게 되어서 | 사진이 더 잘 나와서 | 배터리가 오래가서
+R 의자 후기 | 4 stars. I work from home, so I sit for eight hours a day. My back pain is gone after a month. Two things to know: it took me two hours to put together, and the arms don't move. For short use, a cheaper chair would be enough. | 글쓴이가 이 의자를 가장 권할 만한 사람은 누구인가요? | 오래 앉아서 일하는 사람 | 조립이 서툰 사람 | 가끔 앉을 의자가 필요한 사람
+M 하루 한 시간만 책상에 앉는 친구가 읽은 후기의 의자를 사려고 합니다. 근거를 들어 조언하세요. | 후기를 근거로 들었다;친구의 상황을 말했다;조언을 분명히 했다 | According to the review, it's great for people who sit for eight hours a day. But you only use a desk for one hour. In that case, I'd recommend a cheaper chair.

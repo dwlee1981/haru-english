@@ -1,0 +1,92 @@
+W 다시 묻기 | 생활 요청 | 못 알아들었을 때 당황하지 않고 되묻고 확인합니다.
+
+# 다시 말해 달라고 하기 | 버스 터미널 안내 창구입니다.
+A The bus leaves at fifteen past six. | 버스는 6시 15분에 출발합니다.
+B Sorry, could you say that again? | 죄송하지만 다시 말씀해 주시겠어요?
+A It leaves at fifteen past six. | 6시 15분에 출발합니다.
+B Did you say six fifteen? | 6시 15분이라고 하셨나요?
+A That's right. | 맞습니다.
+B Thanks for repeating that. | 다시 말씀해 주셔서 감사해요.
+Q 버스는 언제 출발하나요? | 6시 15분 | 6시 50분 | 5시 45분
+P Could you say that again? | 다시 말씀해 주시겠어요? | 못 들었을 때 가장 안전한 말이에요. What?은 무례하게 들릴 수 있어요. | 그거 다시 보여 주시겠어요? | Could you show me that again? | Can you say that again?; Could you repeat that?; Can you repeat that?
+P Did you say six fifteen? | 6시 15분이라고 하셨나요? | 들은 내용을 그대로 넣어 확인하면 돼요. | 7시 30분이라고 하셨나요? | Did you say seven thirty? | You said six fifteen?; Did you say 6 15?
+P Thanks for repeating that. | 다시 말씀해 주셔서 감사해요. | Thanks for 뒤에는 -ing가 와요. | 기다려 주셔서 감사해요. | Thanks for waiting. | Thank you for repeating that; Thanks for saying that again
+M 기차가 8시 40분에 출발한다는 말을 잘 못 들었습니다. 되묻고 확인해 보세요. | 다시 말해 달라고 했다;들은 시각을 확인했다 | Sorry, could you say that again? Did you say eight forty?
+
+# 철자 확인하기 | 전화로 예약자 이름을 받아 적고 있습니다.
+A My last name is Green. | 제 성은 그린입니다.
+B How do you spell that? | 철자가 어떻게 되나요?
+A G, R, E, E, N. | G, R, E, E, N이요.
+B Is that G as in golf? | 골프 할 때 G인가요?
+A Yes, that's right. | 네, 맞아요.
+B Let me write that down. | 받아 적을게요.
+Q 남자가 확인하려는 것은 무엇인가요? | 성의 철자 | 전화번호 | 예약 날짜
+P How do you spell that? | 철자가 어떻게 되나요? | 이름, 이메일 주소를 받을 때 꼭 필요한 질문이에요. | 성함 철자가 어떻게 되나요? | How do you spell your name? | How is that spelled?; Can you spell that?; Could you spell that?
+P Is that G as in golf? | 골프 할 때 G인가요? | 전화에서는 G와 J, B와 V가 헷갈려요. as in으로 확인하세요. | 보스턴 할 때 B인가요? | Is that B as in Boston? | G as in golf?; G like golf?
+P Let me write that down. | 받아 적을게요. | that은 write와 down 사이에 와요. | 그거 확인해 볼게요. | Let me check that. | I'll write that down; Let me write it down
+M 상대의 성이 Vance입니다. 철자를 묻고 첫 글자가 V인지 확인해 보세요. | 철자를 물었다;첫 글자를 확인했다 | How do you spell that? Is that V as in Victor?
+
+# 전화번호 확인하기 | 음성으로 들은 번호를 다시 확인합니다.
+A Call me at five five five, zero one nine two. | 555-0192로 전화 주세요.
+B Sorry, what's the last digit? | 죄송한데, 마지막 숫자가 뭐죠?
+A It's two. | 2예요.
+B Is it two or three? | 2인가요, 3인가요?
+A Two. | 2요.
+B Got it. Let me read it back. | 알겠어요. 다시 읽어 볼게요.
+Q 번호의 마지막 숫자는 무엇인가요? | 2 | 3 | 9
+P What's the last digit? | 마지막 숫자가 뭐죠? | digit은 번호를 이루는 숫자 한 자리를 말해요. | 첫 번째 숫자가 뭐죠? | What's the first digit? | What is the last number?; What was the last digit?
+P Is it two or three? | 2인가요, 3인가요? | 둘 중 하나로 좁혀 물으면 대답하기 쉬워요. | 오늘인가요, 내일인가요? | Is it today or tomorrow? | Is that two or three?; Was it two or three?
+P Let me read it back. | 다시 읽어 볼게요. | read back은 적은 내용을 확인하려고 되읽는 것이에요. | 다시 전화해 볼게요. | Let me call them back. | I'll read it back; Let me read that back
+M 번호의 첫 숫자가 6인지 7인지 불확실합니다. 묻고 다시 읽어 보겠다고 하세요. | 첫 숫자를 물었다;둘 중 무엇인지 확인했다;다시 읽겠다고 했다 | What's the first digit? Is it six or seven? Let me read it back.
+
+# 천천히 부탁하기 | 상대가 길을 너무 빨리 설명합니다.
+A Take the second left, then it's past the bank. | 두 번째에서 왼쪽으로 가면 은행 지나서 있어요.
+B Could you speak more slowly? | 조금 천천히 말씀해 주시겠어요?
+A Sorry. Take the second left. | 미안해요. 두 번째에서 왼쪽이요.
+B Okay, the second left. What does past mean? | 네, 두 번째 왼쪽. past가 무슨 뜻이에요?
+A It means after the bank. | 은행을 지난 다음이라는 뜻이에요.
+B Now I understand. | 이제 알겠어요.
+Q 남자가 뜻을 물어본 단어는 무엇인가요? | past | second | bank
+P Could you speak more slowly? | 조금 천천히 말씀해 주시겠어요? | 영어를 잘 못한다고 사과하는 것보다 이렇게 부탁하는 편이 효과적이에요. | 조금 더 크게 말씀해 주시겠어요? | Could you speak more loudly? | Can you speak more slowly?; Could you speak a little slower?; Could you speak slower?; Could you speak slowly?
+P What does past mean? | past가 무슨 뜻이에요? | What means past?는 틀린 순서예요. does가 필요해요. | digit이 무슨 뜻이에요? | What does digit mean? | What's the meaning of past?
+P Now I understand. | 이제 알겠어요. | 이해했다는 신호를 주면 상대도 안심해요. | 이제 기억나요. | Now I remember. | I understand now; Now I get it; I get it now
+R 안내 방송 대본 | Attention, please. The museum tour starts at 2:30, not 2:00. Please wait at Gate B. If you need help, ask the staff in green jackets. | 투어를 기다릴 곳은 어디인가요? | B 게이트 | 박물관 입구 | 안내 데스크
+M 상대가 말을 너무 빨리 합니다. 천천히 말해 달라고 하고, 모르는 단어 하나의 뜻을 물어보세요. | 천천히 말해 달라고 했다;단어의 뜻을 물었다 | Could you speak more slowly? What does receipt mean?
+
+# 이해한 내용 확인하기 | 동료가 할 일을 설명합니다.
+A Please send the file to Mark by noon. | 정오까지 마크에게 파일을 보내 주세요.
+B Just to check, by noon today? | 확인차 여쭤보는데, 오늘 정오까지요?
+A Yes, today. | 네, 오늘이요.
+B So I should send it to Mark? | 그러니까 마크에게 보내면 되는 거죠?
+A Exactly. | 맞아요.
+B Is there anything else? | 다른 건 없나요?
+A No, that's all. | 네, 그게 다예요.
+Q 파일은 언제까지 보내야 하나요? | 오늘 정오 | 내일 정오 | 오늘 저녁
+P Just to check, by noon today? | 확인차 여쭤보는데, 오늘 정오까지요? | Just to check를 앞에 붙이면 의심이 아니라 확인으로 들려요. | 확인차 여쭤보는데, 금요일까지요? | Just to check, by Friday? | Just checking, by noon today?
+P So I should send it to Mark? | 그러니까 마크에게 보내면 되는 거죠? | So로 시작해 자기 말로 정리하면 오해를 막을 수 있어요. | 그러니까 여기서 기다리면 되는 거죠? | So I should wait here? | So should I send it to Mark?; So I need to send it to Mark?
+P Is there anything else? | 다른 건 없나요? | 대화를 마치기 전에 빠진 것이 없는지 묻는 말이에요. | 다른 문제는 없나요? | Is there any other problem? | Anything else?
+M 상대가 "Please call Anna by five."라고 부탁했습니다. 내용을 확인하고 더 할 일이 있는지 물어보세요. | 시각을 확인했다;할 일을 내 말로 정리했다;다른 일이 있는지 물었다 | Just to check, by five today? So I should call Anna? Is there anything else?
+
+# 메모 남기기 | 동료 대신 전화를 받았습니다.
+A Hello, may I speak to Tom? | 안녕하세요, 톰과 통화할 수 있을까요?
+B He's not here right now. | 지금 자리에 없어요.
+B Can I take a message? | 메모 남겨 드릴까요?
+A Yes, please. This is Lisa from the bank. | 네. 은행의 리사예요.
+A Could you ask him to call me? | 전화 달라고 전해 주시겠어요?
+B Sure. I'll let him know. | 네. 전해 드릴게요.
+Q 톰은 무엇을 해야 하나요? | 리사에게 전화한다 | 은행에 방문한다 | 이메일을 확인한다
+P He's not here right now. | 지금 자리에 없어요. | right now를 붙이면 '잠시' 없다는 느낌이에요. | 저는 지금 집에 없어요. | I'm not home right now. | He isn't here right now; He's not here at the moment; He's not in right now
+P Can I take a message? | 메모 남겨 드릴까요? | 전화 건 쪽이 남기고 싶을 때는 Can I leave a message?라고 해요. | 메모 남겨도 될까요? | Can I leave a message? | Could I take a message?; May I take a message?; Would you like to leave a message?
+P I'll let him know. | 전해 드릴게요. | let ~ know는 '~에게 알려 주다'예요. | 제가 알려 드릴게요. (상대에게) | I'll let you know. | I'll tell him; I will let him know that
+M 수(Sue)를 찾는 전화가 왔는데 수는 자리에 없습니다. 메모를 받고 전하겠다고 하세요. | 자리에 없다고 했다;메모를 받겠다고 했다;전하겠다고 했다 | She's not here right now. Can I take a message? Okay, I'll let her know.
+
+# 3주차 도전 | 병원 예약 전화입니다. 처음 듣는 대화예요.
+A Your appointment is on Thursday at nine thirty. | 예약은 목요일 9시 30분입니다.
+B Sorry, did you say Tuesday? | 죄송한데, 화요일이라고 하셨나요?
+A No, Thursday. Please come ten minutes early. | 아니요, 목요일이요. 10분 일찍 와 주세요.
+B So I should come at nine twenty? | 그러니까 9시 20분에 가면 되는 거죠?
+A That's right. And bring your ID card. | 맞습니다. 신분증도 가져오세요.
+B Okay. Let me write that down. | 네. 받아 적을게요.
+Q 병원에 언제 가야 하나요? | 목요일 9시 20분 | 화요일 9시 30분 | 목요일 9시 40분
+R 전화 메모 | To: Tom. From: Lisa Park. Tel: 555-0147. She will be in a meeting until 4. Please call her after that. It's about your new card. | 톰은 언제 전화해야 하나요? | 4시 이후 | 4시 전 | 지금 바로
+M 상대가 "Meet me at Gate 13 at 5:15."라고 했는데 숫자가 잘 안 들렸습니다. 되묻고 내용을 확인하세요. | 다시 말해 달라고 했다;게이트 번호를 확인했다;시각을 확인했다 | Sorry, could you say that again? Did you say Gate 13 or 30? So we meet at five fifteen?

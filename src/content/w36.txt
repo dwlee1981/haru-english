@@ -1,0 +1,91 @@
+W 중간 점검 | 경험 설명 | 지금까지 배운 말로 생활 문제를 풀고 경험담으로 정리합니다.
+
+# 문제를 한 번에 설명하기 | 숙소에 도착했는데 문이 열리지 않습니다.
+B Hi, I'm staying in room twelve, and the door code isn't working. | 안녕하세요, 12호에 묵는데 문 비밀번호가 안 돼요.
+A I'm sorry. Which code did you try? | 죄송합니다. 어떤 번호를 누르셨어요?
+B The one in your email, four seven one nine. | 메일에 있던 4719요.
+A Ah, that was for last week's guest. | 아, 그건 지난주 손님 번호예요.
+B Could you send me the right one? I've been standing in the rain. | 맞는 번호를 보내 주시겠어요? 빗속에 서 있거든요.
+A Right away. It's four seven nine one. | 바로요. 4791입니다.
+Q 문이 열리지 않은 까닭은 무엇인가요? | 예전 손님의 번호를 받아서 | 문이 고장 나서 | 방을 잘못 찾아서
+P The door code isn't working. | 문 비밀번호가 안 돼요. | 문제는 물건을 주어로 해서 사실만 말하면 돼요. | 와이파이 비밀번호가 안 돼요. | The Wi-Fi password isn't working. | The door code doesn't work
+P Could you send me the right one? | 맞는 번호를 보내 주시겠어요? | 앞에 나온 명사를 one으로 받아 짧게 부탁해요. | 새것을 보내 주시겠어요? | Could you send me a new one? | Can you send me the correct one?
+P I've been standing in the rain. | 빗속에 서 있거든요. | 얼마 전부터 계속된 상황은 have been -ing로 말해요. | 한 시간째 기다리고 있거든요. | I've been waiting for an hour. | I have been standing in the rain
+M 빌린 차가 시동이 걸리지 않습니다. 업체에 전화해 문제, 지금 상황, 원하는 조치를 말하세요. | 문제를 말했다;지금 상황을 말했다;원하는 조치를 말했다 | Hi, I rented a car from you this morning, and it isn't starting. I've been waiting in a parking lot for half an hour. Could you send me another one, please?
+
+# 되묻고 확인하기 | 병원 접수처에서 안내를 듣습니다.
+A Take this form to the third floor, then come back here to pay. | 이 양식을 3층에 가져가시고, 돌아와서 결제하세요.
+B Sorry, do I pay before or after I see the doctor? | 죄송한데 진료 전에 내나요, 후에 내나요?
+A After. And don't eat anything until then. | 후에요. 그때까지 아무것도 드시지 마세요.
+B Is water all right? | 물은 괜찮나요?
+A Yes, water is fine. | 네, 물은 괜찮아요.
+B So third floor first, no food, and pay later. Got it. | 그러니까 먼저 3층, 음식은 안 되고, 결제는 나중에요. 알겠어요.
+Q 남자가 진료 전에 할 수 있는 일은 무엇인가요? | 물 마시기 | 간식 먹기 | 결제하기
+P Do I pay before or after I see the doctor? | 진료 전에 내나요, 후에 내나요? | before or after로 순서를 정확히 확인해요. | 이 약은 식사 전에 먹나요, 후에 먹나요? | Do I take this before or after I eat? | Should I pay before or after I see the doctor?
+P Don't eat anything until then. | 그때까지 아무것도 드시지 마세요. | until then은 앞에서 말한 때까지 계속된다는 뜻이에요. | 그때까지 아무 데도 가지 마세요. | Don't go anywhere until then. | Please don't eat anything until then
+P Is water all right? | 물은 괜찮나요? | 금지된 것 가운데 예외를 짧게 확인해요. | 커피는 괜찮나요? | Is coffee all right? | Is water okay?
+M 도서관 직원이 책을 빌리는 절차를 빠르게 설명했습니다. 순서를 되묻고 이해한 내용을 정리해 말하세요. | 순서를 물었다;예외나 조건을 물었다;정리해서 확인했다 | Sorry, do I get the card before or after I choose the books? Is a passport all right? So I fill out the form first, then get the card, and I can borrow five books. Got it.
+
+# 일정이 꼬였을 때 | 세 가지 일정이 겹쳤습니다.
+A Can you still pick up the cake at four? | 4시에 케이크 찾아올 수 있는 거지?
+B Actually, my meeting got moved to three thirty. | 실은 회의가 3시 반으로 옮겨졌어.
+A Oh no. The shop closes at five. | 이런. 가게는 5시에 닫아.
+B Could you get the cake if I pick up the kids? | 내가 애들을 데려오면 네가 케이크 찾아올 수 있어?
+A That works. What time will you be done? | 그럼 되겠다. 몇 시에 끝나?
+B By five at the latest. I'll text you if anything changes. | 늦어도 5시. 바뀌면 문자할게.
+Q 케이크는 누가 찾기로 했나요? | 여자 | 남자 | 아이들
+P My meeting got moved to three thirty. | 회의가 3시 반으로 옮겨졌어. | 내 뜻과 상관없이 바뀐 일은 got moved로 말해요. | 비행기가 내일로 옮겨졌어. | My flight got moved to tomorrow. | My meeting was moved to three thirty
+P Could you get the cake if I pick up the kids? | 내가 애들을 데려오면 네가 케이크 찾아올 수 있어? | 내가 할 일을 if에 넣으면 공평한 부탁이 돼요. | 내가 요리하면 네가 설거지할 수 있어? | Could you wash up if I cook? | If I pick up the kids, could you get the cake?
+P I'll text you if anything changes. | 바뀌면 문자할게. | 계획을 마무리하며 상대를 안심시키는 말이에요. | 늦으면 문자할게. | I'll text you if I'm late. | I will text you if something changes
+M 친구와 공항에 가기로 했는데 병원 예약이 겹쳤습니다. 바뀐 상황을 말하고 서로 할 일을 나누자고 제안하세요. | 바뀐 상황을 말했다;조건을 붙여 부탁했다;바뀌면 알리겠다고 했다 | My doctor's appointment got moved to two. Could you drive to the airport if I pick up the food? I'll be done by three at the latest. I'll text you if anything changes.
+
+# 경험담으로 정리하기 | 힘들었던 여행을 글로 쓰고 있습니다.
+B I'm writing about the day we missed three trains. | 우리가 기차를 세 번 놓친 날에 대해 쓰고 있어.
+A Start with the funniest moment. | 제일 웃긴 순간부터 시작해.
+B You mean when we ran to the wrong platform? | 우리가 다른 승강장으로 뛰어간 때 말이야?
+A Yes! And the driver waved at us as he left. | 응! 기관사가 떠나면서 손을 흔들었잖아.
+B It wasn't funny at the time. | 그땐 안 웃겼는데.
+A No, but it makes a great story now. | 그렇지, 하지만 지금은 멋진 이야기가 되잖아.
+Q 두 사람은 그날의 일을 지금 어떻게 여기나요? | 재미있는 이야깃거리로 | 아직도 화나는 일로 | 잊고 싶은 일로
+P You mean when we ran to the wrong platform? | 우리가 다른 승강장으로 뛰어간 때 말이야? | You mean으로 상대가 말한 것을 짚어 확인해요. | 우리가 처음 만난 때 말이야? | You mean when we first met? | Do you mean when we ran to the wrong platform?
+P It wasn't funny at the time. | 그땐 안 웃겼는데. | at the time은 '그 당시에는'이에요. | 그땐 쉽지 않았는데. | It wasn't easy at the time. | It was not funny then
+P It makes a great story now. | 지금은 멋진 이야기가 되잖아. | make는 '~이 되기에 알맞다'라는 뜻도 있어요. | 멋진 선물이 되잖아. | It makes a great gift. | It's a great story now
+R 짧은 경험담 | Last winter, my suitcase went to Lisbon, but I went to London. I had a job interview the next morning and nothing to wear. The hotel owner lent me her brother's suit. It was too big, so I couldn't stop laughing during the interview. They hired me, and they said they liked my smile. | 글쓴이가 면접에서 웃은 까닭은 무엇인가요? | 빌린 옷이 너무 커서 | 질문이 재미있어서 | 합격할 것을 알아서
+M 문제가 생겼지만 잘 풀린 경험을 다섯 문장 안팎으로 쓰세요. 문제, 한 일, 결과, 지금의 생각을 넣으세요. | 문제를 썼다;해결 과정을 썼다;결과와 지금의 생각을 썼다 | Two years ago, I left my phone on a bus. I called it from a shop, and a student answered. I ended up meeting her at the last stop with a box of cookies. It wasn't funny at the time, but we're still friends.
+
+# 네 가지 능력 돌아보기 | 배운 것을 스스로 점검합니다.
+A Which part of English feels easier now? | 이제 영어의 어떤 부분이 더 쉽게 느껴져요?
+B Listening. I can follow most conversations. | 듣기요. 대화는 대부분 따라가겠어요.
+A And what still gives you trouble? | 아직 어려운 건요?
+B Speaking. I know the words, but they come too slowly. | 말하기요. 단어는 아는데 너무 느리게 나와요.
+A So you need more practice under pressure. | 그럼 긴장된 상황에서 더 연습해야겠네요.
+B Right. I'm going to answer out loud every day. | 맞아요. 매일 소리 내어 답할 거예요.
+Q 남자가 가장 어려워하는 것은 무엇인가요? | 빠르게 말하기 | 대화 듣기 | 단어 뜻 알기
+P I can follow most conversations. | 대화는 대부분 따라가겠어요. | follow는 이야기를 '이해하며 따라가다'예요. | 짧은 뉴스는 대부분 따라가겠어요. | I can follow most short news stories. | I can understand most conversations
+P What still gives you trouble? | 아직 어려운 건요? | give someone trouble은 '애먹이다'예요. | 아직 걱정되는 건요? | What still worries you? | And what still gives you trouble?
+P I'm going to answer out loud every day. | 매일 소리 내어 답할 거예요. | out loud는 속으로 하지 않고 '소리 내어'예요. | 매일 밤 소리 내어 읽을 거예요. | I'm going to read out loud every night. | I'll answer out loud every day
+M 듣기, 말하기, 읽기, 쓰기 가운데 나아진 것과 약한 것을 말하고, 매일 할 연습을 하나 정하세요. | 나아진 것을 말했다;약한 것을 말했다;구체적인 연습을 정했다 | I can follow most conversations now, and reading feels easier, too. Writing still gives me trouble. I'm going to write three sentences every night before bed.
+
+# 처음과 비교하기 | 첫 주와 지금의 녹음을 견주어 봅니다.
+B I listened to my recording from week one. | 1주차 때 제 녹음을 들어 봤어요.
+A How did it sound? | 어땠어요?
+B Slow and nervous. I only used single words. | 느리고 긴장했더라고요. 단어만 하나씩 썼어요.
+A You've come a long way since then. | 그때 이후로 정말 많이 발전했네요.
+B I didn't notice it day by day. | 하루하루는 몰랐어요.
+A Nobody does. That's why it's worth checking. | 다들 그래요. 그래서 확인해 볼 가치가 있는 거예요.
+Q 여자가 확인해 볼 가치가 있다고 한 이유는 무엇인가요? | 매일의 변화는 느끼기 어려워서 | 녹음이 재미있어서 | 실수를 찾아야 해서
+P You've come a long way since then. | 그때 이후로 정말 많이 발전했네요. | come a long way는 '크게 발전하다'라는 칭찬이에요. | 우리는 작년 이후로 많이 발전했어요. | We've come a long way since last year. | You have come a long way since then
+P I didn't notice it day by day. | 하루하루는 몰랐어요. | day by day는 '날마다 조금씩'이에요. | 하루하루 나아지고 있어요. | It's getting better day by day. | I didn't notice day by day
+P That's why it's worth checking. | 그래서 확인해 볼 가치가 있는 거예요. | That's why로 앞의 이유를 결론에 이어요. | 그래서 기다려 볼 가치가 있는 거예요. | That's why it's worth waiting. | That is why it's worth checking
+M 영어를 시작할 때와 지금의 나를 비교해 말하고, 앞으로 16주의 목표를 하나 정하세요. | 처음의 모습을 말했다;지금 달라진 점을 말했다;목표를 말했다 | When I started, I only used single words, and I was nervous. Now I can tell a short story. I didn't notice it day by day. My next goal is to give my opinion with two reasons.
+
+# 36주차 도전 | 호텔 직원과 손님의 통화입니다. 처음 듣는 대화예요.
+A Front desk, this is Hannah. | 프런트, 해나입니다.
+B Hi, I checked out this morning, but I think I left my laptop charger in the room. | 안녕하세요, 오늘 아침 체크아웃했는데 노트북 충전기를 방에 두고 온 것 같아요.
+A Which room were you in? | 몇 호실에 계셨나요?
+B Three fifteen. It was plugged in next to the bed. | 315호요. 침대 옆에 꽂혀 있었어요.
+A Yes, the cleaner found one. We can mail it or keep it for thirty days. | 네, 청소 직원이 하나 찾았네요. 우편으로 보내 드리거나 30일 보관해 드릴 수 있어요.
+B I'll be back in town next Friday, so please hold on to it. | 다음 주 금요일에 다시 오니 맡아 주세요.
+Q 남자는 충전기를 어떻게 받기로 했나요? | 다음 주 금요일에 직접 찾기 | 우편으로 받기 | 오늘 다시 가서 찾기
+R 동호회 공지 | Our hiking trip has changed. We planned to climb Bear Hill, but the path is closed after last week's rain. Instead, we'll walk around Mirror Lake (8 km, flat). Meet at 8:30, not 7:30. Bring lunch, because the café there closed last year. | 점심을 가져와야 하는 이유는 무엇인가요? | 그곳 카페가 없어져서 | 길이 더 길어져서 | 출발이 늦어져서
+M 읽은 공지를 못 본 친구에게 바뀐 장소와 시간, 이유와 준비물을 알려 주세요. | 바뀐 장소와 이유를 말했다;새 시간을 말했다;준비물과 이유를 말했다 | The hiking plan has changed. The path on Bear Hill is closed because of the rain, so we're walking around Mirror Lake instead. We're meeting at eight thirty, not seven thirty. Bring your lunch, because there's no café there anymore.

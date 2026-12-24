@@ -1,0 +1,91 @@
+W 날짜와 기한 | 시간과 일상 | 날짜와 마감을 정확히 묻고 바뀐 일정을 기록합니다.
+
+# 날짜 묻기 | 동료와 행사 날짜를 확인합니다.
+B When is the workshop? | 워크숍이 언제예요?
+A It's on the twelfth of May. | 5월 12일이에요.
+B What day is that? | 무슨 요일이죠?
+A It's a Tuesday. | 화요일이요.
+B I'll put it in my calendar. | 달력에 적어 둘게요.
+A Good idea. It starts at ten sharp. | 좋아요. 10시 정각에 시작해요.
+Q 워크숍은 언제인가요? | 5월 12일 화요일 | 5월 20일 화요일 | 5월 12일 목요일
+P When is the workshop? | 워크숍이 언제예요? | 정해진 행사는 현재형으로 물어요. | 당신 생일이 언제예요? | When is your birthday? | When's the workshop?; What date is the workshop?
+P What day is that? | 무슨 요일이죠? | day는 요일, date는 날짜예요. | 며칠이죠? | What date is that? | What day is it?; Which day is that?
+P I'll put it in my calendar. | 달력에 적어 둘게요. | write 대신 put을 쓰면 휴대폰 일정에도 어울려요. | 메모에 적어 둘게요. | I'll put it in my notes. | I'll put that in my calendar; I'll add it to my calendar
+M 회의 날짜와 요일을 묻고, 달력에 적겠다고 말해 보세요. | 날짜를 물었다;요일을 물었다;적겠다고 했다 | When is the meeting? What day is that? Okay, I'll put it in my calendar.
+
+# 마감 확인하기 | 신청 마감일을 문의합니다.
+B When is the deadline? | 마감이 언제예요?
+A You need to apply by Friday. | 금요일까지 신청하셔야 해요.
+B Is that this Friday? | 이번 주 금요일이요?
+A Yes, at five p.m. | 네, 오후 다섯 시요.
+B Can I apply online? | 온라인으로 신청할 수 있어요?
+A Yes, it's on our website. | 네, 저희 웹사이트에 있어요.
+Q 신청 마감은 언제인가요? | 이번 주 금요일 오후 5시 | 다음 주 금요일 오후 5시 | 이번 주 금요일 정오
+P When is the deadline? | 마감이 언제예요? | deadline은 '그때까지 끝내야 하는 시점'이에요. | 면접이 언제예요? | When is the interview? | When's the deadline?; What's the deadline?
+P Is that this Friday? | 이번 주 금요일이요? | next Friday는 사람마다 다르게 이해해요. 날짜로 확인하면 안전해요. | 다음 주 월요일이요? | Is that next Monday? | This Friday?; Do you mean this Friday?
+P Can I apply online? | 온라인으로 신청할 수 있어요? | apply는 신청·지원 모두에 써요. | 온라인으로 결제할 수 있어요? | Can I pay online? | Could I apply online?; Is it possible to apply online?
+M 수업 신청 마감이 언제인지, 온라인으로 할 수 있는지 물어보세요. | 마감일을 물었다;신청 방법을 물었다 | When is the deadline? Is that this Friday? Can I apply online?
+
+# 시간 더 달라고 하기 | 상사에게 기한 연장을 부탁합니다.
+A Is the report ready? | 보고서 다 됐어요?
+B Not yet. I need a little more time. | 아직이요. 시간이 조금 더 필요해요.
+A How much longer? | 얼마나 더요?
+B Can I have until Thursday? | 목요일까지 시간을 주실 수 있을까요?
+A Thursday is fine, but not later. | 목요일은 괜찮지만 더 늦으면 안 돼요.
+B Thank you. I'll finish it by then. | 감사합니다. 그때까지 끝낼게요.
+Q 새 마감일은 언제인가요? | 목요일 | 화요일 | 금요일
+P I need a little more time. | 시간이 조금 더 필요해요. | 이유를 길게 말하기 전에 핵심부터 말하는 표현이에요. | 도움이 조금 더 필요해요. | I need a little more help. | I need a bit more time; I need some more time
+P Can I have until Thursday? | 목요일까지 시간을 주실 수 있을까요? | '목요일까지 계속' 시간을 갖는 것이라 until을 써요. | 월요일까지 시간을 주실 수 있을까요? | Can I have until Monday? | Could I have until Thursday?; Can you give me until Thursday?
+P I'll finish it by then. | 그때까지 끝낼게요. | by then은 '그때까지는'이에요. | 그때까지 집에 올게요. | I'll be home by then. | I will have it done by then; I'll get it done by then
+M 과제를 아직 못 끝냈습니다. 시간이 더 필요하다고 하고 새 날짜를 제안하세요. | 아직 안 됐다고 했다;더 필요한 기한을 말했다;그때까지 끝내겠다고 했다 | It's not ready yet. Can I have until Monday? I'll finish it by then.
+
+# 등록 안내 읽기 | 도서관 직원에게 등록 방법을 묻습니다.
+B How do I sign up for the course? | 강좌는 어떻게 신청하나요?
+A Just fill in this form. | 이 양식만 작성하세요.
+B When does it start? | 언제 시작해요?
+A On the first of June. It runs for six weeks. | 6월 1일이요. 6주 동안 해요.
+B Is there a fee? | 비용이 있나요?
+A No, it's free, but seats are limited. | 아니요, 무료인데 자리가 한정돼 있어요.
+Q 강좌에 대해 맞는 것은 무엇인가요? | 무료이며 6주 동안 한다 | 유료이며 6주 동안 한다 | 무료이며 6월 6일에 시작한다
+P How do I sign up for the course? | 강좌는 어떻게 신청하나요? | sign up for는 수업·행사·앱 가입에 두루 써요. | 요금은 어떻게 내나요? | How do I pay for the course? | How can I sign up for the course?; How do I register for the course?
+P When does it start? | 언제 시작해요? | does가 있으니 starts가 아니라 start예요. | 언제 끝나요? | When does it end? | What time does it start?; When will it start?
+P Is there a fee? | 비용이 있나요? | fee는 등록비·입장료처럼 서비스에 내는 돈이에요. | 할인이 있나요? | Is there a discount? | Is there any fee?; Do I have to pay?
+R 등록 안내 | English Reading Course. Register from April 3 to April 14. Class dates: April 20 to May 25, every Thursday. Bring your library card. The course is full at 20 people. | 등록할 수 있는 마지막 날은 언제인가요? | 4월 14일 | 4월 20일 | 5월 25일
+M 관심 있는 강좌의 신청 방법, 시작일, 비용을 물어보세요. | 신청 방법을 물었다;시작일을 물었다;비용을 물었다 | How do I sign up for the course? When does it start? Is there a fee?
+
+# 날짜 바꾸기 | 치과 예약을 바꾸려고 전화합니다.
+B Hi, I need to change my appointment. | 안녕하세요, 예약을 바꿔야 해서요.
+A Sure. What date is it now? | 네. 지금 날짜가 언제죠?
+B It's on March third at two. | 3월 3일 두 시예요.
+A When would you like to come? | 언제 오고 싶으세요?
+B Do you have anything on the tenth? | 10일에 비는 시간 있나요?
+A Yes, at four thirty. | 네, 4시 30분이요.
+B That works for me. | 저는 좋아요.
+Q 새 예약은 언제인가요? | 3월 10일 4시 30분 | 3월 3일 2시 | 3월 10일 2시
+P I need to change my appointment. | 예약을 바꿔야 해서요. | 병원·상담 예약은 appointment, 식당·호텔은 reservation이에요. | 예약을 취소해야 해서요. | I need to cancel my appointment. | I'd like to change my appointment; I have to change my appointment
+P Do you have anything on the tenth? | 10일에 비는 시간 있나요? | 날짜는 the tenth처럼 순서를 나타내는 수로 읽어요. | 금요일에 비는 시간 있나요? | Do you have anything on Friday? | Is there anything on the tenth?; Do you have any openings on the tenth?
+P That works for me. | 저는 좋아요. | 일정을 수락할 때 쓰는 자연스러운 말이에요. | 저는 화요일이 좋아요. | Tuesday works for me. | That's good for me; That's fine with me
+M 5월 2일 예약을 바꿔야 합니다. 다른 날짜가 있는지 묻고 수락해 보세요. | 바꿔야 한다고 했다;원하는 날짜를 물었다;수락했다 | I need to change my appointment on May second. Do you have anything on the ninth? That works for me.
+
+# 일정 변경 확인하기 | 동료가 바뀐 회의 시간을 알려 줍니다.
+A The meeting has been moved. | 회의가 옮겨졌어요.
+B Oh? When is it now? | 그래요? 이제 언제예요?
+A It's on Wednesday instead of Tuesday. | 화요일 대신 수요일이에요.
+B Is it still at three? | 시간은 그대로 세 시예요?
+A Yes, same time and same room. | 네, 같은 시간, 같은 방이에요.
+B Thanks for letting me know. | 알려 줘서 고마워요.
+Q 바뀐 것은 무엇인가요? | 요일 | 시각 | 장소
+P When is it now? | 이제 언제예요? | 바뀐 일정을 물을 때 now를 붙여요. | 이제 어디예요? | Where is it now? | So when is it now?; When is it?
+P Is it still at three? | 시간은 그대로 세 시예요? | still은 '아직도, 그대로'라는 뜻이에요. | 장소는 그대로 여기예요? | Is it still here? | Is it still at three o'clock?; Is it still three o'clock?
+P Thanks for letting me know. | 알려 줘서 고마워요. | 이메일과 문자에서도 자주 쓰는 마무리 말이에요. | 물어봐 줘서 고마워요. | Thanks for asking. | Thank you for letting me know; Thanks for telling me
+M 약속이 바뀌었다는 연락을 받았습니다. 새 날짜를 묻고, 장소가 그대로인지 확인하고, 고맙다고 하세요. | 새 날짜를 물었다;장소가 그대로인지 확인했다;감사했다 | When is it now? Is it still at the same place? Thanks for letting me know.
+
+# 7주차 도전 | 여행사 직원이 음성 메시지를 남겼습니다. 처음 듣는 말이에요.
+A Hello, this is Sun Travel about your tour. | 안녕하세요, 투어 관련해 선 트래블입니다.
+A Your tour was on the thirteenth, but the date has changed. | 투어가 13일이었는데 날짜가 바뀌었습니다.
+A It's now on Thursday the fifteenth. | 이제 15일 목요일입니다.
+A The bus still leaves at eight fifteen. | 버스는 그대로 8시 15분에 출발합니다.
+A Please reply by the tenth if you'd like to cancel. | 취소를 원하시면 10일까지 답해 주세요.
+Q 투어는 언제인가요? | 15일 8시 15분 | 13일 8시 15분 | 15일 8시 50분
+R 일정 변경 공지 | The final exam is now on June 18, not June 16. It starts at 1:30 p.m. in Hall C. Please arrive 15 minutes early. Students must email Ms. Cole by June 9 if they cannot come. | 시험장에 늦어도 언제까지 도착해야 하나요? | 6월 18일 1시 15분 | 6월 16일 1시 30분 | 6월 18일 1시 45분
+M 시험을 볼 수 없는 학생이 되어 콜 선생님께 짧은 메일을 써 보세요. | 시험 날짜를 정확히 썼다;올 수 없다고 했다;다른 날짜가 있는지 물었다 | Dear Ms. Cole, I'm sorry, but I can't come to the exam on June 18. Is there another date? Thank you.

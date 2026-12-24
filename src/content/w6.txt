@@ -1,0 +1,91 @@
+W 빈도와 습관 | 시간과 일상 | 얼마나 자주 하는지 말하고 함께할 일을 제안합니다.
+
+# 얼마나 자주? | 헬스장에서 만난 사람과 이야기합니다.
+A Hi! How often do you come here? | 안녕하세요! 여기 얼마나 자주 오세요?
+B I come here twice a week. | 일주일에 두 번 와요.
+A Me too. Mornings or evenings? | 저도요. 아침이요, 저녁이요?
+B Mostly in the evening. | 주로 저녁이요.
+B How often do you work out? | 운동은 얼마나 자주 하세요?
+A Almost every day now. | 지금은 거의 매일 해요.
+Q 여자는 운동을 얼마나 자주 하나요? | 거의 매일 | 일주일에 두 번 | 한 달에 두 번
+P I come here twice a week. | 일주일에 두 번 와요. | 한 번 once, 두 번 twice, 세 번부터는 three times예요. | 일주일에 세 번 와요. | I come here three times a week. | I come here two times a week; I come twice a week
+P Mostly in the evening. | 주로 저녁이요. | 아침·오후·저녁에는 in the, 밤에는 at을 써요. | 주로 밤이요. | Mostly at night. | Usually in the evening; Mostly in the evenings
+P How often do you work out? | 운동은 얼마나 자주 하세요? | work out은 헬스장 운동처럼 몸을 단련하는 것이에요. | 외식은 얼마나 자주 하세요? | How often do you eat out? | How often do you exercise?
+M 운동이나 취미를 얼마나 자주, 언제 하는지 말하고 상대에게도 물어보세요. | 빈도를 말했다;시간대를 말했다;상대에게 물었다 | I run three times a week, mostly in the morning. How often do you work out?
+
+# 습관 말하기 | 친구와 커피 습관을 이야기합니다.
+A Another coffee? | 커피 또 마셔?
+B Yeah, I always need one after lunch. | 응, 점심 먹고는 항상 필요해.
+A I rarely drink coffee. | 나는 커피 거의 안 마셔.
+B Really? I can't start my day without it. | 정말? 난 그거 없이는 하루를 시작 못 해.
+A Is it hard to sleep? | 잠들기 힘들지 않아?
+B No, I never drink it at night. | 아니, 밤에는 절대 안 마셔.
+Q 남자가 커피를 마시지 않는 때는? | 밤 | 점심 후 | 아침
+P I always need one after lunch. | 점심 먹고는 항상 필요해. | always, usually, sometimes, rarely, never 순서로 빈도가 낮아져요. | 저녁 먹고는 항상 하나 먹어. | I always have one after dinner. | I always need a coffee after lunch
+P I can't start my day without it. | 그거 없이는 하루를 시작 못 해. | can't A without B는 '꼭 필요하다'는 뜻을 재미있게 말하는 법이에요. | 그거 없이는 일을 못 해. | I can't work without it. | I can't start the day without it
+P I never drink it at night. | 밤에는 절대 안 마셔. | never 자체가 부정이라 don't를 같이 쓰지 않아요. | 아침에는 절대 안 먹어. | I never eat it in the morning. | I never drink coffee at night
+M 매일 하는 습관 하나와 절대 하지 않는 일 하나를 말해 보세요. | always나 usually를 썼다;never를 썼다 | I always drink water in the morning. I never eat late at night.
+
+# 새 습관 만들기 | 동료가 새해 계획을 이야기합니다.
+A I'm trying to read more. | 저는 책을 더 읽으려고 해요.
+B That's great. I'm trying to eat less sugar. | 좋네요. 저는 설탕을 줄이려고 해요.
+A How's it going? | 어떻게 돼 가요?
+B It's harder than I thought. | 생각보다 어려워요.
+A Don't give up! | 포기하지 마세요!
+B Thanks. I'm getting better at it. | 고마워요. 점점 나아지고 있어요.
+Q 남자가 줄이려는 것은 무엇인가요? | 설탕 | 커피 | 텔레비전
+P I'm trying to eat less sugar. | 설탕을 줄이려고 해요. | 셀 수 없는 것은 less, 셀 수 있는 것은 fewer예요. | 물을 더 마시려고 해요. | I'm trying to drink more water. | I'm trying to cut down on sugar; I try to eat less sugar
+P It's harder than I thought. | 생각보다 어려워요. | 비교급 + than I thought는 활용도가 높아요. | 생각보다 쉬워요. | It's easier than I thought. | It's more difficult than I thought
+P I'm getting better at it. | 점점 나아지고 있어요. | get better at 뒤에 연습 중인 일을 넣어요. | 영어가 점점 늘고 있어요. | I'm getting better at English. | I'm getting better; It's getting better
+M 요즘 노력하는 습관과, 어떻게 되어 가는지 말해 보세요. | 노력하는 일을 말했다;쉬운지 어려운지 말했다;나아지는지 말했다 | I'm trying to walk more. It's easier than I thought. I'm getting better at it.
+
+# 함께하자고 제안하기 | 친구에게 같이 운동하자고 합니다.
+B Do you want to go running with me? | 나랑 같이 뛰러 갈래?
+A Maybe. When do you go? | 글쎄. 언제 가는데?
+B Every Tuesday after work. | 매주 화요일 퇴근하고.
+A Tuesdays are hard for me. | 화요일은 나한테 힘들어.
+B What day is best for you? | 너는 무슨 요일이 제일 좋아?
+A Thursday. I finish early. | 목요일. 일찍 끝나거든.
+Q 여자에게 좋은 요일은 언제인가요? | 목요일 | 화요일 | 일요일
+P Do you want to go running with me? | 나랑 같이 뛰러 갈래? | go + -ing는 여가 활동을 말할 때 써요. | 나랑 같이 쇼핑하러 갈래? | Do you want to go shopping with me? | Would you like to go running with me?; Want to go running with me?
+P Every Tuesday after work. | 매주 화요일 퇴근하고. | every 앞에는 on을 쓰지 않아요. | 매주 금요일 저녁 먹고. | Every Friday after dinner. | On Tuesdays after work; Every Tuesday, after work
+P What day is best for you? | 너는 무슨 요일이 제일 좋아? | day 대신 time이나 place를 넣어 보세요. | 너는 몇 시가 제일 좋아? | What time is best for you? | Which day is best for you?; What day works best for you?
+R 설문 결과 | We asked 100 people about exercise. 40 people exercise twice a week. 25 exercise every day. 20 exercise once a month. 15 never exercise. The most popular activity is walking. | 가장 많은 사람이 운동하는 빈도는? | 일주일에 두 번 | 매일 | 한 달에 한 번
+M 친구에게 함께 할 운동을 제안하고, 언제가 좋은지 물어보세요. | 함께하자고 했다;자신의 일정을 말했다;좋은 요일을 물었다 | Do you want to go swimming with me? I go every Friday after work. What day is best for you?
+
+# 가능한 요일 찾기 | 두 사람이 일정을 맞춥니다.
+B I'm free every day except Monday. | 월요일 빼고는 매일 시간 돼.
+A I can't do weekends. | 나는 주말에는 안 돼.
+B Then how about Wednesday? | 그럼 수요일은 어때?
+A I have a class until seven. | 일곱 시까지 수업이 있어.
+B That's okay. I can wait. | 괜찮아. 기다릴 수 있어.
+A Great. Wednesday at seven thirty, then. | 좋아. 그럼 수요일 일곱 시 반.
+Q 두 사람은 언제 만나나요? | 수요일 7시 30분 | 수요일 7시 | 월요일 7시 30분
+P I'm free every day except Monday. | 월요일 빼고는 매일 시간 돼. | except는 '~을 제외하고'예요. | 주말 빼고는 매일 일해. | I work every day except weekends. | I'm available every day except Monday; Every day except Monday is fine
+P I can't do weekends. | 나는 주말에는 안 돼. | 일정이 안 된다고 할 때 can't do를 편하게 써요. | 나는 아침에는 안 돼. | I can't do mornings. | Weekends don't work for me; I'm not free on weekends
+P I have a class until seven. | 일곱 시까지 수업이 있어. | until은 계속되는 끝 시점, by는 마감이에요. | 다섯 시까지 회의가 있어. | I have a meeting until five. | I have class until seven; I've got a class until seven
+M 자신이 안 되는 요일과 가능한 요일을 말하고 하나를 제안해 보세요. | 안 되는 때를 말했다;가능한 때를 말했다;제안했다 | I can't do Mondays. I'm free every day except Monday and Friday. How about Wednesday?
+
+# 건강 이야기 | 요즘 피곤해 보이는 친구와 대화합니다.
+A You look tired. Are you okay? | 피곤해 보여. 괜찮아?
+B I haven't slept well this week. | 이번 주에 잠을 잘 못 잤어.
+A Do you use your phone in bed? | 침대에서 휴대폰 써?
+B Yes, I should stop doing that. | 응, 그건 그만해야 하는데.
+A You should try reading a book. | 책을 읽어 봐.
+B Good idea. I'll give it a try. | 좋은 생각이야. 한번 해 볼게.
+Q 여자가 권한 것은 무엇인가요? | 책 읽기 | 병원 가기 | 일찍 일어나기
+P I haven't slept well this week. | 이번 주에 잠을 잘 못 잤어. | 이번 주가 아직 끝나지 않아서 have + 과거분사를 써요. | 오늘 아직 못 먹었어. | I haven't eaten yet today. | I haven't been sleeping well this week; I didn't sleep well this week
+P I should stop doing that. | 그건 그만해야 하는데. | stop 뒤에 -ing가 오면 '하던 것을 멈추다'예요. | 늦게 자는 건 그만해야 하는데. | I should stop going to bed late. | I need to stop doing that; I have to stop doing that
+P I'll give it a try. | 한번 해 볼게. | try it보다 가볍고 긍정적으로 들려요. | 다시 한번 해 볼게. | I'll give it another try. | I'll try it; I'll try that; I'll give that a try
+M 요즘 고치고 싶은 습관을 말하고, 새로 해 볼 일을 말해 보세요. | 고치고 싶은 습관을 말했다;해 볼 일을 말했다 | I use my phone too much. I should stop doing that. I'll give reading a try.
+
+# 6주차 도전 | 두 친구가 새 취미를 정하고 있습니다. 처음 듣는 대화예요.
+A I want to try something new. Any ideas? | 새로운 걸 해 보고 싶어. 아이디어 있어?
+B I go climbing once a week. It's fun. | 나는 일주일에 한 번 클라이밍 가. 재밌어.
+A Isn't it hard? | 어렵지 않아?
+B It's easier than it looks. Come with me on Sunday. | 보기보다 쉬워. 일요일에 같이 가자.
+A I can't do Sundays, but I'm free on Saturday. | 일요일은 안 되는데 토요일은 돼.
+B Saturday morning is perfect. | 토요일 아침이면 딱이야.
+Q 두 사람은 언제 클라이밍을 가나요? | 토요일 아침 | 일요일 아침 | 토요일 저녁
+R 단체 채팅 | Jin: I'm free Monday, Wednesday and Friday. Sora: I can't do Mondays. Fridays are best. Leo: I work every Friday, but any other day is fine. | 세 사람 모두 가능한 요일은 언제인가요? | 수요일 | 월요일 | 금요일
+M 세 사람에게 보낼 메시지를 쓰세요. 모두 가능한 요일을 제안하고 그 이유를 말하세요. | 요일을 제안했다;이유를 말했다;괜찮은지 물었다 | How about Wednesday? Sora can't do Mondays and Leo works on Fridays. Does Wednesday work for everyone?

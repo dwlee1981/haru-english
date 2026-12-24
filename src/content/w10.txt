@@ -1,0 +1,93 @@
+W 이메일 | 업무 소통 | 목적과 기한이 분명한 메일을 쓰고 회신합니다.
+
+# 메일 시작하기 | 동료가 메일 첫 문장을 함께 고민합니다.
+A Are you writing to the client? | 고객에게 메일 쓰는 거예요?
+B Yes. How about this? I'm writing about our meeting. | 네. 이건 어때요? 회의 건으로 연락드립니다.
+A Good. That's clear. | 좋아요. 분명하네요.
+B Then I'll add, I hope you're doing well. | 그다음 잘 지내시길 바란다고 넣을게요.
+A Put that first. What do you need from them? | 그건 맨 앞에 두세요. 뭘 요청할 거예요?
+B I'd like to confirm the date. | 날짜를 확인하고 싶어요.
+Q 남자가 메일에서 확인하려는 것은 무엇인가요? | 회의 날짜 | 회의 장소 | 참석 인원
+P I hope you're doing well. | 잘 지내고 계시길 바랍니다. | 업무 메일의 가장 무난한 첫인사예요. | 좋은 한 주 보내고 계시길 바랍니다. | I hope you're having a good week. | I hope you are well; Hope you're doing well
+P I'm writing about our meeting. | 회의 건으로 연락드립니다. | 첫 두 문장 안에 목적을 밝히면 읽기 편해요. | 귀사의 주문 건으로 연락드립니다. | I'm writing about your order. | I'm writing regarding our meeting; I am emailing about our meeting
+P I'd like to confirm the date. | 날짜를 확인하고 싶습니다. | confirm은 정해진 내용을 확실히 하는 것이에요. | 가격을 확인하고 싶습니다. | I'd like to confirm the price. | I would like to check the date; I want to confirm the date
+M 고객에게 보낼 메일의 첫 세 문장을 쓰세요. 회의 시간을 확인하려고 합니다. | 인사를 넣었다;메일의 목적을 밝혔다;확인할 내용을 말했다 | I hope you're doing well. I'm writing about our meeting next week. I'd like to confirm the time.
+
+# 파일 보내기 | 전화로 자료를 요청받았습니다.
+A Could you send me the price list? | 가격표 좀 보내 주시겠어요?
+B Of course. I've attached the file to this email. | 물론이죠. 이 메일에 파일을 첨부했어요.
+A Hmm, I can't open it. | 음, 안 열리네요.
+B Sorry about that. I'll send it again as a PDF. | 죄송해요. PDF로 다시 보내 드릴게요.
+A Thanks. Now it works. | 고마워요. 이제 되네요.
+B Great. Please let me know if you have any questions. | 좋아요. 궁금한 점 있으면 알려 주세요.
+Q 처음 보낸 파일에 어떤 문제가 있었나요? | 열리지 않았다 | 가격이 틀렸다 | 첨부되지 않았다
+P I've attached the file to this email. | 이 메일에 파일을 첨부했습니다. | 메일을 받는 시점에 이미 첨부된 상태라 have + 과거분사를 써요. | 이 메일에 사진을 첨부했습니다. | I've attached the photos to this email. | I have attached the file; The file is attached to this email; Please find the file attached
+P I'll send it again as a PDF. | PDF로 다시 보내 드릴게요. | 파일 형식은 as로 나타내요. | 링크로 다시 보내 드릴게요. | I'll send it again as a link. | I'll resend it as a PDF; Let me send it again as a PDF
+P Please let me know if you have any questions. | 궁금한 점 있으면 알려 주세요. | 메일 끝에 가장 많이 쓰는 문장이에요. | 도움이 필요하면 알려 주세요. | Please let me know if you need any help. | Let me know if you have any questions; If you have any questions, please let me know
+M 고객이 요청한 보고서를 첨부해 보내는 짧은 메일을 쓰세요. | 첨부했다고 했다;무슨 파일인지 말했다;질문이 있으면 알려 달라고 했다 | Hi Laura, I've attached the sales report to this email. Please let me know if you have any questions.
+
+# 요청하기 | 상사가 메일 문구를 봐 줍니다.
+A Your email sounds a bit strong. | 메일이 조금 세게 들려요.
+B Really? I wrote, send me the data today. | 그래요? 오늘 데이터를 보내라고 썼는데요.
+A Try something softer. | 좀 더 부드럽게 해 보세요.
+B Would you be able to send me the data today? | 오늘 데이터를 보내 주실 수 있을까요?
+A Much better. And give a reason. | 훨씬 낫네요. 이유도 쓰세요.
+B We need it for tomorrow's meeting. | 내일 회의에 필요합니다.
+B I'd really appreciate your help. | 도와주시면 정말 감사하겠습니다.
+Q 여자가 추가하라고 한 것은 무엇인가요? | 이유 | 인사말 | 첨부 파일
+P Would you be able to send me the data today? | 오늘 데이터를 보내 주실 수 있을까요? | Can you보다 상대의 사정을 배려하는 느낌이에요. | 내일 제게 전화해 주실 수 있을까요? | Would you be able to call me tomorrow? | Could you send me the data today?; Would you be able to send the data today?
+P We need it for tomorrow's meeting. | 내일 회의에 필요합니다. | 이유를 한 문장 붙이면 답이 빨라져요. | 금요일 보고서에 필요합니다. | We need it for Friday's report. | We need this for tomorrow's meeting; It's for tomorrow's meeting
+P I'd really appreciate your help. | 도와주시면 정말 감사하겠습니다. | appreciate 뒤에는 사람이 아니라 고마운 일이 와요. | 의견 주시면 정말 감사하겠습니다. | I'd really appreciate your feedback. | I would appreciate your help; I really appreciate your help
+M 다른 팀에 금요일까지 사진을 보내 달라고 부탁하는 메일을 쓰세요. | 부드럽게 부탁했다;기한을 말했다;이유를 말했다 | Would you be able to send me the photos by Friday? We need them for the new website. I'd really appreciate your help.
+
+# 답이 없을 때 | 지난주에 보낸 메일에 답이 없습니다.
+A Did the client reply? | 고객이 답했어요?
+B Not yet. I'm going to follow up. | 아직이요. 다시 연락해 보려고요.
+A Keep it friendly. | 친근하게 쓰세요.
+B Sure. I just wanted to check on my last email. | 네. 지난 메일을 확인하셨는지 여쭤봅니다.
+A Good start. What's next? | 시작이 좋네요. 그다음은요?
+B Have you had a chance to look at it? | 살펴보실 기회가 있으셨나요?
+B No rush, but Friday would be great. | 급하지는 않지만 금요일이면 좋겠습니다.
+Q 남자는 왜 메일을 다시 쓰나요? | 답을 받지 못해서 | 파일을 빠뜨려서 | 날짜를 잘못 써서
+P I just wanted to check on my last email. | 지난 메일을 확인하셨는지 여쭤봅니다. | just wanted to를 쓰면 재촉하는 느낌이 줄어요. | 주문 상황을 확인하려고 연락드립니다. | I just wanted to check on my order. | I wanted to check on my last email; I'm just checking on my last email
+P Have you had a chance to look at it? | 살펴보실 기회가 있으셨나요? | Why didn't you reply? 대신 쓰는 정중한 말이에요. | 읽어 보실 기회가 있으셨나요? | Have you had a chance to read it? | Did you have a chance to look at it?; Did you get a chance to look at it?
+P No rush, but Friday would be great. | 급하지는 않지만 금요일이면 좋겠습니다. | 여유를 주면서도 원하는 때를 분명히 말할 수 있어요. | 급하지는 않지만 오늘이면 좋겠습니다. | No rush, but today would be great. | There's no rush, but Friday would be great
+R 받은 메일 | Hi Jae, Thanks for the draft. I'm out of the office until Wednesday, so I'll read it on Thursday. If it's urgent, please contact my colleague Sam. Best, Laura | 로라는 언제 초안을 읽을 예정인가요? | 목요일 | 수요일 | 오늘
+M 지난주에 제안서를 보냈지만 답이 없습니다. 부드럽게 다시 연락하세요. | 이전 메일을 언급했다;살펴봤는지 물었다;원하는 때를 말했다 | I just wanted to check on my last email. Have you had a chance to look at the proposal? No rush, but Thursday would be great.
+
+# 회신하기 | 상사의 음성 요청을 듣고 답합니다.
+A Can you update the slides and send them to me? | 슬라이드를 수정해서 보내 줄래요?
+B Sure. Which slides should I change? | 네. 어느 슬라이드를 바꿀까요?
+A Just the last two. | 마지막 두 장만요.
+B Understood. I'll make the changes right away. | 알겠습니다. 바로 수정하겠습니다.
+A And please copy Helen. | 그리고 헬렌도 참조로 넣어 주세요.
+B Okay. You'll have them by three. | 네. 세 시까지 받으실 수 있어요.
+Q 남자가 할 일로 맞는 것은 무엇인가요? | 마지막 두 장을 수정한다 | 처음 두 장을 수정한다 | 슬라이드를 새로 만든다
+P Which slides should I change? | 어느 슬라이드를 바꿀까요? | 고를 범위가 있을 때는 what보다 which가 정확해요. | 어느 파일을 보낼까요? | Which file should I send? | Which slides do I need to change?; Which slides should I update?
+P I'll make the changes right away. | 바로 수정하겠습니다. | 수정하다는 make changes라고 해요. | 바로 전화하겠습니다. | I'll make the call right away. | I'll change them right away; I will make the changes now
+P You'll have them by three. | 세 시까지 받으실 수 있어요. | 내가 보낼 때가 아니라 상대가 받을 때를 약속하는 말이에요. | 정오까지 받으실 수 있어요. | You'll have them by noon. | You will have them by three o'clock; I'll send them by three
+M 상사가 "표를 고쳐서 보내 달라"고 했습니다. 어느 표인지 묻고 완료 시각을 알려 주세요. | 어느 것인지 물었다;수정하겠다고 했다;받을 시각을 말했다 | Which table should I change? I'll make the changes right away. You'll have it by four.
+
+# 실수 바로잡기 | 메일을 보낸 뒤 잘못을 발견했습니다.
+B Oh no, I sent the wrong file. | 이런, 파일을 잘못 보냈어요.
+A To the client? | 고객한테요?
+B Yes. I'll write, sorry for the confusion. | 네. 혼란을 드려 죄송하다고 쓸게요.
+A Good. Keep it short. | 좋아요. 짧게 쓰세요.
+B Here is the correct version. | 여기 올바른 버전입니다.
+B Please ignore my previous email. | 이전 메일은 무시해 주세요.
+A Perfect. Send it now. | 완벽해요. 지금 보내세요.
+Q 남자가 한 실수는 무엇인가요? | 다른 파일을 보냈다 | 다른 사람에게 보냈다 | 날짜를 틀렸다
+P Sorry for the confusion. | 혼란을 드려 죄송합니다. | 작은 실수를 바로잡을 때 쓰는 짧은 사과예요. | 늦어서 죄송합니다. (지연) | Sorry for the delay. | I'm sorry for the confusion; I apologize for the confusion
+P Here is the correct version. | 여기 올바른 버전입니다. | 사과 뒤에 바로 해결책을 주면 신뢰를 지킬 수 있어요. | 여기 최신 버전입니다. | Here is the latest version. | Here's the right version; This is the correct version
+P Please ignore my previous email. | 이전 메일은 무시해 주세요. | ignore는 업무 메일에서 흔히 쓰며 무례하지 않아요. | 첫 번째 파일은 무시해 주세요. | Please ignore the first file. | Please disregard my previous email; Please ignore my last email
+M 회의 시간을 3시로 잘못 보냈습니다. 실제로는 2시입니다. 정정 메일을 쓰세요. | 사과했다;올바른 시각을 알렸다;이전 메일을 무시해 달라고 했다 | Sorry for the confusion. The meeting is at two, not three. Please ignore my previous email.
+
+# 10주차 도전 | 상사가 음성 메시지를 남겼습니다. 처음 듣는 말이에요.
+A Hi, it's Karen. I have a quick request. | 안녕하세요, 캐런이에요. 간단한 부탁이 있어요.
+A Would you be able to email the new schedule to the client? | 고객에게 새 일정을 메일로 보내 줄 수 있을까요?
+A They need it by Thursday noon. | 목요일 정오까지 필요하대요.
+A Please attach the PDF, not the spreadsheet. | 엑셀 말고 PDF를 첨부해 주세요.
+A And ask them to confirm the delivery date. | 그리고 배송 날짜를 확인해 달라고 해 주세요.
+Q 고객에게 보내야 할 것은 무엇인가요? | 새 일정 PDF | 새 일정 엑셀 파일 | 배송 영수증
+R 고객 메일 | Dear Jae, Thank you for the schedule. The dates look good, but could you move the delivery from May 8 to May 10? Our warehouse is closed that week until the 9th. Please reply by Monday. Best, Omar | 오마르가 요청한 것은 무엇인가요? | 배송을 5월 10일로 옮기기 | 배송을 5월 8일로 옮기기 | 창고를 바꾸기
+M 오마르에게 회신하세요. 새 배송일을 받아들이고, 다음에 할 일을 알려 주세요. | 감사 인사를 했다;5월 10일을 확인했다;다음 행동을 말했다 | Hi Omar, thank you for your email. May 10 works for us. I'll send you the new schedule tomorrow.

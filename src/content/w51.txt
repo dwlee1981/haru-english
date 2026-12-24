@@ -1,0 +1,91 @@
+W 발표와 질의 | 종합 프로젝트 | 청중을 끌어들이며 발표하고, 예상 밖의 질문에 근거로 답합니다.
+
+# 첫 문장으로 끌기 | 발표의 시작을 연습합니다.
+B "Good morning. Today I will talk about bread." | "안녕하세요. 오늘은 빵에 대해 말씀드리겠습니다."
+A I'm already asleep. | 벌써 잠들겠어요.
+B Ouch. What would you do? | 아야. 당신이라면 어떻게 하겠어요?
+A Start with a question. Make them picture something. | 질문으로 시작하세요. 뭔가를 떠올리게 해요.
+B "How much money did you throw away this morning?" | "오늘 아침 돈을 얼마나 버리셨나요?"
+A Now you have my attention. | 이제 귀가 쫑긋하네요.
+Q 여자가 권한 발표 시작 방법은 무엇인가요? | 질문으로 청중이 떠올리게 하기 | 주제를 바로 소개하기 | 자기소개를 길게 하기
+P Start with a question. | 질문으로 시작하세요. | 질문을 들으면 사람은 저절로 답을 떠올려요. | 미소로 시작하세요. | Start with a smile. | You could start with a question
+P Make them picture something. | 뭔가를 떠올리게 해요. | picture는 '머릿속에 그리다'라는 동사로도 써요. | 그들을 웃게 해요. | Make them laugh. | Make them imagine something
+P Now you have my attention. | 이제 귀가 쫑긋하네요. | have someone's attention은 '관심을 얻다'예요. | 잠시 주목해 주시겠어요? | Could I have your attention? | You've got my attention now
+M 내가 고른 주제로 발표의 첫 두 문장을 만드세요. 질문이나 장면으로 시작하고 주제로 이으세요. | 질문이나 장면으로 시작했다;주제와 이었다;짧게 말했다 | Picture your bedroom at midnight. How many small lights can you see? Tonight, I want to show you why those lights are stealing your sleep.
+
+# 길 안내하며 말하기 | 발표의 흐름을 청중에게 알려 줍니다.
+B I'll start with the problem, then share two simple solutions. | 문제부터 말씀드리고 간단한 해결책 두 가지를 나누겠습니다.
+A Good, I know where we're going. | 좋아요, 어디로 가는지 알겠네요.
+B That brings me to my second point. | 그래서 두 번째 요점으로 넘어갑니다.
+A Nice link. But slow down there. | 잘 이었어요. 하지만 거기서 천천히요.
+B Because it's the important part? | 중요한 부분이라서요?
+A Yes. Silence makes people listen. | 네. 침묵은 사람들을 귀 기울이게 해요.
+Q 여자가 천천히 하라고 한 이유는 무엇인가요? | 중요한 부분이라 귀 기울이게 하려고 | 시간이 많이 남아서 | 발음이 틀려서
+P I'll start with the problem, then share two simple solutions. | 문제부터 말씀드리고 간단한 해결책 두 가지를 나누겠습니다. | 순서를 예고하면 청중이 길을 잃지 않아요. | 이야기부터 시작하고 질문을 받겠습니다. | I'll start with a story, then take your questions. | I'll start with the problem and then share two simple solutions
+P That brings me to my second point. | 그래서 두 번째 요점으로 넘어갑니다. | 앞 내용을 다음 내용에 이어 주는 연결 문장이에요. | 그래서 마지막 슬라이드로 넘어갑니다. | That brings me to my last slide. | This brings me to my second point
+P Silence makes people listen. | 침묵은 사람들을 귀 기울이게 해요. | make + 사람 + 동사원형 구조예요. | 음악은 저를 춤추게 해요. | Music makes me dance. | Silence can make people listen
+M 5분 발표의 순서를 청중에게 예고하고, 첫 부분에서 두 번째 부분으로 넘어가는 문장까지 말하세요. | 순서를 예고했다;첫 요점을 말했다;연결 문장으로 넘어갔다 | I'll start with why we sleep badly, then share two simple solutions. Our phones keep our brains awake, even when we feel tired. That brings me to my second point. You don't need to throw your phone away.
+
+# 모르는 질문 받기 | 청중이 예상하지 못한 질문을 합니다.
+A Does your idea work for gluten-free bread? | 글루텐 없는 빵에도 그 방법이 통하나요?
+B That's a great question. I don't have the answer right now. | 좋은 질문입니다. 지금은 답을 모르겠습니다.
+A Oh, okay. | 아, 네.
+B What I can say is that my tests used normal bread only. | 말씀드릴 수 있는 건 제 시험에는 일반 빵만 썼다는 겁니다.
+A Could you find out? | 알아봐 주실 수 있나요?
+B Yes. Leave me your email, and I'll get back to you. | 네. 메일을 남겨 주시면 답을 드리겠습니다.
+Q 남자가 모르는 질문에 답한 방법은 무엇인가요? | 모른다고 인정하고 아는 범위와 후속 답을 약속했다 | 아는 척하고 대답했다 | 질문을 무시했다
+P I don't have the answer right now. | 지금은 답을 모르겠습니다. | right now를 붙이면 찾아보겠다는 여지가 생겨요. | 지금은 시간이 없습니다. | I don't have the time right now. | I don't know the answer right now
+P What I can say is that my tests used normal bread only. | 말씀드릴 수 있는 건 제 시험에는 일반 빵만 썼다는 겁니다. | What I can say is that으로 아는 범위까지만 답해요. | 말씀드릴 수 있는 건 결과가 좋아 보인다는 겁니다. | What I can say is that the results look good. | What I can tell you is that my tests used normal bread only
+P I'll get back to you. | 답을 드리겠습니다. | 나중에 '다시 연락하겠다'는 약속이에요. | 내일까지 답을 드리겠습니다. | I'll get back to you by tomorrow. | I will get back to you
+M 발표 뒤 '아이들에게도 효과가 있나요?'라는 질문을 받았지만 어른만 조사했습니다. 정직하게 답하세요. | 질문을 받아 주었다;모른다고 인정하고 아는 범위를 말했다;후속 약속을 했다 | That's a great question. I don't have the answer right now. What I can say is that everyone in my survey was over twenty. If you leave me your email, I'll get back to you by Friday.
+
+# 근거로 답하기 | 날카로운 질문이 이어집니다.
+A Isn't this just common sense? | 이거 그냥 상식 아닌가요?
+B In a way, yes. But only two in ten people actually do it. | 어떤 면에서는요. 하지만 실제로 하는 사람은 열 명 중 둘뿐입니다.
+A Where does that number come from? | 그 숫자는 어디서 나온 거죠?
+B From a city survey of six hundred homes last year. | 작년 600가구를 대상으로 한 시 설문에서요.
+A Fair enough. So why don't they do it? | 그렇군요. 그럼 왜 안 하는 거죠?
+B Most of them said they simply forget. | 대부분은 그냥 잊어버린다고 했습니다.
+Q 남자가 '상식 아니냐'는 질문에 내놓은 근거는 무엇인가요? | 실제로 하는 사람이 적다는 설문 | 전문가의 추천 | 자신의 경험
+P Isn't this just common sense? | 이거 그냥 상식 아닌가요? | 발표에서 자주 나오는 도전적인 질문이에요. | 이거 그냥 추측 아닌가요? | Isn't this just a guess? | Isn't that just common sense?
+P In a way, yes. | 어떤 면에서는요. | 일부를 인정한 뒤 But으로 요점을 이어요. | 어떤 면에서는 당신이 맞아요. | In a way, you're right. | Yes, in a way
+P Where does that number come from? | 그 숫자는 어디서 나온 거죠? | 이 질문에 바로 답할 수 있게 출처를 외워 두세요. | 이 소음은 어디서 나는 거죠? | Where does this noise come from? | Where did you get that number?
+R 예상 질문 준비표 | Topic: freezing bread. Fact 1: 9,000 tons wasted a year (City Food Office, 2024). Fact 2: frozen bread tastes the same for up to 3 months (test with 50 people; 41 noticed no difference). Weak point: energy use of freezers was not measured. | '얼리면 맛이 없지 않나요?'라는 질문에 쓸 근거는 무엇인가요? | 50명 중 41명이 차이를 느끼지 못했다 | 1년에 9천 톤이 버려진다 | 냉동고의 전기 사용량
+M 청중이 '냉동고 전기료가 더 들지 않나요?'라고 묻습니다. 준비표를 보고 정직하게, 아는 근거를 들어 답하세요. | 질문을 인정했다;재지 않았다고 밝혔다;아는 근거로 답을 이었다 | That's a fair point. I didn't measure the energy use, so I don't have the answer right now. What I can say is that most homes already have a freezer running. And our city throws away nine thousand tons of bread a year.
+
+# 질문을 되돌려 이해하기 | 질문이 분명하지 않습니다.
+A What about the whole system, though? | 그런데 전체 시스템은 어떻게 생각하세요?
+B If I understand correctly, you're asking about shops? | 제가 맞게 이해했다면 가게에 대해 물으시는 건가요?
+A Yes. Shouldn't they do more? | 네. 가게들이 더 해야 하지 않나요?
+B Absolutely. I focused on homes because that's where most waste happens. | 물론입니다. 대부분의 낭비가 거기서 생겨서 가정에 집중했습니다.
+A I see. That makes sense. | 그렇군요. 이해됐어요.
+B Does that answer your question? | 답이 되었을까요?
+Q 남자가 가정에 집중한 이유는 무엇인가요? | 낭비가 가장 많은 곳이라서 | 가게 자료가 없어서 | 시간이 부족해서
+P If I understand correctly, you're asking about shops? | 제가 맞게 이해했다면 가게에 대해 물으시는 건가요? | 질문을 되풀이하면 생각할 시간도 벌 수 있어요. | 제가 맞게 이해했다면 날짜를 바꾸고 싶으신 건가요? | If I understand correctly, you want to change the date? | If I understand you correctly, you're asking about shops?
+P That's where most waste happens. | 대부분의 낭비가 거기서 생겨요. | That's where로 장소를 이유와 연결해요. | 우리가 처음 만난 곳이 거기예요. | That's where we first met. | That is where most waste happens
+P Does that answer your question? | 답이 되었을까요? | 답한 뒤 확인하면 대화가 깔끔하게 끝나요. | 이게 문제를 해결해 줄까요? | Does this solve the problem? | Have I answered your question?
+M 발표 뒤 누군가 '돈 문제는요?'라고만 묻습니다. 뜻을 확인하고, 답하고, 답이 되었는지 물어보세요. | 뜻을 확인했다;근거나 이유로 답했다;답이 되었는지 물었다 | If I understand correctly, you're asking who will pay for this? The city already spends money on night lights. We'd simply use some of that. Does that answer your question?
+
+# 발표 뒤 답장하기 | 약속한 답을 메일로 보냅니다.
+A Did you ever write back to the woman with the bread question? | 빵 질문을 한 분에게 답장했어요?
+B I'm doing it now. "Thank you for your question on Tuesday." | 지금 하고 있어요. "화요일에 질문해 주셔서 감사합니다."
+A Did you find an answer? | 답은 찾았어요?
+B Partly. It works, but only for about six weeks. | 일부요. 되긴 하는데 6주 정도만이요.
+A Tell her how sure you are. | 얼마나 확실한지도 알려 주세요.
+B "This is based on one small study, so please treat it with care." | "작은 연구 하나를 근거로 한 것이니 조심스럽게 받아들여 주세요."
+Q 남자가 답장에 덧붙인 주의점은 무엇인가요? | 작은 연구 하나에 근거한 답이다 | 답이 완전히 확실하다 | 다시 발표할 예정이다
+P Thank you for your question on Tuesday. | 화요일에 질문해 주셔서 감사합니다. | 어느 질문인지 떠올리도록 때를 넣어요. | 지난주에 도와주셔서 감사합니다. | Thank you for your help last week. | Thank you for the question you asked on Tuesday
+P Tell her how sure you are. | 얼마나 확실한지도 알려 주세요. | 답만큼 중요한 것이 답의 확실한 정도예요. | 우리가 얼마나 늦었는지 그에게 알려 주세요. | Tell him how late we are. | Let her know how sure you are
+P This is based on one small study. | 작은 연구 하나를 근거로 한 것입니다. | be based on으로 근거의 크기를 밝혀요. | 이 영화는 실화를 근거로 한 것입니다. | This movie is based on a true story. | It's based on one small study
+M 발표에서 받은 '아이들에게도 효과가 있나요?'라는 질문에 답장을 쓰세요. 찾은 근거와 확실한 정도를 넣으세요. | 질문에 감사했다;찾은 답을 근거와 함께 썼다;확실한 정도를 밝혔다 | Thank you for your question on Tuesday. I found one study of ninety children. They slept about twenty minutes longer when phones stayed out of the bedroom. This is based on one small study, so please treat it with care. I hope that answers your question.
+
+# 51주차 도전 | 발표가 끝난 뒤의 질의응답입니다. 처음 듣는 대화예요.
+A You said later buses would help restaurants. Did you talk to any drivers? | 늦은 버스가 식당에 도움이 된다고 하셨는데, 기사들과는 이야기해 보셨나요?
+B Yes, eight of them. Five said they would work later for extra pay. | 네, 여덟 명과요. 다섯 명은 추가 수당을 받으면 더 늦게 일하겠다고 했습니다.
+A And the other three? | 나머지 셋은요?
+B They have young children, so they said no. I should have mentioned that. | 어린아이가 있어 어렵다고 했습니다. 그걸 말씀드렸어야 했네요.
+A So is five enough? | 그럼 다섯 명으로 충분한가요?
+B For one route on weekends, yes. For the whole city, I honestly don't know. | 주말 한 노선이라면 네. 도시 전체라면 솔직히 모르겠습니다.
+Q 발표자가 확실히 가능하다고 본 범위는 어디까지인가요? | 주말의 한 노선 | 도시 전체의 모든 노선 | 평일의 모든 노선
+R 청중의 후속 메일 | Dear speaker, I enjoyed your talk on later buses. However, I live on Route 6, and noise at night is already a problem. Would the late buses be electric? Also, you said 300 people would use them. How did you count? Best, Ivan | 이반이 숫자에 대해 알고 싶어 하는 것은 무엇인가요? | 300명을 어떻게 셌는지 | 버스가 몇 대인지 | 요금이 얼마인지
+M 이반에게 답장하세요. 인원은 식당 직원 420명을 설문해 얻었고, 전기 버스 여부는 아직 모릅니다. | 질문에 감사했다;숫자의 근거를 밝혔다;모르는 것을 인정하고 다음 행동을 썼다 | Dear Ivan, thank you for your questions. The number is based on a survey of four hundred and twenty restaurant workers. About three hundred said they would use a late bus. I don't know yet if the buses would be electric. I'll ask the bus office this week and get back to you. I understand why the noise worries you.

@@ -1,0 +1,92 @@
+W 여행 종합 | 여행 | 항공편과 숙소가 바뀔 때 비용과 날짜를 확인하고 다시 맞춥니다.
+
+# 공항에서 짐 부치기 | 항공사 카운터입니다.
+A Are you checking any bags today? | 오늘 부치실 가방이 있나요?
+B Just this one. Can I carry this on? | 이거 하나요. 이건 들고 타도 되나요?
+A Yes, but the big one is two kilos over. | 네, 그런데 큰 가방이 2킬로그램 초과예요.
+B How much is the extra fee? | 추가 요금이 얼마예요?
+A Forty dollars. Or you can take something out. | 40달러요. 아니면 뭔가 꺼내셔도 되고요.
+B I'll take out these books. | 이 책들을 꺼낼게요.
+Q 남자는 추가 요금을 내지 않으려고 무엇을 하나요? | 책을 꺼낸다 | 가방을 버린다 | 가방을 하나 더 부친다
+P Can I carry this on? | 이건 들고 타도 되나요? | carry on은 기내에 '가지고 타다'예요. | 이건 가지고 들어가도 되나요? | Can I bring this in? | Can I take this on the plane?
+P How much is the extra fee? | 추가 요금이 얼마예요? | fee는 서비스나 절차에 내는 요금이에요. | 취소 요금이 얼마예요? | How much is the cancellation fee? | What's the extra fee?
+P I'll take out these books. | 이 책들을 꺼낼게요. | take out은 안에서 밖으로 '꺼내다'예요. | 신발을 꺼낼게요. | I'll take out my shoes. | I'll take these books out
+M 부치는 가방이 무게를 넘었습니다. 요금을 묻고, 무엇을 꺼낼지 말하고, 작은 가방을 들고 타도 되는지 확인하세요. | 추가 요금을 물었다;꺼낼 것을 말했다;들고 타도 되는지 물었다 | How much is the extra fee? Then I'll take out this jacket and these shoes. Can I carry this small bag on?
+
+# 항공편 변경 받아들이기 | 항공사가 시간이 바뀌었다고 전화합니다.
+A I'm calling about your flight on the tenth. | 10일 비행기 건으로 전화드렸습니다.
+B Is something wrong? | 무슨 문제가 있나요?
+A It's been moved to the following day. | 다음 날로 옮겨졌습니다.
+B That's a problem. My hotel is already booked. | 곤란하네요. 호텔을 이미 예약했거든요.
+A We can offer you a seat through another city. | 다른 도시를 거치는 좌석을 드릴 수 있습니다.
+B What time would I arrive? | 그러면 몇 시에 도착하나요?
+Q 남자에게 날짜 변경이 문제가 되는 이유는 무엇인가요? | 호텔을 이미 예약해서 | 휴가가 끝나서 | 짐을 이미 부쳐서
+P It's been moved to the following day. | 다음 날로 옮겨졌습니다. | 이미 바뀐 상태를 has been moved로 알려요. | 회의가 다음 주로 옮겨졌습니다. | The meeting has been moved to next week. | It has been moved to the next day
+P My hotel is already booked. | 호텔을 이미 예약했거든요. | 이미 정해진 일을 이유로 들 때 써요. | 기차표를 이미 샀거든요. | My train ticket is already paid for. | I've already booked my hotel
+P What time would I arrive? | 그러면 몇 시에 도착하나요? | 아직 받아들이지 않은 제안이라 would를 써요. | 그러면 얼마를 내나요? | How much would I pay? | When would I arrive?
+M 항공사가 비행기를 하루 뒤로 옮겼습니다. 왜 곤란한지 말하고 다른 방법과 도착 시간을 물어보세요. | 곤란한 이유를 말했다;다른 방법을 물었다;도착 시간을 물었다 | That's a problem, because my hotel is already booked. Is there another flight on the same day? What time would I arrive?
+
+# 숙소 날짜 옮기기 | 도착이 늦어져 호텔에 전화합니다.
+B My flight changed, so I need to move my booking. | 비행기가 바뀌어서 예약을 옮겨야 해요.
+A Okay. What are the new dates? | 네. 새 날짜가 언제인가요?
+B From the eleventh to the fourteenth, instead of the tenth to the thirteenth. | 10일부터 13일 대신 11일부터 14일까지요.
+A That's possible, but the last night is a Saturday. | 가능한데 마지막 밤이 토요일이네요.
+B Does that change the price? | 그러면 가격이 달라지나요?
+A Yes, it's twenty-five dollars more. | 네, 25달러 추가됩니다.
+Q 가격이 올라가는 이유는 무엇인가요? | 토요일 밤이 들어가서 | 숙박이 하루 늘어서 | 방을 바꿔서
+P I need to move my booking. | 예약을 옮겨야 해요. | 취소하지 않고 날짜만 바꿀 때 move를 써요. | 진료 예약을 옮겨야 해요. | I need to move my appointment. | I have to change my booking; I need to change my booking
+P What are the new dates? | 새 날짜가 언제인가요? | 묵는 날이 여러 날이라 dates라고 해요. | 새 시간이 언제인가요? | What are the new times? | Can you tell me the new dates?
+P Does that change the price? | 그러면 가격이 달라지나요? | 조건을 바꾼 뒤에는 이 질문으로 비용을 확인하세요. | 그러면 계획이 달라지나요? | Does that change the plan? | Will that change the price?
+M 여행이 하루 줄었습니다. 호텔에 전화해 20일부터 23일이던 예약을 22일까지로 바꾸고 가격을 확인하세요. | 바꾸는 이유를 말했다;새 날짜를 말했다;가격을 물었다 | My plans changed, so I need to change my booking. The new dates are from the twentieth to the twenty-second, instead of the twenty-third. Does that change the price?
+
+# 잃어버린 물건 찾기 | 기차에 두고 내린 가방을 찾습니다.
+B I left my bag on the train this morning. | 오늘 아침 기차에 가방을 두고 내렸어요.
+A Can you describe it for me? | 어떻게 생겼는지 말씀해 주시겠어요?
+B It's a small gray backpack with a red tag. | 빨간 이름표가 달린 작은 회색 배낭이에요.
+A What was inside? | 안에 뭐가 있었나요?
+B A camera and some papers. | 카메라와 서류요.
+A Fill out this form, and we'll contact you if it turns up. | 이 양식을 작성해 주시면 나타나는 대로 연락드릴게요.
+Q 가방에 들어 있던 것은 무엇인가요? | 카메라와 서류 | 여권과 지갑 | 옷과 책
+P I left my bag on the train. | 기차에 가방을 두고 내렸어요. | leave는 깜빡하고 '두고 오다'라는 뜻으로도 써요. | 택시에 휴대폰을 두고 내렸어요. | I left my phone in the taxi. | I left my bag on the train this morning
+P Can you describe it for me? | 어떻게 생겼는지 말씀해 주시겠어요? | describe 뒤에는 about 없이 바로 대상이 와요. | 그 남자가 어떻게 생겼는지 말씀해 주시겠어요? | Can you describe the man for me? | Could you describe it?
+P We'll contact you if it turns up. | 나타나는 대로 연락드릴게요. | turn up은 잃어버린 물건이 '나타나다'예요. | 뭐라도 바뀌면 연락드릴게요. | We'll contact you if anything changes. | We'll let you know if it turns up
+R 분실물 안내 | Lost and Found: Items found on trains are kept at Central Station for 60 days. Passports are sent to the police after 2 days. Pick-up fee: $5. Please bring photo ID. Open Mon-Sat, 8 to 8. | 여권을 잃어버렸다면 사흘 뒤에는 어디에 문의해야 하나요? | 경찰 | 센트럴역 분실물 센터 | 기차 회사 본사
+M 버스에 우산을 두고 내렸습니다. 분실물 센터에 전화해 언제 어디서 잃었는지, 어떻게 생겼는지 설명하세요. | 두고 온 곳과 때를 말했다;물건의 생김새를 말했다;연락을 부탁했다 | Hi, I left my umbrella on bus nine last night. It's a long black one with a wooden handle. Could you contact me if it turns up?
+
+# 아플 때 | 여행 중 약국에 들릅니다.
+A What seems to be the problem? | 어디가 불편하세요?
+B I've had a stomachache since last night. | 어젯밤부터 배가 아파요.
+A Did you eat anything unusual? | 평소와 다른 걸 드셨어요?
+B Some street food. Maybe it was too spicy. | 길거리 음식이요. 너무 매웠나 봐요.
+A Take one of these after each meal. | 식사 후마다 이걸 한 알씩 드세요.
+B Is it okay to take this with allergy medicine? | 알레르기 약과 함께 먹어도 되나요?
+A Yes, that's no problem. | 네, 문제없어요.
+Q 약사는 약을 언제 먹으라고 했나요? | 식사 후마다 | 자기 전에 한 번 | 아플 때만
+P I've had a stomachache since last night. | 어젯밤부터 배가 아파요. | 언제부터인지는 have had와 since로 말해요. | 월요일부터 두통이 있어요. | I've had a headache since Monday. | My stomach has hurt since last night
+P Take one of these after each meal. | 식사 후마다 이걸 한 알씩 드세요. | 약을 먹는다고 할 때는 eat이 아니라 take를 써요. | 자기 전에 이걸 두 알 드세요. | Take two of these before bed. | Take one of these after every meal
+P Is it okay to take this with allergy medicine? | 알레르기 약과 함께 먹어도 되나요? | 다른 약을 먹고 있다면 꼭 확인하세요. | 우유와 함께 먹어도 되나요? | Is it okay to take this with milk? | Can I take this with allergy medicine?
+M 여행 중 어제부터 목이 아픕니다. 약국에서 증상을 말하고 약을 언제 먹는지 물어보세요. | 증상을 말했다;언제부터인지 말했다;복용 방법을 물었다 | I've had a sore throat since yesterday. Do you have anything for it? When should I take this? Is it okay to take it with coffee?
+
+# 변경 내용 정리하기 | 여행 동행에게 바뀐 일정을 알립니다.
+A So what's the new plan? | 그래서 새 계획이 뭐야?
+B We're flying on the eleventh instead of the tenth. | 10일 대신 11일에 비행기를 타.
+A And the hotel? | 호텔은?
+B I moved it. It cost us an extra twenty-five dollars. | 옮겼어. 25달러가 더 들었어.
+A That's not too bad. Will the airline cover it? | 나쁘지 않네. 항공사가 내 준대?
+B They said yes, but we have to send them the receipt. | 그렇대. 하지만 영수증을 보내야 해.
+Q 추가 비용을 돌려받으려면 무엇을 해야 하나요? | 항공사에 영수증 보내기 | 호텔에 전화하기 | 새 비행기표 사기
+P We're flying on the eleventh instead of the tenth. | 10일 대신 11일에 비행기를 타. | 바뀐 뒤를 먼저, 바뀌기 전을 instead of 뒤에 말해요. | 금요일 대신 목요일에 만나. | We're meeting on Thursday instead of Friday. | We fly on the eleventh instead of the tenth
+P It cost us an extra twenty-five dollars. | 25달러가 더 들었어. | cost 뒤에 사람과 금액을 차례로 넣어요. | 하루가 더 들었어. | It cost us an extra day. | We had to pay an extra twenty-five dollars
+P Will the airline cover it? | 항공사가 내 준대? | cover는 비용을 '대신 부담하다'예요. | 보험으로 처리돼? | Will the insurance cover it? | Is the airline going to cover it?
+M 여행 날짜가 5일에서 7일로 바뀌고 60달러가 더 들었습니다. 동행에게 변경 내용과 비용을 정리해 알리세요. | 새 날짜와 이전 날짜를 말했다;추가 비용을 말했다;비용 처리에 대해 말했다 | We're leaving on the seventh instead of the fifth. The change cost us an extra sixty dollars. I asked if the airline will cover it, and I'll let you know.
+
+# 24주차 도전 | 항공사 직원과 손님의 통화입니다. 처음 듣는 대화예요.
+A Your return flight on the eighteenth has been canceled because of a strike. | 18일 돌아오는 비행기가 파업으로 취소되었습니다.
+B I have to be at work on the twentieth. What are my options? | 20일에는 출근해야 해요. 어떤 방법이 있나요?
+A There's one on the seventeenth in the morning or the nineteenth at night. | 17일 오전이나 19일 밤 비행기가 있습니다.
+B The nineteenth, please. Will you pay for the extra night? | 19일로 해 주세요. 하룻밤 숙박비를 내 주시나요?
+A Yes, up to a hundred and twenty dollars. Keep your receipt. | 네, 120달러까지요. 영수증을 보관하세요.
+B Okay. Please send me the new ticket today. | 네. 새 표를 오늘 보내 주세요.
+Q 항공사가 부담하는 것은 무엇인가요? | 120달러까지의 추가 숙박비 | 새 비행기표 값의 절반 | 이틀 치 식사비
+R 숙소 답장 | Dear Ms. Yoon, We've changed your booking to July 9-12. Your room is now a twin, as the double is not free on the 11th. The new total is $310 (it was $285). Please reply by July 2 to accept these changes. | 손님이 7월 2일까지 해야 할 일은 무엇인가요? | 변경 내용에 동의한다고 답장하기 | 25달러를 먼저 보내기 | 새 예약을 하기
+M 읽은 숙소 답장에 답하세요. 바뀐 날짜와 방, 추가 금액을 확인하고 받아들일지 말하세요. | 날짜를 확인했다;방이나 금액의 변경을 확인했다;받아들이는지 말했다 | Thank you for changing my booking. I understand the new dates are July ninth to the twelfth, and the room is now a twin. It will cost an extra twenty-five dollars. That's fine with me.

@@ -1,0 +1,91 @@
+W 원인과 결과 | 경험 설명 | 왜 그런 일이 생겼는지 설명하고, 사실과 추측을 구분합니다.
+
+# 원인 말하기 | 약속 장소에 정전이 되었습니다.
+A Why are all the lights out? | 왜 불이 다 꺼졌죠?
+B There was a power cut because of the storm. | 폭풍 때문에 정전이 됐어요.
+A Is it the whole street? | 이 거리 전체가요?
+B Yes. A tree fell and took down a power line. | 네. 나무가 쓰러지면서 전선을 끊었어요.
+A When will it be back? | 언제 다시 들어올까요?
+B They're working on it, so maybe tonight. | 작업 중이니 아마 오늘 밤에요.
+Q 전선이 끊어진 직접적인 원인은 무엇인가요? | 쓰러진 나무 | 도로 공사 | 자동차 사고
+P There was a power cut because of the storm. | 폭풍 때문에 정전이 됐어요. | because of 뒤에는 문장이 아니라 명사가 와요. | 사고 때문에 지연이 됐어요. | There was a delay because of the accident. | The storm caused a power cut
+P A tree fell and took down a power line. | 나무가 쓰러지면서 전선을 끊었어요. | 이어서 일어난 일은 and로 순서대로 연결해요. | 차 한 대가 미끄러지면서 벽을 쳤어요. | A car slid and hit a wall. | A tree fell down and took down a power line
+P They're working on it. | 작업 중이에요. | 해결하려고 손을 쓰고 있다는 뜻이에요. | 우리는 그 문제를 해결하는 중이에요. | We're working on the problem. | They are working on it
+M 오늘 아침 회의가 취소되었습니다. 원인과 그 결과를 동료에게 설명하세요. | 원인을 because of로 말했다;이어진 일을 말했다;지금 상황을 말했다 | The meeting was canceled because of a water problem. A pipe broke and the third floor got wet. They're working on it, so we can use the room tomorrow.
+
+# 결과로 이어 말하기 | 동네 가게가 바빠진 이유를 이야기합니다.
+B Why is the café so busy these days? | 요즘 카페가 왜 이렇게 바빠?
+A A famous singer posted a photo here. | 유명 가수가 여기서 찍은 사진을 올렸거든.
+B Just one photo? | 사진 한 장으로?
+A Yes, and as a result, they ran out of cake by noon. | 응, 그 결과 정오도 되기 전에 케이크가 다 떨어졌어.
+B That explains the long line. | 그래서 줄이 길었구나.
+A It has led to some complaints from neighbors, too. | 이웃들의 불만으로도 이어졌어.
+Q 가수의 사진이 가져온 결과가 아닌 것은 무엇인가요? | 케이크 값이 내렸다 | 줄이 길어졌다 | 이웃의 불만이 생겼다
+P As a result, they ran out of cake by noon. | 그 결과 정오도 되기 전에 케이크가 다 떨어졌어. | As a result는 앞 문장을 원인으로 받아 결과를 열어요. | 그 결과 우리는 마지막 기차를 놓쳤어. | As a result, we missed the last train. | As a result, they had no cake left by noon
+P That explains the long line. | 그래서 줄이 길었구나. | 궁금했던 까닭이 풀렸을 때 쓰는 말이에요. | 그래서 시끄러웠구나. | That explains the noise. | So that explains the long line
+P It has led to some complaints. | 불만으로도 이어졌어. | lead to는 '~으로 이어지다'이고 뒤에 결과가 와요. | 새 일자리로 이어졌어. | It has led to new jobs. | It led to some complaints; That has led to complaints
+M 우리 동네에 새 지하철역이 생겼습니다. 그 일이 가져온 결과를 두 가지 말하세요. | 원인을 말했다;As a result로 결과를 말했다;두 번째 결과를 말했다 | A new subway station opened last year. As a result, many shops moved here. It has also led to higher rents, and some old stores had to close.
+
+# 사실과 추측 구분하기 | 사무실에서 물건이 없어졌습니다.
+A The meeting room projector is gone. | 회의실 프로젝터가 없어졌어요.
+B Someone might have borrowed it. | 누군가 빌려 갔을지도 몰라요.
+A Did you see anyone take it? | 가져가는 사람을 봤어요?
+B No, I'm just guessing. | 아니요, 그냥 추측이에요.
+A What do we know for sure? | 확실히 아는 건 뭐죠?
+B It was there at six last night. I used it myself. | 어젯밤 6시에는 있었어요. 제가 직접 썼거든요.
+Q 확인된 사실은 무엇인가요? | 어제 6시에는 프로젝터가 있었다 | 누군가 프로젝터를 빌려 갔다 | 프로젝터가 고장 났다
+P Someone might have borrowed it. | 누군가 빌려 갔을지도 몰라요. | might have + 과거분사는 지난 일에 대한 약한 추측이에요. | 그가 잊었을지도 몰라요. | He might have forgotten. | Somebody may have borrowed it
+P I'm just guessing. | 그냥 추측이에요. | 사실이 아니라 추측이라고 분명히 밝히는 말이에요. | 그냥 물어보는 거예요. | I'm just asking. | It's just a guess
+P What do we know for sure? | 확실히 아는 건 뭐죠? | for sure는 '틀림없이, 확실히'예요. | 확실히 말할 수 있는 건 뭐죠? | What can we say for sure? | What do we know for certain?
+M 냉장고에 둔 내 점심이 없어졌습니다. 확실한 사실과 추측을 나누어 말하세요. | 사실을 말했다;추측을 might have로 말했다;추측임을 밝혔다 | My lunch was in the fridge at nine. I put it there myself. Someone might have thrown it away, because it was cleaning day. But I'm just guessing.
+
+# 보도 요약하기 | 뉴스를 보고 사건을 정리합니다.
+B Did you hear about the bridge? | 다리 소식 들었어요?
+A Yes, it was closed after engineers found a crack. | 네, 기술자들이 금을 발견한 뒤 폐쇄됐대요.
+B What caused it? | 원인이 뭐래요?
+A They don't know yet. It could be due to heavy trucks. | 아직 모른대요. 무거운 트럭 때문일 수도 있고요.
+B So nobody has confirmed that? | 그럼 아무도 확인해 준 건 아니네요?
+A No, the report comes out on Monday. | 네, 보고서는 월요일에 나와요.
+Q 다리에 금이 간 원인에 대해 맞는 설명은 무엇인가요? | 아직 밝혀지지 않았다 | 무거운 트럭 때문으로 확인됐다 | 월요일에 고쳐질 예정이다
+P It was closed after engineers found a crack. | 기술자들이 금을 발견한 뒤 폐쇄됐대요. | after로 앞뒤 사건의 순서를 분명히 해요. | 사람들이 불평한 뒤 바뀌었대요. | It was changed after people complained. | They closed it after engineers found a crack
+P It could be due to heavy trucks. | 무거운 트럭 때문일 수도 있고요. | due to는 because of보다 격식 있고, could로 확신을 낮춰요. | 나쁜 날씨 때문일 수도 있고요. | It could be due to bad weather. | It might be due to heavy trucks
+P Nobody has confirmed that. | 아무도 확인해 준 건 아니에요. | confirm은 '사실이라고 확인하다'예요. | 아무도 저에게 말해 준 건 아니에요. | Nobody has told me that. | No one has confirmed that
+R 지역 보도 | Thirty people got sick after eating at Sunday's street festival. All of them had eaten at the same food stand. The city closed the stand on Monday. Health workers are testing the chicken, but results will not be ready until Thursday. | 보도에서 아직 추측에 해당하는 것은 무엇인가요? | 닭고기가 원인이라는 것 | 서른 명이 아팠다는 것 | 가판대가 문을 닫았다는 것
+M 읽은 보도를 친구에게 두세 문장으로 요약하세요. 확인된 일과 아직 모르는 일을 나누세요. | 일어난 일을 말했다;시의 조치를 말했다;아직 확인되지 않은 것을 밝혔다 | Thirty people got sick after eating at the festival. As a result, the city closed one food stand. It could be due to the chicken, but nobody has confirmed that yet.
+
+# 실패 원인 찾기 | 행사 참석자가 적었던 까닭을 돌아봅니다.
+A Only twelve people came. What went wrong? | 열두 명만 왔어요. 뭐가 잘못됐을까요?
+B One reason is that we announced it too late. | 한 가지 이유는 너무 늦게 알린 거예요.
+A True. Was the weather a factor? | 맞아요. 날씨도 영향이 있었을까요?
+B I doubt it. It was indoors. | 그렇진 않을 거예요. 실내였잖아요.
+A What about the exam period? | 시험 기간은요?
+B That probably had a bigger effect than the weather. | 그게 아마 날씨보다 더 큰 영향을 줬을 거예요.
+Q 남자가 영향이 작다고 본 것은 무엇인가요? | 날씨 | 늦은 공지 | 시험 기간
+P One reason is that we announced it too late. | 한 가지 이유는 너무 늦게 알린 거예요. | 원인이 여럿일 때 One reason is that으로 시작해요. | 한 가지 이유는 가격이 너무 높은 거예요. | One reason is that the price is too high. | One of the reasons is that we announced it too late
+P I doubt it. | 그렇진 않을 거예요. | '그럴 것 같지 않다'는 짧은 대답이에요. | 그가 올 것 같진 않아요. | I doubt he'll come. | I doubt that
+P That probably had a bigger effect than the weather. | 그게 아마 날씨보다 더 큰 영향을 줬을 거예요. | have an effect는 '영향을 주다'이고 probably로 단정을 피해요. | 광고가 아마 가격보다 더 큰 영향을 줬을 거예요. | The ad probably had a bigger effect than the price. | That probably had more effect than the weather
+M 새로 연 온라인 가게의 첫 달 매출이 낮았습니다. 가능한 원인 두 가지를 견주어 말하세요. | 한 가지 이유를 말했다;다른 이유를 말했다;어느 쪽 영향이 큰지 추측했다 | One reason is that few people know about us. Another reason is the shipping price. But the ads probably had a bigger effect than the shipping. We only had one.
+
+# 교훈으로 연결하기 | 작은 사고가 난 뒤 무엇을 바꿀지 이야기합니다.
+B I burned my hand because I was looking at my phone. | 휴대폰을 보다가 손을 데었어.
+A Ouch. Is it serious? | 아이고. 심해?
+B No, but it could have been much worse. | 아니, 하지만 훨씬 더 심할 수도 있었어.
+A So what will you do differently? | 그래서 앞으로 어떻게 다르게 할 거야?
+B I'll keep my phone out of the kitchen from now on. | 이제부터 부엌에는 휴대폰을 두지 않을 거야.
+A That's a good rule for me, too. | 나한테도 좋은 규칙이네.
+Q 남자가 바꾸기로 한 것은 무엇인가요? | 부엌에 휴대폰을 두지 않기 | 요리를 그만두기 | 장갑을 끼기
+P It could have been much worse. | 훨씬 더 심할 수도 있었어. | 실제로 일어나지 않은 더 나쁜 결과를 떠올리는 말이에요. | 훨씬 더 쉬울 수도 있었어. | It could have been much easier. | It could've been a lot worse
+P What will you do differently? | 앞으로 어떻게 다르게 할 거야? | 탓하는 대신 다음 행동을 묻는 질문이에요. | 다음엔 뭐라고 할 거야? | What will you say next time? | So what will you do differently?
+P I'll keep my phone out of the kitchen from now on. | 이제부터 부엌에는 휴대폰을 두지 않을 거야. | keep ~ out of는 '~을 들이지 않다'예요. | 이제부터 침실에는 일을 들이지 않을 거야. | I'll keep work out of the bedroom from now on. | From now on, I'll keep my phone out of the kitchen
+M 작은 실수로 생긴 일을 이야기하세요. 원인, 결과, 앞으로 바꿀 점을 넣으세요. | 원인을 말했다;결과를 말했다;앞으로의 행동을 말했다 | I missed my flight because I read the time wrong. I had to pay eighty dollars, but it could have been much worse. From now on, I'll check the ticket the night before.
+
+# 34주차 도전 | 뉴스 진행자와 기자의 대화입니다. 처음 듣는 대화예요.
+A What do we know about this morning's train delays? | 오늘 아침 열차 지연에 대해 무엇이 밝혀졌나요?
+B A computer failed at five thirty, and every train on the north line stopped. | 5시 30분에 컴퓨터가 고장 나 북부선 전 열차가 멈췄습니다.
+A Was it an attack, as some people are saying online? | 온라인에서 말하는 것처럼 공격이었나요?
+B There's no evidence of that. The company says an update went wrong. | 그런 증거는 없습니다. 회사는 업데이트가 잘못됐다고 합니다.
+A Are trains running now? | 지금은 열차가 다니나요?
+B Yes, since nine, but expect small delays until this evening. | 네, 9시부터요. 다만 저녁까지 조금씩 지연될 수 있습니다.
+Q 회사가 밝힌 고장 원인은 무엇인가요? | 잘못된 업데이트 | 온라인 공격 | 정전
+R 주민 안내문 | The water in our building was brown on Tuesday. The water company had been cleaning the main pipe, and old rust came loose. Tests on Wednesday showed the water is safe. Some residents think it caused stomach problems, but no doctor has confirmed this. | 확인되지 않은 내용은 무엇인가요? | 물 때문에 배탈이 났다는 것 | 물이 갈색이었던 까닭 | 물이 안전하다는 검사 결과
+M 읽은 안내문을 이웃에게 설명하세요. 원인과 결과를 잇고, 사실과 추측을 구분하세요. | 원인을 말했다;검사 결과를 말했다;확인되지 않은 것을 밝혔다 | The water was brown because the company was cleaning the main pipe. Tests showed that it's safe now. Some people think it made them sick, but nobody has confirmed that.

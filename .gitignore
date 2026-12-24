@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+*.local
+.work/
+.wrangler/
+# 개인 작업 문서
+*.xlsx
+AGENTS.md

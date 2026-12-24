@@ -1,0 +1,92 @@
+W 배송 문의 | 쇼핑과 서비스 | 배송 상태를 확인하고 빠진 물건을 다시 받습니다.
+
+# 배송 상태 묻기 | 온라인 쇼핑몰 고객 센터에 전화합니다.
+B I'm calling to check on my order. | 제 주문을 확인하려고 전화했어요.
+A Sure. Can I have your order number? | 네. 주문 번호를 알려 주시겠어요?
+B It's seven two zero five. | 7205예요.
+A It shipped yesterday, so it should arrive by Thursday. | 어제 발송돼서 목요일까지는 도착할 거예요.
+B Is there a way to track it? | 배송을 추적할 방법이 있나요?
+A Yes, I'll text you the link. | 네, 링크를 문자로 보내 드릴게요.
+Q 주문한 물건은 지금 어떤 상태인가요? | 어제 발송되었다 | 아직 포장 중이다 | 이미 도착했다
+P I'm calling to check on my order. | 제 주문을 확인하려고 전화했어요. | check on은 진행 상태를 '확인하다'예요. | 제 신청을 확인하려고 전화했어요. | I'm calling to check on my application. | I'm calling about my order
+P It should arrive by Thursday. | 목요일까지는 도착할 거예요. | 확실하지는 않지만 예상되는 일에 should를 써요. | 이번 주말까지는 준비될 거예요. | It should be ready by this weekend. | It should get there by Thursday
+P Is there a way to track it? | 배송을 추적할 방법이 있나요? | Is there a way to ~?로 방법이 있는지부터 물어요. | 그것을 고칠 방법이 있나요? | Is there a way to fix it? | Can I track it?; Is there any way to track it?
+M 지난주에 산 책이 오지 않습니다. 고객 센터에 전화해 용건과 주문 번호를 말하고 도착일을 물어보세요. | 전화한 이유를 말했다;주문 번호를 말했다;도착일을 물었다 | Hi, I'm calling to check on my order. The order number is three one eight four. When should it arrive? Is there a way to track it?
+
+# 받지 못한 택배 | 배송 완료라고 뜨지만 물건이 없습니다.
+B It says my package was delivered, but I never got it. | 배송 완료라고 되어 있는데 받지 못했어요.
+A Did you check with your neighbors? | 이웃분들께 확인해 보셨어요?
+B Yes, nobody has seen it. | 네, 아무도 못 봤대요.
+A Let me see where the driver left it. | 기사님이 어디에 두었는지 볼게요.
+B Is there a photo? | 사진이 있나요?
+A Yes. It's next to a brown door. Is that yours? | 네. 갈색 문 옆이네요. 손님 댁인가요?
+B No, my door is white. | 아니요, 저희 문은 흰색이에요.
+Q 사진으로 알 수 있는 사실은 무엇인가요? | 다른 집에 배달되었다 | 이웃이 물건을 받았다 | 아직 배달 중이다
+P It says my package was delivered. | 배송 완료라고 되어 있어요. | 화면이나 안내문의 내용은 It says로 전해요. | 가게가 문을 닫았다고 되어 있어요. | It says the store is closed. | It says that my package was delivered
+P Did you check with your neighbors? | 이웃분들께 확인해 보셨어요? | check with는 사람에게 '물어 확인하다'예요. | 상사분께 확인해 보셨어요? | Did you check with your boss? | Have you checked with your neighbors?
+P Nobody has seen it. | 아무도 못 봤대요. | nobody는 단수로 취급해 has를 써요. | 아무도 전화하지 않았어요. | Nobody has called me. | No one has seen it
+M 배송 완료 문자를 받았지만 문 앞에 아무것도 없습니다. 고객 센터에 상황과 확인해 본 일을 말하세요. | 표시된 내용을 말했다;받지 못했다고 했다;확인한 일을 말했다 | It says my package was delivered this morning, but I never got it. I checked with my neighbors, and nobody has seen it. Is there a photo?
+
+# 빠진 물건 알리기 | 상자를 열어 보니 하나가 없습니다.
+B My order arrived today, but one item was missing. | 오늘 주문한 게 왔는데 하나가 빠졌어요.
+A I'm sorry to hear that. What's missing? | 죄송합니다. 무엇이 빠졌나요?
+B I ordered four cups, but there were only three in the box. | 컵 네 개를 주문했는데 상자에 세 개뿐이었어요.
+A I see. Would you like another one or a refund? | 그렇군요. 하나 더 보내 드릴까요, 환불해 드릴까요?
+B Another one, please. It's a gift. | 하나 더 보내 주세요. 선물이거든요.
+A Of course. We'll send it out today. | 그럼요. 오늘 보내겠습니다.
+Q 남자가 환불 대신 물건을 원하는 이유는 무엇인가요? | 선물이라서 | 값이 올라서 | 다시 살 수 없어서
+P One item was missing. | 하나가 빠졌어요. | missing은 '있어야 할 것이 없는'이에요. | 두 쪽이 빠졌어요. | Two pages were missing. | One item is missing; One thing was missing
+P I ordered four cups, but there were only three in the box. | 컵 네 개를 주문했는데 상자에 세 개뿐이었어요. | 주문한 수와 받은 수를 나란히 말하면 오해가 없어요. | 책 두 권을 주문했는데 상자에 한 권뿐이었어요. | I ordered two books, but there was only one in the box. | I ordered four cups, but I only got three
+P We'll send it out today. | 오늘 보내겠습니다. | send out은 물건을 '발송하다'로도 써요. | 내일 아침에 보내겠습니다. | We'll send it out tomorrow morning. | We will send it out today
+M 접시 여섯 개를 주문했는데 다섯 개만 왔습니다. 고객 센터에 수량을 정확히 말하고 원하는 조치를 요청하세요. | 빠졌다고 했다;주문한 수와 받은 수를 말했다;원하는 조치를 말했다 | My order arrived today, but one item was missing. I ordered six plates, but there were only five in the box. Could you send me another one, please?
+
+# 배송 시간 정하기 | 가구 배송 기사에게 전화가 왔습니다.
+A We'd like to deliver your sofa on Wednesday. | 수요일에 소파를 배송하려고 합니다.
+B I'll be at work until six. Can you come after that? | 6시까지 일해요. 그 이후에 오실 수 있나요?
+A Our last delivery is at five, I'm afraid. | 죄송하지만 마지막 배송이 5시예요.
+B Then could you do Saturday instead? | 그럼 대신 토요일은 되나요?
+A Yes, sometime between nine and noon. | 네, 9시에서 정오 사이에요.
+B Great. Please call me half an hour before you arrive. | 좋아요. 도착 30분 전에 전화해 주세요.
+Q 소파는 언제 배송되나요? | 토요일 오전 | 수요일 6시 이후 | 수요일 5시
+P Can you come after that? | 그 이후에 오실 수 있나요? | 앞에서 말한 시각을 that으로 받아요. | 그 전에 전화하실 수 있나요? | Can you call before that? | Could you come after that?
+P Sometime between nine and noon. | 9시에서 정오 사이에요. | 정확하지 않은 시각은 sometime으로 말해요. | 월요일에서 수요일 사이에요. | Sometime between Monday and Wednesday. | Some time between nine and noon
+P Please call me half an hour before you arrive. | 도착 30분 전에 전화해 주세요. | before 앞에 시간을 붙여 '그만큼 전에'를 나타내요. | 떠나기 10분 전에 전화해 주세요. | Please call me ten minutes before you leave. | Call me thirty minutes before you arrive, please
+R 배송 안내 문자 | Your order (2 of 3 boxes) will arrive tomorrow between 1 and 4 p.m. Box 3 is coming from another warehouse and will arrive on Friday. No one home? Reply 1 to leave it at the door, 2 to choose another day. | 금요일에 오는 것은 무엇인가요? | 세 번째 상자 | 상자 세 개 모두 | 첫 번째 상자
+M 읽은 문자를 받았습니다. 내일 집에 없으니 이웃에게 상자를 받아 달라고 부탁하는 메시지를 쓰세요. | 시간대를 말했다;상자가 몇 개인지 말했다;정중하게 부탁했다 | Hi, two boxes will arrive tomorrow, sometime between one and four. I'll be at work until six. Could you keep them for me, please? The third box is coming on Friday, and I'll be home then.
+
+# 주소 바로잡기 | 주문한 뒤 주소가 틀린 것을 알았습니다.
+B I think I entered the wrong address. | 주소를 잘못 입력한 것 같아요.
+A When did you place the order? | 주문을 언제 하셨나요?
+B About an hour ago. | 한 시간쯤 전이요.
+A You're lucky. It hasn't been shipped yet. | 다행이네요. 아직 발송되지 않았어요.
+B Oh, good. It should be fifteen, not fifty. | 아, 다행이다. 50번지가 아니라 15번지예요.
+A Got it. Fifteen Garden Street. I've changed it. | 알겠습니다. 가든가 15번지로 바꿨어요.
+Q 올바른 번지는 무엇인가요? | 15 | 50 | 55
+P I think I entered the wrong address. | 주소를 잘못 입력한 것 같아요. | 화면에 입력하는 것은 enter로 말해요. | 비밀번호를 잘못 입력한 것 같아요. | I think I entered the wrong password. | I think I put in the wrong address
+P It hasn't been shipped yet. | 아직 발송되지 않았어요. | 아직 일어나지 않은 일은 has not been과 yet으로 말해요. | 아직 결제되지 않았어요. | It hasn't been paid yet. | It hasn't shipped yet
+P It should be fifteen, not fifty. | 50번지가 아니라 15번지예요. | 맞는 것을 먼저, 틀린 것을 not 뒤에 말해요. | 13일이 아니라 30일이에요. | It should be the thirtieth, not the thirteenth. | It's fifteen, not fifty
+M 방금 주문했는데 동 호수를 402호가 아닌 204호로 썼습니다. 고객 센터에 알리고 고쳐 달라고 하세요. | 잘못 입력했다고 했다;맞는 번호를 말했다;고쳐 달라고 했다 | Hi, I placed an order ten minutes ago, but I think I entered the wrong apartment number. It should be four oh two, not two oh four. Could you change it, please?
+
+# 늦은 배송 항의하기 | 약속한 날이 지나도 물건이 오지 않습니다.
+B My order was supposed to arrive on Monday. | 제 주문은 월요일에 오기로 되어 있었어요.
+A I'm sorry. It looks like it's stuck at the airport. | 죄송합니다. 공항에 묶여 있는 것 같네요.
+B I need it by Friday at the latest. | 늦어도 금요일까지는 필요해요.
+A I can't promise that, unfortunately. | 안타깝지만 장담은 못 하겠어요.
+B In that case, I'd like to cancel it. | 그렇다면 취소하고 싶어요.
+A I understand. You'll get your money back in three days. | 알겠습니다. 사흘 안에 돈을 돌려받으실 거예요.
+Q 남자가 주문을 취소한 이유는 무엇인가요? | 필요한 날까지 올지 알 수 없어서 | 물건이 망가져서 | 다른 물건이 와서
+P My order was supposed to arrive on Monday. | 제 주문은 월요일에 오기로 되어 있었어요. | was supposed to는 '그러기로 했는데 안 됐다'는 뜻을 담아요. | 기차는 정오에 떠나기로 되어 있었어요. | The train was supposed to leave at noon. | My order should have arrived on Monday
+P I need it by Friday at the latest. | 늦어도 금요일까지는 필요해요. | at the latest로 기한이 단호하다는 것을 보여 줘요. | 늦어도 3시까지는 필요해요. | I need it by three at the latest. | I need it on Friday at the latest
+P You'll get your money back in three days. | 사흘 안에 돈을 돌려받으실 거예요. | get ~ back은 '돌려받다'예요. | 내일 열쇠를 돌려받으실 거예요. | You'll get your key back tomorrow. | You'll receive your refund in three days
+M 생일 선물이 지난 수요일에 오기로 했지만 아직 오지 않았습니다. 문제와 필요한 날짜, 안 되면 어떻게 할지 말하세요. | 오기로 한 날을 말했다;필요한 날짜를 말했다;안 될 때 원하는 조치를 말했다 | My order was supposed to arrive last Wednesday. I need it by Saturday at the latest, because it's a birthday gift. If that's not possible, I'd like to cancel it.
+
+# 26주차 도전 | 고객 센터 상담원과 손님의 통화입니다. 처음 듣는 대화예요.
+A Thank you for calling Home Plus Garden. How can I help? | 홈 플러스 가든입니다. 무엇을 도와드릴까요?
+B I ordered ten chairs for our office, but only eight came. | 사무실용 의자 열 개를 주문했는데 여덟 개만 왔어요.
+A I see. The other two are coming in a separate box. | 그렇군요. 나머지 두 개는 다른 상자로 갑니다.
+B Nobody told me that. When will they get here? | 그런 말은 못 들었는데요. 언제 오나요?
+A On the ninth. I should have sent you an email. I apologize. | 9일이요. 제가 메일을 드렸어야 했는데 죄송합니다.
+B That's all right. The meeting isn't until the tenth. | 괜찮아요. 회의는 10일이니까요.
+Q 의자 두 개가 오지 않은 이유는 무엇인가요? | 다른 상자로 따로 배송되어서 | 재고가 없어서 | 주문 수량이 잘못되어서
+R 주문 내역 | Order 5518. Notebooks: ordered 20, sent 20. Blue pens: ordered 50, sent 30 (20 more will ship on May 6). Desk lamps: ordered 3, sent 2 (last one is out of stock, refund given). | 나중에 더 받게 될 것은 무엇인가요? | 파란 펜 20개 | 탁상 등 1개 | 공책 20권
+M 읽은 주문 내역의 물건을 받았는데 공책이 18권뿐이었습니다. 고객 센터에 메일을 쓰세요. | 주문 번호를 썼다;주문한 수와 받은 수를 썼다;원하는 조치를 썼다 | Hello, I'm writing about order five five one eight. I ordered twenty notebooks, but there were only eighteen in the box. Could you send me the other two with the pens on May sixth?

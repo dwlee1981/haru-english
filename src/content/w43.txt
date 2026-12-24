@@ -1,0 +1,91 @@
+W 자료 해석 | 의견과 근거 | 그래프와 숫자를 풀어 설명하고, 말할 수 없는 것도 밝힙니다.
+
+# 도표 소개하기 | 회의에서 화면에 그래프를 띄웁니다.
+B As you can see, the line goes up until March. | 보시다시피 선이 3월까지 올라갑니다.
+A What does the line show? | 그 선은 뭘 나타내죠?
+B The number of new customers each month. | 매달 새 고객 수입니다.
+A And what happened in April? | 4월에는 무슨 일이 있었나요?
+B It fell sharply, by almost half. | 급격히 떨어졌습니다, 거의 절반이나요.
+A Let's come back to that. | 그건 나중에 다시 보죠.
+Q 4월에 새 고객 수는 어떻게 되었나요? | 거의 절반으로 줄었다 | 조금 늘었다 | 그대로였다
+P As you can see, the line goes up until March. | 보시다시피 선이 3월까지 올라갑니다. | As you can see로 화면을 함께 보게 해요. | 보시다시피 숫자가 5월에 내려갑니다. | As you can see, the number goes down in May. | As you can see, the line rises until March
+P What does the line show? | 그 선은 뭘 나타내죠? | 도표를 해석하기 전에 무엇을 잰 것인지부터 확인해요. | 색깔은 뭘 나타내죠? | What do the colors show? | What does that line show?
+P It fell sharply, by almost half. | 급격히 떨어졌습니다, 거의 절반이나요. | by 뒤에는 변한 '폭'이 와요. | 천천히 올랐습니다, 약 10퍼센트요. | It rose slowly, by about ten percent. | It dropped sharply, by almost half
+M 1월 100명, 6월 200명, 7월 150명인 방문자 그래프를 소개하세요. 무엇을 나타내는지, 오른 때와 내린 때를 말하세요. | 무엇을 나타내는지 말했다;오른 구간을 말했다;내린 폭을 말했다 | This line shows the number of visitors each month. As you can see, it goes up from a hundred in January to two hundred in June. Then it falls in July, by fifty.
+
+# 비율로 말하기 | 설문 결과를 간단히 풀어 말합니다.
+A How many people answered the survey? | 몇 명이 설문에 답했나요?
+B Four hundred, which is about one in five employees. | 400명이요, 직원 다섯 명 중 한 명꼴이에요.
+A And how many want flexible hours? | 유연 근무를 원하는 사람은요?
+B Three out of four. | 네 명 중 세 명이요.
+A So the vast majority. | 그럼 압도적 다수네요.
+B Of those who answered, yes. | 답한 사람들 중에서는 그렇죠.
+Q 남자가 마지막에 덧붙인 조건은 왜 중요한가요? | 답하지 않은 직원의 생각은 알 수 없어서 | 설문 숫자가 틀려서 | 모두가 답했기 때문에
+P Four hundred, which is about one in five employees. | 400명이요, 직원 다섯 명 중 한 명꼴이에요. | 숫자 뒤에 which is로 비율을 풀어 주면 크기가 와닿아요. | 90이요, 학생 세 명 중 한 명꼴이에요. | Ninety, which is about one in three students. | Four hundred, or about one in five employees
+P Three out of four. | 네 명 중 세 명이요. | 백분율보다 말로 듣기 쉬운 표현이에요. | 열 명 중 아홉 명이요. | Nine out of ten. | Three in four; Seventy-five percent
+P Of those who answered, yes. | 답한 사람들 중에서는 그렇죠. | 숫자가 가리키는 범위를 정확히 밝혀요. | 남은 사람들 중에서는 그렇죠. | Of those who stayed, yes. | Among those who answered, yes
+M 학생 1,000명 중 200명이 답했고 그중 150명이 새 급식에 만족했습니다. 비율로 풀어 말하고 범위를 밝히세요. | 답한 비율을 말했다;만족한 비율을 말했다;범위를 밝혔다 | Two hundred students answered, which is one in five. Three out of four like the new lunches. Of those who answered, that is. We don't know about the others.
+
+# 원인이라고 말해도 될까 | 두 그래프가 함께 움직입니다.
+B Ice cream sales and swimming accidents rise together. | 아이스크림 판매와 물놀이 사고가 함께 늘어요.
+A So ice cream causes accidents? | 그럼 아이스크림이 사고를 일으키나요?
+B Of course not. Hot weather is behind both. | 물론 아니죠. 더운 날씨가 둘의 배경이에요.
+A That's a silly example, but people do make that mistake. | 우스운 예지만 사람들이 실제로 그런 실수를 하죠.
+B All the time. Two things can move together by chance, too. | 늘 그래요. 우연히 함께 움직일 수도 있고요.
+A So we should be careful with the word "because". | 그러니 "때문에"라는 말을 조심해야겠네요.
+Q 두 숫자가 함께 늘어난 까닭은 무엇인가요? | 더운 날씨가 둘 다 늘려서 | 아이스크림이 사고를 일으켜서 | 사고가 판매를 늘려서
+P Hot weather is behind both. | 더운 날씨가 둘의 배경이에요. | behind는 '~의 진짜 원인인'이라는 뜻으로 써요. | 돈이 그 결정의 배경이에요. | Money is behind the decision. | The hot weather is behind both
+P Two things can move together by chance. | 두 가지가 우연히 함께 움직일 수도 있어요. | by chance는 '우연히'예요. | 우리는 우연히 만났어요. | We met by chance. | Two things can move together by accident
+P We should be careful with the word "because". | "때문에"라는 말을 조심해야 해요. | 관련과 원인을 구분하는 태도를 보여 줘요. | 작은 숫자를 조심해야 해요. | We should be careful with small numbers. | So we should be careful with the word "because"
+M 우산을 많이 산 달에 감기 환자도 많았습니다. 우산이 원인이 아니라고 설명하고 다른 가능성을 말하세요. | 함께 늘었다고 했다;원인이 아니라고 했다;둘의 배경을 말했다 | Umbrella sales and colds rise together. But umbrellas don't cause colds, of course. Cold, wet weather is behind both. We should be careful with the word because.
+
+# 자료의 한계 밝히기 | 보고서의 숫자를 두고 이야기합니다.
+A The report says our app is the best in the country. | 보고서에 우리 앱이 전국 최고라고 돼 있어요.
+B Who did they ask? | 누구에게 물었대요?
+A Two hundred of our own users. | 우리 사용자 200명에게요.
+B Then we can't say much about the whole country. | 그럼 전국에 대해서는 별로 말할 수 없죠.
+A What can we say? | 뭐라고는 할 수 있죠?
+B That our users are happy. The data doesn't go beyond that. | 우리 사용자들이 만족한다고요. 자료는 그 이상을 말해 주지 않아요.
+Q 보고서의 결론이 지나친 이유는 무엇인가요? | 자기 앱의 사용자에게만 물어서 | 질문이 너무 어려워서 | 오래된 자료라서
+P We can't say much about the whole country. | 전국에 대해서는 별로 말할 수 없죠. | 자료로 말할 수 있는 범위를 정직하게 제한해요. | 내년에 대해서는 별로 말할 수 없죠. | We can't say much about next year. | Then we can't say much about the whole country
+P What can we say? | 뭐라고는 할 수 있죠? | 한계를 인정한 뒤 말할 수 있는 것을 찾는 질문이에요. | 뭘 증명할 수 있죠? | What can we prove? | So what can we say?
+P The data doesn't go beyond that. | 자료는 그 이상을 말해 주지 않아요. | go beyond는 '~을 넘어서다'예요. | 제 경험은 그 이상이 아니에요. | My experience doesn't go beyond that. | The data does not go beyond that
+R 간단한 도표 설명 | Table: Average evening screen time and sleep, 90 adults, one week in May. Under 1 hour of screens: 7.4 hours of sleep. 1-3 hours: 7.0. Over 3 hours: 6.2. Note: people reported their own numbers. Work schedules were not recorded. | 이 자료로 말할 수 없는 것은 무엇인가요? | 화면이 수면 부족의 원인이다 | 화면을 오래 본 사람이 덜 잤다고 답했다 | 조사는 일주일 동안 이뤄졌다
+M 읽은 표에서 보이는 경향을 숫자로 설명하고, 자료의 한계를 하나 말하세요. | 경향을 숫자로 말했다;원인이라고 단정하지 않았다;한계를 말했다 | People with more than three hours of screens slept about six hours, while people with under one hour slept more than seven. But that doesn't prove screens are the reason. The data covers only ninety adults, and their work schedules were not recorded.
+
+# 숫자에 속지 않기 | 광고의 숫자를 따져 봅니다.
+B "Our cream makes skin fifty percent smoother." Compared to what? | "피부가 50퍼센트 더 매끄러워집니다." 무엇과 비교해서요?
+A They don't say. | 안 나와 있네요.
+B And "smooth"? How do you even measure that? | 게다가 "매끄러움"이요? 그건 도대체 어떻게 재죠?
+A Good question. The chart looks impressive, though. | 좋은 질문이네요. 그래도 그래프는 그럴듯해 보여요.
+B Look closely. It starts at ninety, not zero. | 자세히 보세요. 0이 아니라 90에서 시작해요.
+A So the difference is actually tiny. | 그러면 차이가 사실은 아주 작은 거네요.
+Q 그래프가 과장되어 보이는 이유는 무엇인가요? | 축이 0이 아니라 90에서 시작해서 | 색이 화려해서 | 숫자가 빠져서
+P Compared to what? | 무엇과 비교해서요? | '더 좋다'는 주장에 가장 먼저 던질 질문이에요. | 누구와 비교해서요? | Compared to whom? | In comparison with what?
+P How do you even measure that? | 그건 도대체 어떻게 재죠? | even을 넣으면 '애초에 가능한지' 의심하는 느낌이 나요. | 그건 도대체 어떻게 시작하죠? | How do you even start that? | How can you even measure that?
+P The difference is actually tiny. | 차이가 사실은 아주 작아요. | actually로 겉보기와 다른 사실을 드러내요. | 가격은 사실 똑같아요. | The price is actually the same. | So the difference is actually tiny
+M '우리 학원 학생은 점수가 두 배 빨리 오른다'는 광고를 봤습니다. 따져 물을 질문 두 개와 판단을 말하세요. | 비교 대상을 물었다;재는 방법이나 대상을 물었다;신중한 판단을 말했다 | Twice as fast? Compared to what? And how many students did they test? The chart looks impressive, but the real difference could be tiny. I'd want to see the numbers first.
+
+# 해석을 제안으로 바꾸기 | 숫자를 본 뒤 할 일을 정합니다.
+A So what do these numbers tell us? | 그래서 이 숫자들이 뭘 말해 주죠?
+B They suggest that people leave at the payment page. | 사람들이 결제 화면에서 떠난다는 걸 시사해요.
+A Do we know why? | 이유를 아나요?
+B Not yet. One possible explanation is the long form. | 아직이요. 가능한 설명 하나는 긴 입력 양식이에요.
+A How could we find out? | 어떻게 알아낼 수 있을까요?
+B Let's test a shorter form on half of the visitors. | 방문자 절반에게 짧은 양식을 시험해 보죠.
+Q 남자가 시험을 제안한 이유는 무엇인가요? | 긴 양식이 원인인지 확인하려고 | 결제 화면을 없애려고 | 방문자를 늘리려고
+P They suggest that people leave at the payment page. | 사람들이 결제 화면에서 떠난다는 걸 시사해요. | 자료가 주어일 때 suggest는 '~임을 내비치다'예요. | 결과는 가격이 중요하다는 걸 시사해요. | The results suggest that price matters. | The numbers suggest that people leave at the payment page
+P One possible explanation is the long form. | 가능한 설명 하나는 긴 입력 양식이에요. | 확인되지 않은 원인은 possible을 붙여 가설로 말해요. | 가능한 설명 하나는 날씨예요. | One possible explanation is the weather. | A possible explanation is the long form
+P Let's test a shorter form on half of the visitors. | 방문자 절반에게 짧은 양식을 시험해 보죠. | test A on B는 'A를 B에게 시험하다'예요. | 작은 그룹에 새 메뉴를 시험해 보죠. | Let's test the new menu on a small group. | Let's try a shorter form on half of the visitors
+M 도서관에서 저녁 8시 이후 방문자가 크게 줄었습니다. 자료가 시사하는 것, 가능한 설명, 확인할 방법을 말하세요. | 자료가 시사하는 것을 말했다;가능한 설명을 가설로 말했다;확인 방법을 제안했다 | The numbers suggest that people leave around eight. One possible explanation is the last bus. We don't know yet, so let's ask visitors for a week when they go home and why.
+
+# 43주차 도전 | 라디오에서 과학 기자가 연구를 소개합니다. 처음 듣는 말이에요.
+B A new study says that people who own dogs live longer. | 새 연구에 따르면 개를 키우는 사람이 더 오래 삽니다.
+B The researchers followed three thousand adults for ten years. | 연구진은 성인 3천 명을 10년 동안 추적했습니다.
+B Dog owners were twenty percent less likely to die in that time. | 개 주인은 그 기간에 사망할 가능성이 20퍼센트 낮았습니다.
+B But before you run to get a puppy, listen to this. | 하지만 강아지를 데리러 달려가기 전에 들어 보세요.
+B Dog owners in the study were also younger, and they earned more. | 연구에 참여한 개 주인들은 더 젊었고 소득도 높았습니다.
+B So the dog may not be the reason. | 그러니 개가 이유가 아닐 수도 있습니다.
+Q 기자가 연구 결과를 조심스럽게 보는 이유는 무엇인가요? | 나이와 소득의 차이가 영향을 줬을 수 있어서 | 참여자가 너무 적어서 | 개를 키우지 않는 사람이 없어서
+R 도표와 설명 | Town survey, 2023 to 2025. People who feel safe at night: 48%, 55%, 63%. New street lights were added in 2024. Police also doubled evening patrols that year. Number of people asked: 900 each year, by phone, landlines only. | 이 자료의 해석으로 알맞은 것은 무엇인가요? | 안전하다는 느낌이 늘었지만 원인은 하나로 단정할 수 없다 | 가로등 때문에 안전해졌다는 것이 증명됐다 | 범죄가 15퍼센트 줄었다
+M 읽은 자료의 변화를 숫자로 설명하고, 단정할 수 없는 것과 자료의 한계를 말하세요. | 변화를 숫자로 말했다;원인을 단정하지 않았다;한계를 말했다 | The number of people who feel safe at night went up from forty-eight to sixty-three percent. We can't say if it was the lights or the police, because both changed in the same year. Also, they only called home phones, so many young people were left out.

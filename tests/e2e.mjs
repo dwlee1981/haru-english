@@ -1,0 +1,250 @@
+// 실제 브라우저 전체 흐름 시험. 사용: npm run e2e [시나리오...]
+// Supabase는 메모리 모의 서버로 대신한다. 실제 프로젝트에는 접속하지 않는다.
+import { createServer } from 'node:http'
+import { execFileSync } from 'node:child_process'
+import { existsSync, mkdirSync, readFileSync, statSync } from 'node:fs'
+import { extname, join } from 'node:path'
+import { tmpdir } from 'node:os'
+import assert from 'node:assert/strict'
+import { chromium } from 'playwright-core'
+import { clipsOf, parseWeek } from '../src/course.ts'
+
+const out = process.env.E2E_OUT ?? join(tmpdir(), 'haru-e2e'), dist = join(out, 'dist'), shots = join(out, 'shots')
+mkdirSync(shots, { recursive: true })
+const lessons = Array.from({ length: 52 }, (_, i) => i + 1).flatMap(w => parseWeek(readFileSync(`src/content/w${w}.txt`, 'utf8'), w).lessons)
+
+// ── 모의 Supabase: 로그인, 본인 행만 조회, 버전이 맞을 때만 갱신 ──
+const rows = new Map()
+const listen = h => new Promise(r => { const s = createServer(h).listen(0, '127.0.0.1', () => r([s, s.address().port])) })
+const b64 = o => Buffer.from(JSON.stringify(o)).toString('base64url')
+const [api, apiPort] = await listen(async (q, s) => {
+  let body = ''; for await (const c of q) body += c
+  const url = new URL(q.url, 'http://x'), send = (code, v) => { s.writeHead(code, { 'content-type': 'application/json', 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' }); s.end(JSON.stringify(v)) }
+  if (q.method === 'OPTIONS') return send(200, {})
+  if (url.pathname === '/auth/v1/token') {
+    const { email, password } = JSON.parse(body)
+    if (password !== 'test-password') return send(400, { error_code: 'invalid_credentials', msg: 'Invalid login credentials' })
+    const exp = Math.floor(Date.now() / 1000) + 3600 * 24 * 30
+    return send(200, { access_token: `${b64({ alg: 'HS256' })}.${b64({ sub: email, exp })}.x`, token_type: 'bearer', expires_in: 3600 * 24 * 30, expires_at: exp, refresh_token: 'r', user: { id: email, email, aud: 'authenticated', app_metadata: {}, user_metadata: {}, created_at: '' } })
+  }
+  if (url.pathname.startsWith('/auth')) return send(200, {})
+  const me = (() => { try { return JSON.parse(Buffer.from(q.headers.authorization.split('.')[1], 'base64url')).sub } catch { return null } })()
+  if (!me) return send(401, { message: 'no' })
+  const row = rows.get(me)
+  if (q.method === 'GET') return send(200, row ? [row] : [])
+  const v = JSON.parse(body)
+  if (q.method === 'POST') { if (row) return send(409, { code: '23505', message: 'dup' }); rows.set(me, v); return send(201, [{ revision: v.revision }]) }
+  if (!row || `eq.${row.revision}` !== url.searchParams.get('revision')) return send(200, [])
+  rows.set(me, { ...row, ...v }); send(200, [{ revision: v.revision }])
+})
+execFileSync(process.execPath, ['node_modules/vite/bin/vite.js', 'build', '--outDir', dist, '--emptyOutDir', '--logLevel', 'error'], { stdio: 'inherit', env: { ...process.env, VITE_SUPABASE_URL: `http://127.0.0.1:${apiPort}`, VITE_SUPABASE_PUBLISHABLE_KEY: 'test' } })
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.mp3': 'audio/mpeg', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json' }
+const [web, port] = await listen((q, s) => {
+  const p = join(dist, decodeURIComponent(new URL(q.url, 'http://x').pathname)), f = existsSync(p) && statSync(p).isDirectory() ? join(p, 'index.html') : p
+  if (!existsSync(f)) { s.writeHead(404); return s.end() }
+  s.writeHead(200, { 'content-type': types[extname(f)] ?? 'application/octet-stream' }); s.end(readFileSync(f))
+})
+const base = `http://127.0.0.1:${port}/`
+const browser = await chromium.launch({ channel: process.env.E2E_BROWSER ?? 'msedge', args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] })
+const errors = []
+async function open(options = {}) {
+  const ctx = await browser.newContext({ viewport: { width: 375, height: 740 }, hasTouch: true, locale: 'ko-KR', ...options })
+  const page = await ctx.newPage()
+  page.setDefaultTimeout(8000)
+  page.on('pageerror', e => errors.push(String(e))); page.on('console', m => { if (m.type() === 'error' && !/ERR_INTERNET_DISCONNECTED|Failed to (load resource|fetch)/.test(m.text())) errors.push(m.text()) })
+  await page.goto(base); await page.locator('h1').waitFor()
+  return { ctx, page }
+}
+const click = (page, name, exact = false) => page.getByRole('button', { name, exact }).first().click()
+const shot = (page, name) => page.screenshot({ path: join(shots, name + '.png') })
+async function fits(page, label) {
+  const over = await page.evaluate(() => {
+    const w = document.documentElement.clientWidth
+    return document.documentElement.scrollWidth > w ? [...document.querySelectorAll('main *,header *')].filter(e => e.getBoundingClientRect().right > w + 1).map(e => e.outerHTML.slice(0, 120)) : []
+  })
+  assert.deepEqual(over, [], '가로 넘침: ' + label)
+}
+/** 화면 제목을 보고 알맞은 행동을 하며 수업을 끝까지 진행한다 */
+async function finishLesson(page, lesson, { miss = [], snap = '', until = 99 } = {}) {
+  for (let n = 0; n < until; n++) {
+    const h = await page.locator('.stage h2').first().textContent()
+    if (snap) { await fits(page, h); await shot(page, `${snap}-${String(n).padStart(2, '0')}`) }
+    if (/완료$/.test(h)) return n
+    if (h === '대화 듣기') {
+      await click(page, '소리 없이 대본으로 보기'); await page.locator('.option', { hasText: lesson.quiz.options[0] }).click(); await click(page, '계속', true)
+    } else if (h === '새 표현') {
+      const en = await page.locator('.stage .phrase').textContent()
+      await click(page, '문장 만들어 보기')
+      for (const w of en.replace(/[.,!?]/g, '').split(' ')) await page.locator('.tiles .tile:not([disabled])').getByText(w, { exact: true }).first().click()
+      await click(page, '계속', true)
+    } else if (/바꿔 말해|영어로 말해 보세요|한 번 더/.test(h)) {
+      const cue = await page.locator('.cue').textContent()
+      const p = lessons.flatMap(l => l.phrases).find(p => p.swapKo === cue || p.ko === cue)
+      await page.locator('input.field').fill(miss.includes(p.id) ? 'banana' : p.swapKo === cue ? p.swapEn : p.en); await page.keyboard.press('Enter')
+      await page.locator('.result').waitFor(); await click(page, '계속', true)
+    } else if (h === '역할극') {
+      await click(page, '역할극 시작')
+      for (;;) {
+        const next = page.getByRole('button', { name: /넘어가기|예시와 비교하기|뜻이 통했어요|^계속$/ }).first()
+        const name = await next.textContent()
+        // 상대 말은 저절로 넘어가므로 버튼이 바뀌는 순간은 다시 확인한다
+        await next.click({ timeout: 1500 }).catch(() => {})
+        if (name === '계속') break
+      }
+    } else if (h === '읽고 찾기') { await page.locator('.option', { hasText: lesson.read.quiz.options[0] }).click(); await click(page, '계속', true) }
+    else if (h === '실전 과제') {
+      await page.locator('textarea').fill(lesson.mission.sample); await click(page, '예시와 비교하기')
+      for (const c of await page.locator('.checks input').all()) await c.check()
+      if (snap) { await fits(page, '점검'); await shot(page, snap + '-check') }
+      await click(page, '수업 마치기')
+    } else throw Error('모르는 화면: ' + h)
+    await page.waitForTimeout(60)
+  }
+}
+const stored = page => page.evaluate(() => JSON.parse(localStorage.getItem('haru-doc')) ?? new Promise(r => { const q = indexedDB.open('haru-english'); q.onsuccess = () => { const g = q.result.transaction('kv').objectStore('kv').get('doc'); g.onsuccess = () => { q.result.close(); r(g.result) } } }))
+async function login(page, email, password = 'test-password') {
+  await page.goto(base + '#/settings'); await page.getByLabel('이메일').fill(email); await page.getByLabel('비밀번호', { exact: true }).fill(password); await click(page, '로그인', true)
+}
+const saved = page => page.getByText('저장됨.').waitFor()
+
+const scenarios = {
+  async 저장직후이탈() {
+    // 답한 바로 그 순간 페이지를 떠나도 단계가 남아야 한다
+    const { page, ctx } = await open()
+    await page.goto(base + '#/learn/w1d1'); await click(page, '소리 없이 대본으로 보기')
+    await page.locator('.option', { hasText: lessons[0].quiz.options[0] }).click()
+    await Promise.all([page.waitForNavigation(), page.evaluate(() => { [...document.querySelectorAll('button')].find(b => b.textContent === '계속').click(); location.reload() })])
+    await page.getByRole('heading', { name: '새 표현' }).waitFor()
+    // 빠른 저장소가 비워져도 IndexedDB에서 되살아난다
+    await page.waitForTimeout(500); await page.evaluate(() => localStorage.removeItem('haru-doc')); await page.reload()
+    await page.getByRole('heading', { name: '새 표현' }).waitFor(); await ctx.close()
+  },
+  async 업무수업() {
+    const { page, ctx } = await open()
+    for (const id of ['w16d7', 'w24d4', 'w38d2', 'w45d5', 'w52d7']) {
+      const l = lessons.find(x => x.id === id)
+      await page.goto(base + '#/learn/' + id); await finishLesson(page, l, { snap: id }); assert.ok((await stored(page)).lessons[id].done)
+    }
+    await page.goto(base + '#/course'); await page.getByRole('heading', { name: '업무 소통' }).waitFor(); await ctx.close()
+  },
+  async 진단상한() {
+    const { page, ctx } = await open()
+    await page.goto(base + '#/placement'); await click(page, '시작하기')
+    // 모두 맞히면 마지막 진단 주차 다음인 41주차를 권한다
+    for (let i = 0; i < 20; i++) {
+      const q = await page.locator('.ask').textContent()
+      const l = lessons.find(x => x.day === 6 && x.quiz.q === q), p = lessons.flatMap(x => x.phrases).find(x => q.includes(`“${x.ko}”`))
+      await page.locator('.option').getByText(l ? l.quiz.options[0] : p.en, { exact: true }).click(); await click(page, '계속', true); await page.waitForTimeout(60)
+    }
+    await page.getByRole('heading', { name: '41주차부터 시작해 보세요' }).waitFor(); await ctx.close()
+  },
+  async 수업과복습() {
+    const { page, ctx } = await open({ viewport: { width: 320, height: 640 } })
+    await shot(page, 'welcome'); await fits(page, '첫 화면')
+    await click(page, '처음부터 시작하기')
+    await finishLesson(page, lessons[0], { until: 3 })
+    await page.reload() // 중간에 새로고침해도 같은 단계
+    assert.equal(await page.getByRole('progressbar').getAttribute('aria-valuenow'), '3')
+    await finishLesson(page, lessons[0], { miss: ['w1d1p2'], snap: 'lesson' })
+    let d = await stored(page)
+    assert.ok(d.lessons.w1d1.done); assert.equal(Object.keys(d.cards).length, 3); assert.equal(d.cards.w1d1p2.miss, true)
+    await click(page, '오늘은 여기까지'); await page.getByRole('heading', { name: lessons[1].title }).waitFor(); await shot(page, 'today-320')
+    // 다음 날
+    await page.clock.install({ time: Date.now() + 864e5 }); await page.goto(base + '#/growth'); await page.reload()
+    await page.getByRole('heading', { name: '성장' }).waitFor(); await fits(page, '성장'); await shot(page, 'growth')
+    await page.goto(base); await click(page, '복습 3개로 몸풀기')
+    await page.locator('.cue').waitFor(); assert.equal(await page.locator('.cue').textContent(), lessons[0].phrases[1].ko) // 틀린 표현부터
+    await page.locator('input.field').fill("We'll take it to going"); await page.keyboard.press('Enter'); await page.locator('.result').waitFor(); await shot(page, 'recall-wrong')
+    await page.locator('.dock button').first().click()
+    await page.locator('input.field').fill('Can I get a latte'); await page.keyboard.press('Enter'); await click(page, '계속', true)
+    await click(page, '힌트 보기'); await page.locator('input.field').fill('Could I get it iced'); await page.keyboard.press('Enter'); await click(page, '계속', true)
+    await page.getByRole('heading', { name: '한 번 더 해 볼까요?' }).waitFor()
+    for (let i = 0; i < 2; i++) { await click(page, '모르겠어요'); await click(page, '계속', true) }
+    await page.getByRole('heading', { name: '복습 끝' }).waitFor()
+    d = await stored(page)
+    const gap = id => Math.round((Date.parse(d.cards[id].due) - Date.parse(new Date(Date.now() + 864e5 + 9 * 36e5).toISOString().slice(0, 10))) / 864e5)
+    assert.deepEqual([gap('w1d1p1'), gap('w1d1p2'), gap('w1d1p3')], [3, 1, 1])
+    await click(page, '수업으로 계속'); await page.getByRole('heading', { name: '대화 듣기' }).waitFor()
+    await page.goBack(); await ctx.close()
+  },
+  async 소리와오프라인() {
+    const { page, ctx } = await open()
+    await click(page, '처음부터 시작하기'); await page.getByRole('heading', { name: '대화 듣기' }).waitFor()
+    await click(page, '대화 재생'); await page.locator('.beads .on').waitFor()
+    await page.getByText(lessons[0].quiz.q).waitFor({ timeout: 40000 }) // 6문장을 끝까지 재생해야 문제가 나온다
+    await page.locator('.option', { hasText: lessons[0].quiz.options[0] }).click()
+    assert.deepEqual((await stored(page)).days && Object.values(Object.values((await stored(page)).days)[0])[0].L, [1, 1])
+    await click(page, '계속', true); await page.getByRole('heading', { name: '새 표현' }).waitFor() // 여기까지 왔다면 이후 유실은 저장 문제다
+    await page.evaluate(() => navigator.serviceWorker.ready); await page.goto(base); await page.reload(); await page.locator('h1').waitFor()
+    await page.waitForFunction(async n => (await (await caches.open('haru-audio')).keys()).length >= n, 10)
+    // 다음 4주치만 저장한다
+    const near = new Set(lessons.slice(0, 28).flatMap(clipsOf).map(c => c.join('|'))).size
+    await page.goto(base + '#/settings'); await click(page, '다음 4주 음원 받기'); await page.getByText('다음 4주치를 받았습니다').waitFor({ timeout: 30000 })
+    assert.equal(await page.evaluate(async () => (await (await caches.open('haru-audio')).keys()).length), near)
+    await page.goto(base)
+    await ctx.setOffline(true); await page.reload(); await page.locator('h1').waitFor()
+    await click(page, '이어서 하기').catch(async e => { await shot(page, 'offline-fail'); throw Error(e.message + '\n화면: ' + await page.locator('body').innerText() + '\n' + JSON.stringify(await stored(page))) }); await page.getByRole('heading', { name: '새 표현' }).waitFor()
+    await click(page, '듣기', true).catch(() => {}); await page.waitForTimeout(500)
+    assert.equal(await page.getByText('소리를 재생할 수 없습니다').count(), 0)
+    await ctx.close()
+  },
+  async 기기간동기화() {
+    const phone = await open(), pc = await open({ viewport: { width: 1280, height: 800 }, hasTouch: false })
+    await login(phone.page, 'a@test', 'wrong'); await phone.page.getByText('이메일이나 비밀번호가 맞지 않습니다').waitFor()
+    // 두 기기가 로그인 전에 따로 학습한 기록이 합쳐진다
+    await phone.page.goto(base + '#/learn/w1d1'); await finishLesson(phone.page, lessons[0])
+    await pc.page.goto(base + '#/learn/w1d2'); await finishLesson(pc.page, lessons[1], { until: 5 })
+    await login(phone.page, 'a@test'); await saved(phone.page); await fits(phone.page, '설정'); await shot(phone.page, 'settings')
+    await login(pc.page, 'a@test'); await saved(pc.page)
+    await click(phone.page, '지금 맞추기'); await saved(phone.page)
+    await phone.page.waitForFunction(() => JSON.parse(localStorage.getItem('haru-doc')).lessons.w1d2?.step === 5)
+    const [a, b] = [await stored(phone.page), await stored(pc.page)]
+    assert.ok(b.lessons.w1d1.done); assert.equal(Object.keys(b.cards).length, Object.keys(a.cards).length); assert.equal(Object.keys(Object.values(a.days)[0]).length, 2)
+    await pc.page.goto(base + '#/'); await click(pc.page, '이어서 하기'); assert.equal(await pc.page.getByRole('progressbar').getAttribute('aria-valuenow'), '5')
+    // 오프라인 학습 후 다시 연결
+    await phone.ctx.setOffline(true); await phone.page.goto(base + '#/learn/w1d3').catch(() => {}); await finishLesson(phone.page, lessons[2], { until: 2 })
+    await phone.ctx.setOffline(false); await phone.page.waitForTimeout(300); await phone.page.goto(base + '#/settings'); await saved(phone.page)
+    for (let i = 0; i < 40 && !rows.get('a@test').progress.lessons.w1d3; i++) await phone.page.waitForTimeout(250)
+    assert.equal(rows.get('a@test').progress.lessons.w1d3.step, 2)
+    // 초기화는 다른 기기의 옛 기록을 이긴다
+    phone.page.on('dialog', d => d.accept()); await click(phone.page, '전체 초기화'); await phone.page.getByText('기록을 초기화했습니다').waitFor()
+    for (let i = 0; i < 40 && Object.keys(rows.get('a@test').progress.lessons).length; i++) await phone.page.waitForTimeout(250)
+    await pc.page.goto(base + '#/settings'); await pc.page.reload(); await saved(pc.page)
+    assert.deepEqual((await stored(pc.page)).lessons, {}); assert.deepEqual(rows.get('a@test').progress.cards, {})
+    // 로그아웃하면 기기가 비고, 다른 계정에 섞이지 않는다
+    await pc.page.goto(base + '#/learn/w1d1'); await finishLesson(pc.page, lessons[0], { until: 1 }); await pc.page.goto(base + '#/settings')
+    await click(pc.page, '로그아웃'); await pc.page.getByLabel('이메일').waitFor(); assert.deepEqual((await stored(pc.page)).lessons, {})
+    await login(pc.page, 'b@test'); await saved(pc.page); assert.deepEqual(rows.get('b@test').progress.lessons, {}); assert.equal(rows.get('a@test').progress.lessons.w1d1.step, 1)
+    await phone.ctx.close(); await pc.ctx.close()
+  },
+  async 이전버전과진단과화면() {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } }), page = await ctx.newPage(); page.setDefaultTimeout(8000)
+    page.on('pageerror', e => errors.push(String(e)))
+    await page.goto(base + 'icon.svg')
+    await page.evaluate(() => new Promise(r => { const q = indexedDB.open('english-practice', 1); q.onupgradeneeded = () => q.result.createObjectStore('learning'); q.onsuccess = () => { const t = q.result.transaction('learning', 'readwrite'); t.objectStore('learning').put({ day: 3, stage: 0, date: '2026-12-23', seconds: 600, minutes: 10, elapsed: 0, cards: { 'Can I get a latte?': { due: '2026-12-24', streak: 0, missed: false } } }, 'progress'); t.oncomplete = () => { q.result.close(); r() } } }))
+    await page.goto(base); await page.getByRole('heading', { name: lessons[3].title }).waitFor(); await click(page, '복습 1개로 몸풀기'); await page.goBack(); await shot(page, 'today-pc')
+    await page.goto(base + '#/placement'); await click(page, '시작하기')
+    for (let i = 0; i < 2; i++) { await click(page, '모르겠어요'); await page.waitForTimeout(50) }
+    await page.getByRole('heading', { name: '1주차부터 시작해 보세요' }).waitFor()
+    for (const width of [320, 600, 768, 1024, 1920]) {
+      await page.setViewportSize({ width, height: 800 })
+      for (const p of ['', 'course', 'review', 'growth', 'settings', 'learn/w1d4', 'placement']) { await page.goto(base + '#/' + p); await page.waitForTimeout(60); await fits(page, `${p} ${width}`) }
+    }
+    await page.setViewportSize({ width: 375, height: 740 }); await page.emulateMedia({ colorScheme: 'dark' })
+    await page.addStyleTag({ content: 'html{font-size:200%}' })
+    for (const p of ['', 'course', 'review', 'growth', 'settings', 'learn/w1d4']) { await page.goto(base + '#/' + p); await page.waitForTimeout(60); await fits(page, `${p} 글자 200%`) }
+    await page.reload(); for (const p of ['course', 'review', 'learn/w1d4']) { await page.goto(base + '#/' + p); await page.waitForTimeout(100); await shot(page, 'dark-' + p.replace('/', '-')) }
+    // 주요 버튼은 48px 이상
+    const small = await page.evaluate(() => [...document.querySelectorAll('button')].filter(b => b.offsetHeight < 48).map(b => b.textContent))
+    assert.deepEqual(small, [])
+    const [dl] = await Promise.all([page.waitForEvent('download'), (async () => { await page.goto(base + '#/settings'); await click(page, '기록 내보내기') })()])
+    const file = JSON.parse(readFileSync(await dl.path(), 'utf8')); assert.equal(file.v, 2); assert.equal(Object.keys(file.lessons).length, 3)
+    await ctx.close()
+  }
+}
+const pick = process.argv.slice(2), run = pick.length ? pick.map(n => [n, scenarios[n]]) : Object.entries(scenarios) // 같은 이름을 여러 번 주면 반복 실행
+const results = await Promise.allSettled(run.map(([, f]) => f()))
+results.forEach((r, i) => console.log(r.status === 'fulfilled' ? '통과' : '실패', run[i][0], r.reason?.stack?.slice(0, 1500) ?? ''))
+if (errors.length) console.log('브라우저 오류:', [...new Set(errors)])
+await browser.close(); web.close(); api.close(); api.closeAllConnections()
+process.exit(errors.length || results.some(r => r.status === 'rejected') ? 1 : 0)

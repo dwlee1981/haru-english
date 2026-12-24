@@ -1,0 +1,92 @@
+W 정보 종합 | 정보 파악 | 여러 자료를 맞춰 보고, 잘못된 정보를 근거로 고칩니다.
+
+# 불일치 발견하기 | 포스터와 홈페이지의 날짜가 다릅니다.
+B The poster says the fifth, but the website says the sixth. | 포스터에는 5일인데 홈페이지에는 6일이라고 돼 있어.
+A Which one is right? | 어느 게 맞아?
+B The website was updated yesterday, so I'd trust that. | 홈페이지가 어제 수정됐으니 그걸 믿겠어.
+A Let's call and double-check. | 전화해서 다시 확인하자.
+B Good idea. I don't want to go twice. | 좋은 생각이야. 두 번 가고 싶진 않아.
+A I'll do it now. | 지금 할게.
+Q 남자가 홈페이지를 더 믿는 이유는 무엇인가요? | 더 최근에 수정되어서 | 포스터가 찢어져서 | 전화로 확인해서
+P The poster says the fifth, but the website says the sixth. | 포스터에는 5일인데 홈페이지에는 6일이라고 돼 있어. | 두 출처의 내용을 but으로 나란히 놓아 차이를 보여 줘요. | 메일에는 3시인데 달력에는 4시라고 돼 있어. | The email says three, but the calendar says four. | It says the fifth on the poster, but the sixth on the website
+P I'd trust that. | 그걸 믿겠어. | I'd로 내 판단임을 부드럽게 나타내요. | 최신 것을 믿겠어. | I'd trust the latest one. | So I'd trust that; I would trust that one
+P Let's call and double-check. | 전화해서 다시 확인하자. | double-check는 이미 본 것을 '한 번 더 확인하다'예요. | 지도를 보고 다시 확인하자. | Let's look at the map and double-check. | Let's call to double-check
+M 초대장에는 모임 장소가 2층, 문자에는 5층이라고 되어 있습니다. 차이를 말하고 어떻게 확인할지 제안하세요. | 두 정보의 차이를 말했다;어느 쪽을 믿는지 이유를 말했다;확인 방법을 제안했다 | The invitation says the second floor, but the text says the fifth. The text came this morning, so I'd trust that. But let's call and double-check.
+
+# 정정 알리기 | 잘못 전한 내용을 바로잡습니다.
+A I need to correct something I said earlier. | 아까 한 말을 바로잡아야겠어요.
+B Oh, what is it? | 아, 뭔데요?
+A I told you the budget was fifty thousand. It's actually fifteen. | 예산이 5만이라고 했죠. 사실은 1만 5천이에요.
+B That's a big difference! | 차이가 크네요!
+A I know. I misread the report. | 그러게요. 보고서를 잘못 읽었어요.
+B Thanks for catching it before the meeting. | 회의 전에 발견해 줘서 고마워요.
+Q 실제 예산은 얼마인가요? | 1만 5천 | 5만 | 5만 5천
+P I need to correct something I said earlier. | 아까 한 말을 바로잡아야겠어요. | 실수를 숨기지 않고 먼저 알리는 말이에요. | 아까 보낸 것을 바로잡아야겠어요. | I need to correct something I sent earlier. | I have to correct something I said earlier
+P I misread the report. | 보고서를 잘못 읽었어요. | mis-를 붙이면 '잘못 ~하다'라는 뜻이 돼요. | 질문을 잘못 들었어요. | I misheard the question. | I read the report wrong
+P Thanks for catching it before the meeting. | 회의 전에 발견해 줘서 고마워요. | catch는 실수를 '알아채다'라는 뜻으로도 써요. | 이 실수를 발견해 줘서 고마워요. | Thanks for catching this mistake. | Thank you for catching it before the meeting
+M 동료에게 회의가 13일이라고 했는데 30일이었습니다. 잘못 전한 내용을 바로잡고 이유를 말하세요. | 바로잡겠다고 했다;틀린 것과 맞는 것을 말했다;실수한 이유를 말했다 | I need to correct something I said earlier. I told you the meeting was on the thirteenth, but it's actually on the thirtieth. I misheard the date. Sorry about that.
+
+# 근거 확인하기 | 온라인에서 본 이야기를 따져 봅니다.
+B I read that coffee makes you live longer. | 커피를 마시면 오래 산다는 글을 읽었어.
+A Where did you read that? | 어디서 읽었는데?
+B On a friend's page. It didn't link to a study. | 친구 페이지에서. 연구 링크는 없었어.
+A Let me look it up. Hmm, the study only says they're linked. | 찾아볼게. 음, 연구는 둘이 관련 있다고만 하네.
+B So it doesn't prove that coffee is the reason. | 그럼 커피가 이유라고 증명하는 건 아니구나.
+A Right. Healthy people might just drink more coffee. | 맞아. 건강한 사람이 커피를 더 마시는 걸 수도 있지.
+Q 연구가 실제로 말한 것은 무엇인가요? | 커피와 수명이 관련 있다 | 커피가 수명을 늘린다 | 커피가 건강에 나쁘다
+P Where did you read that? | 어디서 읽었는데? | 상대를 의심하기보다 출처를 확인하는 질문이에요. | 그건 누가 말했는데? | Who told you that? | Where did you see that?
+P Let me look it up. | 찾아볼게. | look up은 사전이나 검색으로 '찾아보다'예요. | 주소를 찾아볼게. | Let me look up the address. | I'll look it up
+P It doesn't prove that coffee is the reason. | 커피가 이유라고 증명하는 건 아니야. | 관련이 있다고 원인은 아니라는 점을 짚어요. | 그가 틀렸다고 증명하는 건 아니야. | It doesn't prove that he's wrong. | That doesn't prove coffee is the reason
+M 친구가 '아침을 먹는 학생이 성적이 좋으니 아침이 성적을 올린다'고 합니다. 출처를 묻고 논리의 빈틈을 짚으세요. | 출처를 물었다;증명되지 않는다고 했다;다른 가능성을 말했다 | Where did you read that? They may be linked, but it doesn't prove that breakfast is the reason. Students who eat breakfast might just sleep better, too.
+
+# 정정 공지 비교하기 | 기사와 나중에 나온 정정문을 읽습니다.
+A Did you see the correction? | 정정문 봤어요?
+B No. What did they get wrong? | 아니요. 뭘 틀렸대요?
+A They said the park would cost two million a year. | 공원이 1년에 200만 든다고 했거든요.
+B And the real number? | 실제 숫자는요?
+A Two million in total, over ten years. | 10년에 걸쳐 총 200만이래요.
+B That changes the whole story. | 그럼 이야기가 완전히 달라지네요.
+Q 처음 기사의 오류는 무엇이었나요? | 10년간의 총액을 1년 비용으로 썼다 | 공원의 위치를 틀렸다 | 총액을 두 배로 썼다
+P What did they get wrong? | 뭘 틀렸대요? | get ~ wrong은 '~을 잘못 알다, 틀리다'예요. | 제가 뭘 틀렸죠? | What did I get wrong? | What was wrong with it?
+P Two million in total, over ten years. | 10년에 걸쳐 총 200만이래요. | 총액과 기간을 함께 말해야 숫자가 정확해져요. | 두 달에 걸쳐 총 60시간이요. | Sixty hours in total, over two months. | Two million over ten years in total
+P That changes the whole story. | 그럼 이야기가 완전히 달라지네요. | 정정된 사실이 결론까지 바꾼다는 뜻이에요. | 그럼 제 계획이 완전히 달라져요. | That changes my whole plan. | That changes everything
+R 기사와 정정 공지 | Article, May 2: "Half of the city's restaurants closed last year." / Correction, May 4: "The survey asked 40 restaurants that had already reported problems. Half of those closed. City records show that 8% of all restaurants closed." | 정정 공지에 따르면 도시 전체 식당 가운데 문을 닫은 비율은 얼마인가요? | 8% | 50% | 40%
+M 친구가 5월 2일 기사만 보고 '식당 절반이 문을 닫았다'고 말합니다. 정정 공지를 근거로 고쳐 주세요. | 정정이 나왔다고 했다;무엇이 틀렸는지 말했다;맞는 숫자를 말했다 | Actually, they published a correction on May fourth. The survey only asked forty restaurants that already had problems. City records show that eight percent closed, not half. That changes the whole story.
+
+# 여러 자료로 결정하기 | 이사할 동네를 자료로 비교합니다.
+B The website says this area is quiet. | 웹사이트에는 이 동네가 조용하대요.
+A But my coworker lives there and hears trains at night. | 하지만 거기 사는 동료는 밤에 기차 소리를 듣는대요.
+B Hmm. How do we know who's right? | 음. 누가 맞는지 어떻게 알죠?
+A Let's go and see for ourselves. | 우리가 직접 가 보죠.
+B At night, when the trains run. | 기차가 다니는 밤에요.
+A Exactly. Then we can compare notes. | 맞아요. 그다음 서로 본 걸 비교해요.
+Q 두 사람이 밤에 가 보려는 이유는 무엇인가요? | 기차 소리를 직접 확인하려고 | 동료를 만나려고 | 낮에는 일해야 해서
+P How do we know who's right? | 누가 맞는지 어떻게 알죠? | 자료가 엇갈릴 때 판단 기준을 묻는 말이에요. | 그게 사실인지 어떻게 알죠? | How do we know it's true? | How can we know who's right?
+P Let's go and see for ourselves. | 우리가 직접 가 보죠. | for ourselves는 '남의 말이 아니라 우리 스스로'예요. | 직접 해 보고 알아보세요. | Try it and see for yourself. | Let's see for ourselves
+P We can compare notes. | 서로 본 걸 비교해요. | compare notes는 각자 알게 된 것을 '맞춰 보다'예요. | 점심 먹으면서 이야기해요. | We can talk over lunch. | Then we can compare notes
+M 새 헬스장이 홍보물에는 '항상 여유롭다', 회원 후기에는 '저녁엔 붐빈다'고 합니다. 어떻게 확인할지 친구에게 제안하세요. | 두 자료의 차이를 말했다;직접 확인하자고 했다;확인할 때와 방법을 말했다 | The ad says it's never crowded, but the reviews say the evenings are busy. Let's go and see for ourselves. You go at noon, and I'll go at seven. Then we can compare notes.
+
+# 고친 요약 전하기 | 동료의 요약에서 잘못된 부분을 고칩니다.
+A "Everyone loved the new schedule." Is that right? | "모두가 새 일정을 좋아했다." 맞아요?
+B Not quite. Seventy percent did, according to the survey. | 꼭 그렇진 않아요. 설문에 따르면 70퍼센트가 그랬어요.
+A Okay, "most people." What about the rest? | 네, "대부분"이요. 나머지는요?
+B They said it was hard for parents. | 부모들에게 어렵다고 했어요.
+A Should I include that? | 그것도 넣어야 할까요?
+B Yes. Otherwise, the summary is misleading. | 네. 안 그러면 요약이 오해를 불러요.
+Q 처음 요약의 문제는 무엇인가요? | 일부 의견을 빼고 모두의 의견처럼 썼다 | 숫자를 너무 많이 넣었다 | 설문을 하지 않고 썼다
+P Not quite. | 꼭 그렇진 않아요. | 조금 다르다고 부드럽게 바로잡는 말이에요. | 아직 다 안 됐어요. | Not quite ready. | Not exactly
+P Should I include that? | 그것도 넣어야 할까요? | include는 글이나 목록에 '포함하다'예요. | 가격도 넣어야 할까요? | Should I include the price? | Do I need to include that?
+P The summary is misleading. | 요약이 오해를 불러요. | misleading은 틀리진 않아도 '잘못 생각하게 만드는'이에요. | 제목이 오해를 불러요. | The title is misleading. | Otherwise, the summary is misleading
+M 동료가 '고객들이 배송에 만족한다'고 요약했는데, 자료에는 만족 60%, 늦었다는 답이 40%입니다. 고쳐 주세요. | 부드럽게 바로잡았다;숫자를 근거로 들었다;넣을 내용을 말했다 | Not quite. According to the survey, sixty percent are happy, but forty percent said it was late. You should include that. Otherwise, the summary is misleading.
+
+# 40주차 도전 | 방송국 회의실의 대화입니다. 처음 듣는 대화예요.
+A Our story says the factory fired two hundred people. | 우리 기사에는 공장이 200명을 해고했다고 돼 있어요.
+B The company just called. They say it was one hundred and twenty. | 회사에서 방금 전화했어요. 120명이래요.
+A Where did our number come from? | 우리 숫자는 어디서 나왔죠?
+B From a worker. He may have counted people who left on their own. | 한 직원에게서요. 스스로 나간 사람까지 셌을 수도 있어요.
+A Did the company send any documents? | 회사가 서류를 보냈나요?
+B Not yet. I've asked for them by noon. | 아직이요. 정오까지 달라고 했어요.
+A Then don't change it to a hundred and twenty yet. Say "the number is not confirmed." | 그럼 아직 120으로 바꾸지 마요. "숫자는 확인되지 않았다"고 하세요.
+Q 여자가 기사를 어떻게 고치라고 했나요? | 숫자가 확인되지 않았다고 쓰기 | 120명으로 바꾸기 | 200명으로 그대로 두기
+R 두 자료 | Tour website: "The cave tour runs daily, 2 hours, suitable for all ages." / Email from the guide, today: "Because of high water, the lower cave is closed until June 10. The tour is now 70 minutes. Children under 8 cannot join, as we use the steep path." | 6월 3일에 여섯 살 아이와 가려는 가족에게 맞는 정보는 무엇인가요? | 아이는 참가할 수 없다 | 두 시간 동안 볼 수 있다 | 모든 나이가 참가할 수 있다
+M 가족 여행을 준비하는 친구가 웹사이트만 보고 6월 3일 동굴 투어를 예약하려 합니다. 두 자료의 차이를 근거로 알려 주세요. | 두 자료의 차이를 말했다;더 믿을 자료와 이유를 말했다;대안이나 조언을 했다 | The website says the tour is for all ages, but the guide's email says children under eight can't join. The email came today, so I'd trust that. The lower cave is closed until June tenth. Maybe you should go after that.

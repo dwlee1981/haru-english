@@ -1,0 +1,90 @@
+W 이동 종합 | 이동 | 방문객에게 경로를 안내하고, 상황이 바뀌면 안내를 고칩니다.
+
+# 방문객 안내하기 | 외국 손님이 회사에 처음 옵니다.
+A Could you send me directions to your office? | 사무실 가는 길을 보내 주시겠어요?
+B Of course. Will you be coming from the airport? | 그럼요. 공항에서 오시나요?
+A No, from my hotel near the river. | 아니요, 강 근처 호텔에서요.
+B Then the easiest way is the blue line. | 그럼 파란색 노선이 가장 쉬워요.
+A Where should I get off? | 어디서 내려야 하죠?
+B Get off at Union Square and take exit one. | 유니언 스퀘어에서 내려서 1번 출구로 나오세요.
+Q 여자는 어디에서 출발하나요? | 강 근처 호텔 | 공항 | 유니언 스퀘어
+P Could you send me directions to your office? | 사무실 가는 길을 보내 주시겠어요? | 길 안내라는 뜻의 directions는 항상 복수로 써요. | 식당 가는 길을 보내 주시겠어요? | Could you send me directions to the restaurant? | Can you send me directions to your office?
+P The easiest way is the blue line. | 파란색 노선이 가장 쉬워요. | 여러 방법 가운데 하나만 권하면 손님이 편해요. | 가장 빠른 방법은 택시예요. | The fastest way is a taxi. | The easiest way is to take the blue line
+P Get off at Union Square and take exit one. | 유니언 스퀘어에서 내려서 1번 출구로 나오세요. | 내릴 곳과 출구를 한 문장에 이어 주세요. | 다음 정거장에서 내려서 3번 출구로 나오세요. | Get off at the next stop and take exit three. | You get off at Union Square and take exit one
+M 손님이 역 근처 호텔에서 사무실로 옵니다. 가장 쉬운 방법과 내릴 곳, 출구를 알려 주세요. | 가장 쉬운 방법을 말했다;내릴 곳을 말했다;출구를 말했다 | The easiest way is the green line. Get off at City Park and take exit five. Our office is across the street.
+
+# 안내문 쓰기 | 행사 안내문을 동료와 함께 다듬습니다.
+B Can you check these directions for me? | 이 길 안내 좀 봐 줄래요?
+A Sure. "Take the train to the stadium." Which train? | 네. "기차를 타고 경기장으로 오세요." 어느 기차요?
+B Good point. I'll add the line number. | 좋은 지적이에요. 노선 번호를 넣을게요.
+A And tell people how long it takes. | 얼마나 걸리는지도 알려 주세요.
+B It takes about half an hour from downtown. | 시내에서 30분쯤 걸려요.
+A Great. Put that at the top. | 좋아요. 그걸 맨 위에 쓰세요.
+Q 여자가 안내문에 넣으라고 한 것은 무엇인가요? | 노선 번호와 걸리는 시간 | 표 가격과 할인 | 경기장 사진
+P Can you check these directions for me? | 이 길 안내 좀 봐 줄래요? | for me를 붙이면 부탁하는 느낌이 부드러워져요. | 이 메일 좀 봐 줄래요? | Can you check this email for me? | Could you check these directions for me?
+P Good point. I'll add the line number. | 좋은 지적이에요. 노선 번호를 넣을게요. | 의견을 받아들일 때 Good point로 시작해요. | 좋은 지적이에요. 지도를 넣을게요. | Good point. I'll add a map. | Good point. I will add the line number
+P It takes about half an hour from downtown. | 시내에서 30분쯤 걸려요. | 걸리는 시간은 주어 it과 take로 말해요. | 공항에서 한 시간쯤 걸려요. | It takes about an hour from the airport. | It's about half an hour from downtown
+M 집들이 손님에게 보낼 길 안내를 쓰세요. 노선, 걸리는 시간, 내린 뒤의 길을 넣으세요. | 노선을 말했다;걸리는 시간을 말했다;내린 뒤의 길을 말했다 | Take line two to Hill Street. It takes about twenty minutes from downtown. Leave the station by exit three and walk past the bank. My building is on the left.
+
+# 환승 방송 듣기 | 지하철 안에서 방송을 듣고 옆 사람에게 묻습니다.
+A Sorry, did you catch that announcement? | 죄송한데, 방금 방송 들으셨어요?
+B Yes, this train terminates at the next station. | 네, 이 열차는 다음 역이 종점이래요.
+A Really? I need to get to the university. | 정말요? 저는 대학교에 가야 하는데요.
+B So do I. We have to switch to the red line. | 저도요. 빨간색 노선으로 갈아타야 해요.
+A Is it on the same platform? | 같은 승강장인가요?
+B No, we need to go upstairs. Follow me. | 아니요, 위층으로 가야 해요. 저를 따라오세요.
+Q 두 사람은 다음 역에서 무엇을 해야 하나요? | 위층에서 빨간색 노선으로 갈아타기 | 같은 승강장에서 기다리기 | 역 밖으로 나가 버스 타기
+P Did you catch that announcement? | 방금 방송 들으셨어요? | catch는 '알아듣다'라는 뜻으로도 써요. | 그분 이름 들으셨어요? | Did you catch her name? | Did you hear that announcement?
+P We have to switch to the red line. | 빨간색 노선으로 갈아타야 해요. | switch to는 다른 것으로 '바꾸다'예요. | 다른 버스로 갈아타야 해요. | We have to switch to another bus. | We need to switch to the red line; We have to change to the red line
+P Is it on the same platform? | 같은 승강장인가요? | 승강장은 면이 넓은 곳이라 on을 써요. | 같은 층인가요? | Is it on the same floor? | Is that on the same platform?
+M 열차가 중간에 멈춘다는 방송이 나왔습니다. 옆 사람에게 방송 내용과 갈아탈 방법을 물어보세요. | 방송을 들었는지 물었다;갈아타야 하는지 물었다;승강장을 물었다 | Sorry, did you catch that announcement? Do we have to switch to another train? Is it on the same platform?
+
+# 출구가 바뀌었을 때 | 손님에게 보낸 안내를 고쳐야 합니다.
+B I just heard exit one is closed today. | 방금 들었는데 오늘 1번 출구가 닫혔대요.
+A But that's the one we told everyone to use. | 하지만 모두에게 그 출구를 쓰라고 했잖아요.
+B I know. I'll send out a correction right away. | 알아요. 바로 정정 안내를 보낼게요.
+A Which exit should they use instead? | 대신 어느 출구를 써야 하죠?
+B Exit four. It's a little further, but it's easier. | 4번 출구요. 조금 더 멀지만 더 쉬워요.
+A Good. Put the new exit in the subject line. | 좋아요. 제목에 새 출구를 넣으세요.
+Q 남자가 보내려는 것은 무엇인가요? | 바뀐 출구를 알리는 정정 안내 | 행사 취소 안내 | 새 초대장
+P I'll send out a correction right away. | 바로 정정 안내를 보낼게요. | send out은 여러 사람에게 '한꺼번에 보내다'예요. | 바로 초대장을 보낼게요. | I'll send out the invitations right away. | I will send out a correction right away
+P Which exit should they use instead? | 대신 어느 출구를 써야 하죠? | instead는 문장 끝에 붙여 '그 대신'을 나타내요. | 대신 어느 방을 써야 하죠? | Which room should we use instead? | What exit should they use instead?
+P It's a little further, but it's easier. | 조금 더 멀지만 더 쉬워요. | 단점을 먼저 말하고 장점으로 끝내면 설득력이 생겨요. | 조금 더 비싸지만 더 안전해요. | It's a little more expensive, but it's safer. | It's a bit further, but it's easier
+R 정정 메일 | Subject: New exit for tonight's event. Hello, exit 2 at River Station is closed until Monday. Please use exit 6 instead. Turn right when you come out and walk past the hotel. The start time has not changed. See you at 7! | 이 메일로 바뀐 것은 무엇인가요? | 이용할 출구 | 시작 시간 | 행사 장소
+M 주차장이 닫혀 손님들이 다른 곳에 주차해야 합니다. 정정 안내를 쓰세요. | 닫힌 곳을 알렸다;대신 쓸 곳을 알렸다;그대로인 것을 밝혔다 | The parking lot behind our building is closed today. Please use the one next to the bank instead. It's a little further, but it's free. The start time has not changed.
+
+# 단체 이동 이끌기 | 동료들과 행사장으로 함께 이동합니다.
+A Is everyone here? | 다 왔나요?
+B We're still waiting for two people. | 아직 두 명을 기다리고 있어요.
+A Our bus leaves in five minutes. | 버스가 5분 뒤에 떠나요.
+B Why don't you go ahead? I'll wait for them. | 먼저 가시는 게 어때요? 제가 기다릴게요.
+A Are you sure? | 괜찮겠어요?
+B Yes. We'll catch up with you at the entrance. | 네. 입구에서 만나요. 저희가 따라갈게요.
+Q 남자는 무엇을 하기로 했나요? | 남은 두 사람을 기다리기 | 먼저 버스를 타기 | 버스를 늦추기
+P We're still waiting for two people. | 아직 두 명을 기다리고 있어요. | 기다리는 대상 앞에 for를 꼭 넣어요. | 아직 답을 기다리고 있어요. | We're still waiting for an answer. | We are still waiting for two more people
+P Why don't you go ahead? | 먼저 가시는 게 어때요? | go ahead는 '먼저 가다, 어서 하다'예요. | 먼저 드시는 게 어때요? | Why don't you eat first? | You can go ahead; Why don't you go first?
+P We'll catch up with you at the entrance. | 입구에서 만나요. 저희가 따라갈게요. | catch up with는 뒤처졌다가 '따라잡다'예요. | 나중에 카페에서 만나요. 저희가 따라갈게요. | We'll catch up with you at the café. | We'll catch up to you at the entrance
+M 단체 여행 중 한 명이 늦습니다. 일행에게 먼저 가라고 하고 어디서 만날지 정하세요. | 기다리는 사람을 말했다;먼저 가라고 했다;만날 곳을 말했다 | We're still waiting for Tom. Why don't you go ahead? We'll catch up with you at the ticket office.
+
+# 도착 확인하기 | 손님이 무사히 도착했는지 묻습니다.
+B Did you have any trouble finding us? | 찾아오시는 데 어려움은 없으셨어요?
+A Not at all. Your directions were very clear. | 전혀요. 길 안내가 아주 명확했어요.
+B I'm glad to hear that. How was the trip? | 다행이네요. 오시는 길은 어떠셨어요?
+A A bit long, but I got to see the city. | 조금 길었지만 도시를 구경했어요.
+B Let me know if you need a ride back. | 돌아가실 때 차가 필요하면 말씀하세요.
+A That's very kind of you. | 정말 친절하시네요.
+Q 여자는 길 안내에 대해 어떻게 말했나요? | 아주 명확했다 | 조금 복잡했다 | 너무 늦게 받았다
+P Did you have any trouble finding us? | 찾아오시는 데 어려움은 없으셨어요? | have trouble 뒤에는 동사에 -ing를 붙여요. | 주차하시는 데 어려움은 없으셨어요? | Did you have any trouble parking? | Did you have trouble finding us?
+P Your directions were very clear. | 길 안내가 아주 명확했어요. | 설명이나 안내가 이해하기 쉬웠다고 칭찬하는 말이에요. | 설명이 아주 도움이 됐어요. | Your explanation was very helpful. | The directions were very clear
+P Let me know if you need a ride back. | 돌아가실 때 차가 필요하면 말씀하세요. | ride는 '차로 태워 주는 것'을 말해요. | 도움이 필요하면 말씀하세요. | Let me know if you need any help. | Tell me if you need a ride back
+M 멀리서 온 손님을 맞이하세요. 오는 길이 어땠는지 묻고 돌아갈 때 도움을 제안하세요. | 찾기 어려웠는지 물었다;오는 길이 어땠는지 물었다;도움을 제안했다 | Welcome! Did you have any trouble finding us? How was the trip? Let me know if you need a ride back.
+
+# 20주차 도전 | 행사 진행자가 남긴 음성 안내입니다. 처음 듣는 말이에요.
+A Hello, everyone. There's been a small change for tomorrow's walking tour. | 안녕하세요, 여러분. 내일 도보 여행에 작은 변경이 있습니다.
+A We planned to meet outside exit two, but the street will be closed for a parade. | 2번 출구 앞에서 만나려 했는데, 행진 때문에 길이 막힙니다.
+A Please come to the fountain in front of the theater instead. | 대신 극장 앞 분수대로 와 주세요.
+A From the station, take exit five and go straight for three minutes. | 역에서 5번 출구로 나와 3분 직진하세요.
+A We'll still leave at ten, so please don't be late. | 출발은 그대로 10시이니 늦지 말아 주세요.
+Q 내일 모이는 장소는 어디인가요? | 극장 앞 분수대 | 2번 출구 앞 | 5번 출구 앞
+R 행사 지도 안내 | City Book Fair. North gate: ticket holders. South gate: ticket sales, long lines after 11. West gate: families with strollers, elevator. From Park Station, exit 3 leads to the south gate and exit 8 leads to the west gate. | 유모차를 끌고 온 가족은 몇 번 출구로 나오는 것이 좋나요? | 8번 | 3번 | 11번
+M 유모차가 있는 친구 가족에게 읽은 행사장까지 오는 길을 안내하세요. | 출구를 말했다;들어갈 문을 말했다;그 문이 좋은 이유를 말했다 | Get off at Park Station and take exit eight. It leads to the west gate. That's the best way for you, because there's an elevator for strollers.

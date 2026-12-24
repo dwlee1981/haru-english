@@ -1,0 +1,92 @@
+W 일정 조율 | 시간과 일상 | 거절하고 대안을 내며 서로 맞는 약속을 정합니다.
+
+# 제안하기 | 친구에게 저녁 약속을 제안합니다.
+B Let's get together soon. | 조만간 한번 보자.
+A Yes! It's been too long. | 그래! 너무 오래됐다.
+B Do you have any plans on Friday? | 금요일에 무슨 계획 있어?
+A Not yet. What do you have in mind? | 아직. 생각해 둔 거 있어?
+B We could try that new Thai place. | 새로 생긴 태국 음식점에 가 봐도 좋고.
+A Perfect. I love Thai food. | 완벽해. 나 태국 음식 정말 좋아해.
+Q 두 사람은 금요일에 무엇을 할까요? | 태국 음식점에 간다 | 집에서 요리한다 | 태국으로 여행 간다
+P Let's get together soon. | 조만간 한번 보자. | get together는 '편하게 만나다'라는 뜻이에요. | 조만간 다시 이야기하자. | Let's talk again soon. | Let's meet soon; Let's meet up soon
+P Do you have any plans on Friday? | 금요일에 무슨 계획 있어? | 바로 부탁하기 전에 여유가 있는지 먼저 묻는 말이에요. | 오늘 밤에 무슨 계획 있어? | Do you have any plans tonight? | Do you have plans on Friday?; Any plans on Friday?; Do you have any plans for Friday?
+P We could try that new Thai place. | 새로 생긴 태국 음식점에 가 봐도 좋고. | We could는 여러 선택지 중 하나를 가볍게 내놓는 말이에요. | 영화를 봐도 좋고. | We could watch a movie. | We could go to that new Thai place; We can try that new Thai place
+M 오랜만에 연락한 친구에게 만나자고 하고, 날짜와 할 일을 제안하세요. | 만나자고 했다;계획이 있는지 물었다;할 일을 제안했다 | Let's get together soon. Do you have any plans on Sunday? We could go to the new museum.
+
+# 부드럽게 거절하기 | 동료의 제안을 거절해야 합니다.
+A Do you want to have dinner tonight? | 오늘 저녁 같이 먹을래요?
+B I'd love to, but I can't. | 그러고 싶은데 안 돼요.
+A Oh, that's too bad. | 아, 아쉽네요.
+B I already have plans tonight. | 오늘 밤은 이미 약속이 있어요.
+B Maybe another time? | 다음에 어때요?
+A Sure. Just let me know. | 그럼요. 알려 주세요.
+Q 남자가 거절한 이유는 무엇인가요? | 이미 약속이 있어서 | 몸이 아파서 | 배가 불러서
+P I'd love to, but I can't. | 그러고 싶은데 안 돼요. | 거절 앞에 I'd love to를 두면 마음은 있다는 뜻이 전해져요. | 돕고 싶은데 안 돼요. | I'd love to help, but I can't. | I'd like to, but I can't; I want to, but I can't
+P I already have plans tonight. | 오늘 밤은 이미 약속이 있어요. | 친구와의 약속은 promise가 아니라 plans예요. | 내일은 이미 회의가 있어요. | I already have a meeting tomorrow. | I have plans tonight already; I already have plans for tonight
+P Maybe another time? | 다음에 어때요? | 거절 뒤에 붙이면 관계가 이어져요. | 다음 주에 어때요? | Maybe next week? | Maybe next time?; Another time, maybe?
+M 주말 등산 초대를 거절하세요. 이유를 말하고 다른 때를 제안하세요. | 부드럽게 거절했다;이유를 말했다;다른 때를 제안했다 | I'd love to, but I can't. I already have plans this weekend. Maybe next weekend?
+
+# 대안 내기 | 시간이 서로 맞지 않습니다.
+A Can we meet on Monday at nine? | 월요일 아홉 시에 만날 수 있어요?
+B Monday doesn't work for me. | 월요일은 저는 안 돼요.
+A Okay, what about Tuesday? | 그럼 화요일은요?
+B Tuesday is fine, but not in the morning. | 화요일은 괜찮은데 오전은 안 돼요.
+A Two o'clock? | 두 시요?
+B Could we make it three instead? | 대신 세 시로 할 수 있을까요?
+A Three it is. | 세 시로 해요.
+Q 회의는 언제로 정해졌나요? | 화요일 3시 | 화요일 2시 | 월요일 9시
+P Monday doesn't work for me. | 월요일은 저는 안 돼요. | I can't보다 일정이 이유라는 점이 잘 드러나요. | 그 시간은 저는 안 돼요. | That time doesn't work for me. | Monday isn't good for me; I can't do Monday; I can't make it on Monday
+P Tuesday is fine, but not in the morning. | 화요일은 괜찮은데 오전은 안 돼요. | 되는 것부터 말하고 조건을 붙이면 협조적으로 들려요. | 금요일은 괜찮은데 저녁은 안 돼요. | Friday is fine, but not in the evening. | Tuesday is okay, but not in the morning; Tuesday works, but not in the morning
+P Could we make it three instead? | 대신 세 시로 할 수 있을까요? | make it은 약속 시각을 정할 때 쓰는 표현이에요. | 대신 수요일로 할 수 있을까요? | Could we make it Wednesday instead? | Can we make it three instead?; Could we do three instead?; How about three instead?
+M 상대가 목요일 오전 10시를 제안했습니다. 오전은 안 된다고 하고 대안을 내세요. | 안 되는 이유나 조건을 말했다;대안을 구체적으로 말했다 | Thursday is fine, but not in the morning. Could we make it two instead?
+
+# 여러 사람 일정 맞추기 | 세 사람이 만날 날을 정합니다.
+B What time suits everyone? | 모두에게 몇 시가 좋을까요?
+A Emma is only free after four. | 에마는 네 시 이후에만 시간이 돼요.
+B Then let's say four thirty. | 그럼 네 시 반으로 하죠.
+A Where should we meet? | 어디서 만날까요?
+B Somewhere near the station would be good. | 역 근처 어딘가가 좋겠어요.
+A I'll find a cafe. | 제가 카페를 찾아볼게요.
+Q 왜 네 시 반으로 정했나요? | 에마가 네 시 이후에만 가능해서 | 카페가 그때 열어서 | 기차가 네 시에 도착해서
+P What time suits everyone? | 모두에게 몇 시가 좋을까요? | everyone은 단수로 취급해요. suit는 '알맞다'라는 뜻이에요. | 당신에게 무슨 요일이 좋을까요? | What day suits you? | What time works for everyone?; What time is good for everyone?
+P Let's say four thirty. | 네 시 반으로 하죠. | Let's say는 '일단 ~로 정하자'는 말이에요. | 정오로 하죠. | Let's say noon. | Then let's say four thirty; Let's make it four thirty
+P Somewhere near the station would be good. | 역 근처 어딘가가 좋겠어요. | would be good은 의견을 부드럽게 내는 말이에요. | 조용한 곳이 좋겠어요. | Somewhere quiet would be good. | Somewhere near the station would be nice; Somewhere close to the station would be good
+R 두 사람의 일정 | Amy: Mon 9-12 meeting, Tue free, Wed 2-5 class. Ben: Mon free, Tue 1-6 work, Wed free until 1. They need one hour together. | 두 사람이 함께할 수 있는 시간은 언제인가요? | 화요일 오전 | 화요일 오후 3시 | 월요일 오전 10시
+M 에이미와 벤에게 만날 시간과 장소를 제안하세요. | 요일과 시각을 제안했다;장소를 제안했다;괜찮은지 물었다 | Let's say Tuesday at ten. Somewhere near the station would be good. Does that work for everyone?
+
+# 약속 다시 잡기 | 급한 일로 약속을 미룹니다.
+B I'm so sorry, but I have to cancel tonight. | 정말 미안한데 오늘 밤 약속을 취소해야 해.
+A Is something wrong? | 무슨 일 있어?
+B My son is sick. | 아들이 아파.
+A Oh no. I hope he feels better soon. | 저런. 빨리 낫길 바라.
+B Thanks. Can we do it next week? | 고마워. 다음 주에 할 수 있을까?
+A Of course. Take care of him. | 당연하지. 아들 잘 돌봐 줘.
+Q 약속을 취소한 이유는 무엇인가요? | 아들이 아파서 | 일이 늦게 끝나서 | 본인이 아파서
+P I have to cancel tonight. | 오늘 밤 약속을 취소해야 해. | 사과한 뒤 바로 핵심을 말하는 것이 예의예요. | 우리 점심 약속을 취소해야 해. | I have to cancel our lunch. | I need to cancel tonight; I'm so sorry, but I have to cancel tonight; I've got to cancel tonight
+P I hope he feels better soon. | 빨리 낫길 바라. (그 남자가) | 주어를 you로 바꾸면 아픈 사람에게 직접 하는 말이 돼요. | 빨리 낫길 바라. (상대에게) | I hope you feel better soon. | I hope he gets better soon
+P Can we do it next week? | 다음 주에 할 수 있을까? | 취소와 함께 새 날짜를 제안하면 성의가 느껴져요. | 다른 날에 할 수 있을까? | Can we do it another day? | Could we do it next week?; Can we make it next week?
+M 몸이 좋지 않아 내일 약속을 취소해야 합니다. 사과하고 새 날짜를 제안하세요. | 사과했다;취소 이유를 말했다;새 날짜를 제안했다 | I'm so sorry, but I have to cancel tomorrow. I'm not feeling well. Can we do it next week?
+
+# 최종 확인하기 | 만나기 전날, 약속을 확인합니다.
+B Are we still on for tomorrow? | 내일 약속 그대로지?
+A Yes! Six thirty, right? | 응! 여섯 시 반 맞지?
+B Right. I booked a table for two. | 맞아. 두 명 자리를 예약했어.
+A Great. Do I need to dress up? | 좋아. 차려입어야 해?
+B No, it's a casual place. | 아니, 편한 곳이야.
+B See you there at six thirty. | 거기서 여섯 시 반에 봐.
+Q 남자가 이미 한 일은 무엇인가요? | 자리를 예약했다 | 음식을 주문했다 | 옷을 샀다
+P Are we still on for tomorrow? | 내일 약속 그대로지? | be on은 '예정대로 진행된다'는 뜻이에요. | 저녁 약속 그대로지? | Are we still on for dinner? | Are we still meeting tomorrow?
+P I booked a table for two. | 두 명 자리를 예약했어. | book은 동사로 '예약하다'예요. | 네 명 자리를 예약했어. | I booked a table for four. | I reserved a table for two; I made a reservation for two
+P See you there at six thirty. | 거기서 여섯 시 반에 봐. | 약속 장소와 시각을 한 번 더 확인하는 인사예요. | 역에서 여덟 시에 봐. | See you at the station at eight. | I'll see you there at six thirty; See you at six thirty there
+M 내일 점심 약속을 확인하는 문자를 쓰세요. 시간과 장소를 넣으세요. | 약속이 그대로인지 물었다;시각을 확인했다;장소를 말했다 | Are we still on for lunch tomorrow? I booked a table at Green Kitchen. See you there at noon.
+
+# 8주차 도전 | 두 동료가 일정을 다시 조율합니다. 처음 듣는 대화예요.
+A Are we still on for Wednesday? | 수요일 약속 그대로죠?
+B Actually, something came up. Could we make it Thursday? | 사실 일이 생겼어요. 목요일로 할 수 있을까요?
+A Thursday is fine, but only before lunch. | 목요일은 괜찮은데 점심 전에만 돼요.
+B How about ten thirty? | 열 시 반은 어때요?
+A That works. Same room? | 좋아요. 같은 방이요?
+B No, that room is booked. Let's use Room five. | 아니요, 그 방은 예약됐어요. 5번 방을 써요.
+Q 바뀐 약속으로 맞는 것은 무엇인가요? | 목요일 10시 30분, 5번 방 | 수요일 10시 30분, 5번 방 | 목요일 10시 30분, 같은 방
+R 메일 | Hi Jae, I'm sorry, but I can't make it on Friday at 3. I'm free on Friday before 1, or any time on Monday except 10 to 11. Which is better for you? Chris | 크리스가 만날 수 있는 때는 언제인가요? | 금요일 정오 | 금요일 3시 | 월요일 10시 30분
+M 크리스에게 답장하세요. 당신은 금요일에 하루 종일 바쁩니다. 가능한 시간을 정하고 확인하세요. | 금요일은 안 된다고 했다;월요일의 가능한 시각을 골랐다;확인을 요청했다 | Hi Chris, Friday doesn't work for me. Could we make it Monday at two? Let me know if that works for you.

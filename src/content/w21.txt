@@ -1,0 +1,92 @@
+W 숙소 예약 | 여행 | 날짜와 인원, 요금 조건을 물어 알맞은 숙소를 예약합니다.
+
+# 빈방 문의하기 | 작은 호텔에 전화를 겁니다.
+B Do you have any rooms available for this weekend? | 이번 주말에 빈방이 있나요?
+A Let me check. For how many nights? | 확인해 볼게요. 며칠 묵으시나요?
+B Two nights, checking in on Friday. | 이틀이요, 금요일에 체크인해요.
+A We have one double room left. | 더블룸이 하나 남아 있어요.
+B Great. How much is it per night? | 좋네요. 하룻밤에 얼마예요?
+A Ninety dollars, including breakfast. | 아침 식사 포함해서 90달러입니다.
+Q 90달러에 포함된 것은 무엇인가요? | 아침 식사 | 주차 | 이틀 숙박
+P Do you have any rooms available for this weekend? | 이번 주말에 빈방이 있나요? | available은 '비어 있는, 이용할 수 있는'이에요. | 오늘 밤에 빈자리가 있나요? | Do you have any tables available for tonight? | Are there any rooms available this weekend?
+P Two nights, checking in on Friday. | 이틀이요, 금요일에 체크인해요. | 숙박 기간 뒤에 -ing로 도착일을 덧붙여요. | 사흘이요, 5월 10일에 체크인해요. | Three nights, checking in on May tenth. | For two nights, checking in on Friday
+P How much is it per night? | 하룻밤에 얼마예요? | per는 '~마다, ~당'이라는 뜻이에요. | 한 사람에 얼마예요? | How much is it per person? | What's the price per night?; How much is it a night?
+M 다음 주 월요일부터 사흘 묵을 방을 전화로 문의하세요. 빈방과 하룻밤 가격을 물어보세요. | 빈방이 있는지 물었다;기간과 도착일을 말했다;가격을 물었다 | Do you have any rooms available for next week? Three nights, checking in on Monday. How much is it per night?
+
+# 방 고르기 | 두 가지 방을 설명 듣고 고릅니다.
+A Would you like a sea view or a garden view? | 바다 전망과 정원 전망 중 어느 쪽이 좋으세요?
+B What's the difference in price? | 가격 차이가 얼마예요?
+A The sea view is twenty dollars more. | 바다 전망이 20달러 더 비싸요.
+B Is the garden room quiet? | 정원 쪽 방은 조용한가요?
+A Very. It's on the back side of the building. | 아주요. 건물 뒤편이에요.
+B Then I'll go with the garden view. | 그럼 정원 전망으로 할게요.
+Q 남자가 고른 방의 특징은 무엇인가요? | 조용하고 더 싸다 | 바다가 보인다 | 건물 앞쪽에 있다
+P What's the difference in price? | 가격 차이가 얼마예요? | difference in 뒤에 비교할 항목을 넣어요. | 크기 차이가 얼마나 돼요? | What's the difference in size? | What is the price difference?
+P The sea view is twenty dollars more. | 바다 전망이 20달러 더 비싸요. | 차이 나는 금액을 more 앞에 바로 붙여요. | 큰 방이 30달러 더 비싸요. | The large room is thirty dollars more. | The sea view costs twenty dollars more
+P I'll go with the garden view. | 정원 전망으로 할게요. | go with는 여럿 중에서 '그걸로 하다'예요. | 더 작은 걸로 할게요. | I'll go with the smaller one. | I'll take the garden view; I'll have the garden view
+M 직원이 1층 방과 꼭대기 층 방을 권합니다. 가격 차이와 소음을 묻고 하나를 고르세요. | 가격 차이를 물었다;조용한지 물었다;하나를 골랐다 | What's the difference in price? Is the first floor quiet? Then I'll go with the top floor.
+
+# 인원 바꾸기 | 예약한 뒤 일행이 늘었습니다.
+B Hi, I booked a room for two, but now there are three of us. | 안녕하세요, 두 명으로 예약했는데 이제 세 명이에요.
+A No problem. Would you like an extra bed? | 괜찮습니다. 침대를 추가해 드릴까요?
+B Yes, please. Is there an extra charge? | 네, 부탁드려요. 추가 요금이 있나요?
+A It's fifteen dollars a night. | 하룻밤에 15달러예요.
+B That's fine. Could you update my booking? | 괜찮아요. 예약을 수정해 주시겠어요?
+A Done. You'll get a new email shortly. | 됐습니다. 곧 새 메일을 받으실 거예요.
+Q 추가 침대는 하룻밤에 얼마인가요? | 15달러 | 30달러 | 무료
+P Now there are three of us. | 이제 세 명이에요. | 일행 수는 there are ~ of us로 말해요. | 우리는 다섯 명이에요. | There are five of us. | But now there are three of us; Now we are three people
+P Is there an extra charge? | 추가 요금이 있나요? | charge는 서비스에 붙는 '요금'이에요. | 조식에 추가 요금이 있나요? | Is there an extra charge for breakfast? | Is there any extra charge?; Do you charge extra?
+P Could you update my booking? | 예약을 수정해 주시겠어요? | 미국에서는 booking 대신 reservation도 많이 써요. | 제 주소를 수정해 주시겠어요? | Could you update my address? | Can you update my reservation?; Could you change my booking?
+M 네 명으로 예약했는데 두 명만 가게 되었습니다. 예약을 바꾸고 요금이 줄어드는지 확인하세요. | 바뀐 인원을 말했다;예약 수정을 부탁했다;요금을 물었다 | Hi, I booked a room for four, but now there are two of us. Could you update my booking? Will the price be lower?
+
+# 취소 조건 확인하기 | 예약하기 전에 규정을 묻습니다.
+B What if my plans change? | 계획이 바뀌면 어떻게 되나요?
+A You can cancel for free up to three days before. | 사흘 전까지는 무료로 취소하실 수 있어요.
+B And after that? | 그 이후에는요?
+A You'd have to pay for the first night. | 첫날 숙박비를 내셔야 해요.
+B Is there a cheaper rate? | 더 싼 요금이 있나요?
+A Yes, but it's non-refundable. | 네, 하지만 환불이 안 돼요.
+B I'd rather pay a little more, then. | 그럼 조금 더 내는 편이 낫겠어요.
+Q 남자가 더 비싼 요금을 고른 이유는 무엇인가요? | 취소할 수 있어서 | 방이 더 넓어서 | 아침 식사가 나와서
+P What if my plans change? | 계획이 바뀌면 어떻게 되나요? | What if 뒤에 걱정되는 상황을 넣어 물어요. | 비가 오면 어떻게 되나요? | What if it rains? | What happens if my plans change?
+P You can cancel for free up to three days before. | 사흘 전까지는 무료로 취소하실 수 있어요. | up to는 '그때까지'라는 허용 한계예요. | 하루 전까지는 날짜를 바꾸실 수 있어요. | You can change the date up to one day before. | You can cancel for free until three days before
+P I'd rather pay a little more. | 조금 더 내는 편이 낫겠어요. | I'd rather 뒤에는 동사원형을 써요. | 조금 더 일찍 떠나는 편이 낫겠어요. | I'd rather leave a little earlier. | I would rather pay a little more
+R 객실 요금표 | Lakeside Inn, prices per night. Flexible: $110, free cancellation until 24 hours before, breakfast included. Saver: $85, no refund, breakfast $12. Weekly: $80, 7 nights or more, free cancellation until 14 days before. | 이틀 묵으면서 전날까지 무료로 취소할 수 있는 요금은 무엇인가요? | Flexible | Saver | Weekly
+M 읽은 요금표를 보고, 일정이 바뀔 수 있는 친구가 이틀 묵을 때 알맞은 요금을 추천하세요. | 추천하는 요금을 말했다;취소 조건을 말했다;포함된 것을 말했다 | I'd go with the Flexible rate. It's a hundred and ten dollars a night, but you can cancel for free up to one day before. Breakfast is included, too.
+
+# 요청 사항 남기기 | 예약 마지막에 부탁할 것을 말합니다.
+A Do you have any special requests? | 특별히 요청하실 것이 있나요?
+B We're arriving late, probably after midnight. | 늦게 도착해요, 아마 자정 넘어서요.
+A That's okay. The front desk is open all night. | 괜찮습니다. 프런트는 밤새 열려 있어요.
+B Also, my mother can't use the stairs. | 그리고 어머니가 계단을 못 쓰세요.
+A I'll put you on the first floor. | 1층으로 배정해 드릴게요.
+B I really appreciate it. | 정말 감사합니다.
+Q 직원이 1층 방을 주기로 한 이유는 무엇인가요? | 손님의 어머니가 계단을 못 써서 | 손님이 늦게 도착해서 | 위층 방이 없어서
+P We're arriving late, probably after midnight. | 늦게 도착해요, 아마 자정 넘어서요. | 정해진 도착은 진행형으로 말해요. | 일찍 도착해요, 아마 정오 전에요. | We're arriving early, probably before noon. | We'll arrive late, probably after midnight
+P My mother can't use the stairs. | 어머니가 계단을 못 쓰세요. | 필요한 이유를 먼저 말하면 상대가 방법을 찾아 줘요. | 아들이 견과류를 못 먹어요. | My son can't eat nuts. | My mom can't use the stairs
+P I'll put you on the first floor. | 1층으로 배정해 드릴게요. | 손님을 방이나 자리에 배정할 때 put을 써요. | 조용한 방으로 배정해 드릴게요. | I'll put you in a quiet room. | I will put you on the first floor
+M 호텔에 늦게 도착하고, 아이가 있어 조용한 방이 필요합니다. 요청 사항을 말하세요. | 늦게 도착한다고 했다;필요한 이유를 말했다;방을 요청했다 | We're arriving late, probably after eleven. We have a baby, so could we have a quiet room, please? I really appreciate it.
+
+# 예약 내용 다시 확인하기 | 예약을 마치기 전에 조건을 짚어 봅니다.
+A So that's a double room from the third to the sixth. | 그럼 3일부터 6일까지 더블룸입니다.
+B Three nights in total, right? | 모두 사흘 밤이죠?
+A Correct. The total comes to three hundred dollars. | 맞습니다. 총 300달러입니다.
+B Does that include tax? | 세금이 포함된 금액인가요?
+A Yes, everything is included. | 네, 모두 포함입니다.
+B Could you send me a confirmation by email? | 이메일로 확인서를 보내 주시겠어요?
+Q 총액에 대해 맞는 것은 무엇인가요? | 세금이 포함되어 있다 | 하룻밤 요금이다 | 세금을 따로 내야 한다
+P The total comes to three hundred dollars. | 총 300달러입니다. | come to는 합계가 '~이 되다'라는 뜻이에요. | 점심값은 총 40달러입니다. | Lunch comes to forty dollars. | It comes to three hundred dollars in total; The total is three hundred dollars
+P Does that include tax? | 세금이 포함된 금액인가요? | 해외에서는 세금이 따로인 경우가 많아 꼭 물어보세요. | 아침 식사가 포함된 금액인가요? | Does that include breakfast? | Is tax included?; Is that including tax?
+P Could you send me a confirmation by email? | 이메일로 확인서를 보내 주시겠어요? | 확인서는 confirmation이라고 해요. | 이메일로 영수증을 보내 주시겠어요? | Could you send me a receipt by email? | Can you email me a confirmation?
+M 친구 세 명과 12일부터 14일까지 묵는 예약을 전화로 다시 확인하세요. | 날짜와 숙박 일수를 확인했다;인원을 말했다;세금이나 확인서를 물었다 | I'd like to confirm my booking from the twelfth to the fourteenth. That's two nights for four people, right? Does the price include tax? Could you send me a confirmation by email?
+
+# 21주차 도전 | 숙소 주인과 손님의 통화입니다. 처음 듣는 대화예요.
+B Hi, I have a booking for four people next weekend. | 안녕하세요, 다음 주말에 네 명으로 예약했는데요.
+A Yes, I see it. The whole apartment for two nights. | 네, 보이네요. 아파트 전체로 이틀이요.
+B Actually, two more friends want to come. Is that possible? | 실은 친구 두 명이 더 오고 싶어 해요. 가능한가요?
+A Six is our limit, so yes. It's ten dollars more per person per night. | 여섯 명이 한도라 가능해요. 한 사람에 하룻밤 10달러 추가예요.
+B So forty dollars extra in total? | 그럼 모두 40달러 추가인가요?
+A That's right. And please keep the noise down after ten. | 맞아요. 그리고 10시 이후에는 조용히 해 주세요.
+Q 남자가 추가로 내야 하는 금액은 모두 얼마인가요? | 40달러 | 10달러 | 60달러
+R 예약 확인 메일 | Your booking: Pine House, June 8-11, 3 nights, 2 adults. Total: $270 (tax included, cleaning fee of $30 not included). Check-in from 3 p.m. Changes are free until June 1. To add a guest, reply to this email. | 총액에 들어 있지 않은 것은 무엇인가요? | 청소비 | 세금 | 셋째 날 숙박비
+M 읽은 예약에 어른 한 명을 추가하려고 합니다. 날짜와 바뀐 인원, 추가 요금 질문을 넣어 답장을 쓰세요. | 예약 날짜를 썼다;바뀐 인원을 썼다;추가 요금을 물었다 | Hello, I have a booking from June eighth to the eleventh. Now there are three of us instead of two. Could you update my booking? Is there an extra charge?

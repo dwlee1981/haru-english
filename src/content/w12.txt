@@ -1,0 +1,94 @@
+W 업무 종합 | 업무 소통 | 고객과 통화하며 납기를 조정하고 합의 내용을 메일로 남깁니다.
+
+# 업무 전화 시작하기 | 고객사에 전화를 겁니다.
+A Bright Foods, how can I help you? | 브라이트 푸드입니다. 무엇을 도와드릴까요?
+B Hello, this is Jae calling from Nara Tech. | 안녕하세요, 나라테크의 제이입니다.
+B May I speak to Ms. Lopez, please? | 로페즈 씨와 통화할 수 있을까요?
+A May I ask what it's about? | 어떤 일이신지 여쭤봐도 될까요?
+B It's about next month's order. | 다음 달 주문 건입니다.
+A One moment, please. | 잠시만 기다려 주세요.
+Q 남자가 전화한 이유는 무엇인가요? | 다음 달 주문 | 지난달 청구서 | 면접 일정
+P This is Jae calling from Nara Tech. | 나라테크의 제이입니다. | 전화에서는 I'm보다 This is로 자신을 밝혀요. | 영업팀의 제이입니다. | This is Jae calling from the sales team. | This is Jae from Nara Tech; Hello, this is Jae calling from Nara Tech
+P May I speak to Ms. Lopez, please? | 로페즈 씨와 통화할 수 있을까요? | 여성에게는 결혼 여부와 상관없는 Ms.가 안전해요. | 담당자와 통화할 수 있을까요? | May I speak to the manager, please? | Can I speak to Ms. Lopez, please?; Could I speak to Ms. Lopez?
+P It's about next month's order. | 다음 달 주문 건입니다. | 용건은 It's about으로 짧게 말하면 충분해요. | 어제 회의 건입니다. | It's about yesterday's meeting. | I'm calling about next month's order
+M 고객사에 전화해 자신을 밝히고 담당자를 찾은 뒤 용건을 말하세요. | 이름과 회사를 밝혔다;찾는 사람을 말했다;용건을 말했다 | Hello, this is Jae calling from Nara Tech. May I speak to Mr. Hill, please? It's about the new contract.
+
+# 납기 조정하기 | 고객이 납품을 앞당겨 달라고 합니다.
+A Could you deliver a week earlier? | 일주일 일찍 납품해 주실 수 있나요?
+B That would be difficult for us. | 저희로서는 어려울 것 같습니다.
+A We have a big event on the tenth. | 10일에 큰 행사가 있어서요.
+B I see. We could deliver half of it by the eighth. | 그렇군요. 8일까지 절반은 납품할 수 있습니다.
+A And the rest? | 나머지는요?
+B The rest would arrive on the fifteenth. | 나머지는 15일에 도착할 겁니다.
+A That could work. | 그러면 되겠네요.
+Q 남자가 제안한 방법은 무엇인가요? | 두 번에 나누어 납품한다 | 전부 8일에 납품한다 | 행사를 미룬다
+P That would be difficult for us. | 저희로서는 어려울 것 같습니다. | No, we can't보다 부드럽게 거절하는 말이에요. | 저희 팀으로서는 불가능할 것 같습니다. | That would be impossible for our team. | It would be difficult for us; That would be hard for us
+P We could deliver half of it by the eighth. | 8일까지 절반은 납품할 수 있습니다. | 거절한 뒤 could로 가능한 대안을 내세요. | 월요일까지 일부는 보낼 수 있습니다. | We could send some of it by Monday. | We can deliver half of it by the eighth; We could deliver half by the eighth
+P The rest would arrive on the fifteenth. | 나머지는 15일에 도착할 겁니다. | the rest는 '나머지'예요. | 나머지는 다음 주에 도착할 겁니다. | The rest would arrive next week. | The rest will arrive on the fifteenth
+M 고객이 사흘 일찍 납품을 요청했습니다. 어렵다고 하고 나누어 보내는 방법을 제안하세요. | 부드럽게 어렵다고 했다;먼저 보낼 양과 날짜를 말했다;나머지 날짜를 말했다 | That would be difficult for us. We could send half of it by Monday. The rest would arrive on Thursday.
+
+# 내부에 확인하기 | 고객 요청을 받고 팀에 가능한지 묻습니다.
+B The client is asking for an earlier date. | 고객이 더 이른 날짜를 요청하고 있어요.
+A How much earlier? | 얼마나 더 일찍이요?
+B Five days. Is that possible on our side? | 닷새요. 우리 쪽에서 가능할까요?
+A Only if we work this weekend. | 이번 주말에 일해야만 가능해요.
+B Then let me see if they can wait. | 그럼 기다려 줄 수 있는지 알아볼게요.
+A Thanks. Three days is realistic. | 고마워요. 사흘은 현실적이에요.
+Q 주말 근무 없이 앞당길 수 있는 기간은 얼마인가요? | 사흘 | 닷새 | 일주일
+P The client is asking for an earlier date. | 고객이 더 이른 날짜를 요청하고 있어요. | ask for는 무언가를 '달라고 요청하다'예요. | 고객이 할인을 요청하고 있어요. | The client is asking for a discount. | The client wants an earlier date; The customer is asking for an earlier date
+P Is that possible on our side? | 우리 쪽에서 가능할까요? | on our side는 '우리 입장에서'라는 뜻이에요. | 그쪽에서는 괜찮을까요? | Is that okay on your side? | Is it possible on our side?; Is that possible for us?
+P Let me see if they can wait. | 기다려 줄 수 있는지 알아볼게요. | see if는 '~인지 알아보다'예요. | 방이 비었는지 알아볼게요. | Let me see if the room is free. | Then let me see if they can wait; I'll see if they can wait
+M 고객이 색상 변경을 요청했습니다. 제작팀에 전하고 가능한지 물어보세요. | 고객의 요청을 전했다;가능한지 물었다;다음 행동을 말했다 | The client is asking for a different color. Is that possible on our side? Let me see if they can wait.
+
+# 통화 정리하기 | 통화를 마치기 전에 합의한 내용을 확인합니다.
+B Let me go over what we agreed. | 합의한 내용을 정리해 볼게요.
+A Good idea. | 좋은 생각이에요.
+B You'll pay half now and half on delivery. | 지금 절반, 납품 때 절반을 지불하시는 거죠.
+A That's correct. | 맞습니다.
+B And we'll deliver on the twentieth. | 그리고 저희는 20일에 납품하고요.
+A Yes. Who will be our contact? | 네. 담당자는 누구인가요?
+B I'll be your main contact. | 제가 주 담당자입니다.
+Q 고객은 언제 돈을 내나요? | 지금과 납품 때 절반씩 | 납품 때 전부 | 지금 전부
+P Let me go over what we agreed. | 합의한 내용을 정리해 볼게요. | go over는 내용을 하나씩 '짚어 보다'예요. | 계획을 정리해 볼게요. | Let me go over the plan. | Let's go over what we agreed; Let me go over what we agreed on
+P We'll deliver on the twentieth. | 저희는 20일에 납품하겠습니다. | 약속한 일은 will로 분명히 말해요. | 저희는 5일에 시작하겠습니다. | We'll start on the fifth. | We will deliver it on the twentieth; And we'll deliver on the twentieth
+P I'll be your main contact. | 제가 주 담당자입니다. | contact는 '연락 담당자'라는 뜻으로도 써요. | 제가 여러분의 안내자입니다. | I'll be your guide. | I'm your main contact; I will be your main contact person
+R 고객 메모 | Order 512. 300 boxes. First delivery: 150 boxes on March 8. Second delivery: 150 boxes on March 15. Payment: within 30 days of the second delivery. Contact: Jae Kim. | 돈은 언제까지 내야 하나요? | 3월 15일부터 30일 안 | 3월 8일부터 30일 안 | 첫 납품 날
+M 통화를 마치며 합의 내용을 정리하세요. 금액 지불, 납품일, 담당자를 넣으세요. | 지불 방법을 말했다;납품일을 말했다;담당자를 말했다 | Let me go over what we agreed. You'll pay after the delivery. We'll deliver on the eighth. I'll be your main contact.
+
+# 확인 메일 쓰기 | 통화 뒤 메일을 쓰며 동료와 상의합니다.
+A Did you write to Ms. Lopez? | 로페즈 씨에게 메일 썼어요?
+B I'm doing it now. Thank you for your time today. | 지금 쓰고 있어요. 오늘 시간 내 주셔서 감사합니다.
+A Good opening. | 첫 문장이 좋네요.
+B As we discussed, the new date is May tenth. | 논의한 대로 새 날짜는 5월 10일입니다.
+A Ask her to confirm it. | 확인해 달라고 하세요.
+B Please confirm that this is correct. | 이 내용이 맞는지 확인해 주세요.
+Q 메일에서 고객에게 요청하는 것은 무엇인가요? | 내용이 맞는지 확인 | 새 날짜 제안 | 비용 지불
+P Thank you for your time today. | 오늘 시간 내 주셔서 감사합니다. | 회의나 통화 직후 메일의 첫 문장으로 알맞아요. | 빠른 답변 감사합니다. | Thank you for your quick reply. | Thanks for your time today
+P As we discussed, the new date is May tenth. | 논의한 대로 새 날짜는 5월 10일입니다. | discuss 뒤에는 about을 쓰지 않아요. | 논의한 대로 가격은 같습니다. | As we discussed, the price is the same. | As discussed, the new date is May tenth; As we discussed, the new date is May 10
+P Please confirm that this is correct. | 이 내용이 맞는지 확인해 주세요. | 글로 확인받아 두면 나중에 오해를 막을 수 있어요. | 날짜가 맞는지 확인해 주세요. | Please confirm that the date is correct. | Please confirm this is correct; Could you confirm that this is correct?
+M 통화에서 납기를 6월 3일로 바꾸기로 했습니다. 확인 메일을 쓰세요. | 감사 인사를 했다;새 날짜를 적었다;확인을 요청했다 | Thank you for your time today. As we discussed, the new delivery date is June 3. Please confirm that this is correct.
+
+# 불만에 답하기 | 고객이 문제를 제기합니다.
+A We received the wrong items again. | 또 다른 물건을 받았어요.
+B I'm very sorry about that. | 정말 죄송합니다.
+A This is the second time. | 이번이 두 번째예요.
+B I understand how frustrating this is. | 얼마나 답답하실지 이해합니다.
+A So what will you do? | 그래서 어떻게 해 주실 건가요?
+B We'll replace them at no extra cost. | 추가 비용 없이 교환해 드리겠습니다.
+A All right. Please hurry. | 알겠어요. 서둘러 주세요.
+Q 고객이 화가 난 이유는 무엇인가요? | 다른 물건을 두 번 받아서 | 추가 비용을 내서 | 배송이 두 주 늦어서
+P I'm very sorry about that. | 정말 죄송합니다. | 변명보다 사과를 먼저 해요. | 불편을 드려 정말 죄송합니다. | I'm very sorry about the trouble. | I'm so sorry about that; I'm really sorry about that
+P I understand how frustrating this is. | 얼마나 답답하실지 이해합니다. | 감정을 알아주면 대화가 차분해져요. | 이것이 얼마나 중요한지 이해합니다. | I understand how important this is. | I understand how frustrating that is; I know how frustrating this is
+P We'll replace them at no extra cost. | 추가 비용 없이 교환해 드리겠습니다. | at no extra cost는 '추가 비용 없이'예요. | 추가 비용 없이 수리해 드리겠습니다. | We'll repair them at no extra cost. | We'll replace them for free; We will exchange them at no extra cost
+M 고객이 깨진 제품을 받았다고 합니다. 사과하고 공감하고 해결책을 제시하세요. | 사과했다;공감했다;해결책을 말했다 | I'm very sorry about that. I understand how frustrating this is. We'll replace it at no extra cost.
+
+# 12주차 도전 | 고객과 영업 담당자의 통화입니다. 처음 듣는 대화예요.
+A Hi, I'm calling about our order. We need more chairs. | 안녕하세요, 주문 건으로 전화했어요. 의자가 더 필요해요.
+B Sure. How many more do you need? | 네. 몇 개가 더 필요하세요?
+A Twenty. Can they come with the tables on Monday? | 스무 개요. 월요일에 테이블과 함께 올 수 있나요?
+B That would be difficult. We could deliver them on Wednesday. | 그건 어렵습니다. 수요일에는 납품할 수 있습니다.
+A That's fine, but please call Mark, not me. I'll be away. | 괜찮은데 저 말고 마크에게 전화해 주세요. 저는 자리에 없어요.
+B Got it. I'll send you an email to confirm. | 알겠습니다. 확인 메일을 보내 드릴게요.
+Q 의자는 언제 도착하나요? | 수요일 | 월요일 | 금요일
+R 내부 메시지 | The factory can finish 200 units by June 5. The other 100 need new parts, so they will be ready on June 12. Dana is in charge of the first delivery. I'll take care of the second one. - Hugo | 6월 12일 납품은 누가 담당하나요? | 휴고 | 데이나 | 공장장
+M 내부 메시지를 바탕으로 고객에게 메일을 쓰세요. 두 번의 납품 날짜와 담당자를 알려 주세요. | 6월 5일과 수량을 썼다;6월 12일과 수량을 썼다;담당자를 정확히 썼다 | We'll deliver 200 units on June 5 and the other 100 on June 12. Dana is in charge of the first delivery, and Hugo will take care of the second one. Please confirm that this is correct.

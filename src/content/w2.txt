@@ -1,0 +1,91 @@
+W 자기소개 | 생활 요청 | 처음 만난 사람과 이름, 사는 곳, 관심사를 나눕니다.
+
+# 첫 만남 | 새 이웃과 엘리베이터에서 마주쳤습니다.
+A Hi, I'm Olivia. I just moved in. | 안녕하세요, 올리비아예요. 막 이사 왔어요.
+B Welcome! It's nice to meet you. | 환영해요! 만나서 반가워요.
+A What should I call you? | 뭐라고 부르면 될까요?
+B You can call me Jae. | 제이라고 불러 주세요.
+B Which floor do you live on? | 몇 층에 사세요?
+A The fifth floor. | 5층이요.
+Q 올리비아에 대해 맞는 것은 무엇인가요? | 최근에 이사 왔다 | 이 건물에 오래 살았다 | 제이의 직장 동료다
+P It's nice to meet you. | 만나서 반가워요. | 처음 만날 때만 써요. 다시 만났을 때는 Nice to see you라고 해요. | 다시 봐서 반가워요. | It's nice to see you again. | Nice to meet you
+P You can call me Jae. | 제이라고 불러 주세요. | 발음하기 쉬운 애칭을 알려 줄 때 좋은 표현이에요. | 샘이라고 불러 주세요. | You can call me Sam. | Call me Jae; Please call me Jae
+P Which floor do you live on? | 몇 층에 사세요? | 층에는 on을 써요. 문장 끝의 on을 빠뜨리지 마세요. | 어느 거리에 사세요? | Which street do you live on? | What floor do you live on?; What floor are you on?
+M 새 이웃에게 자신을 소개하고, 뭐라고 부르면 되는지 알려 주세요. | 인사를 했다;부를 이름을 알려 줬다;질문을 하나 했다 | Hi, it's nice to meet you. You can call me Jae. Which floor do you live on?
+
+# 사는 곳 | 모임에서 옆자리 사람과 이야기합니다.
+A Where do you live? | 어디 사세요?
+B I live in Seoul. | 서울에 살아요.
+A Are you from there? | 거기 출신이세요?
+B No, I grew up in Busan. | 아니요, 부산에서 자랐어요.
+B How about you? | 그쪽은요?
+A I'm from a small town near the sea. | 저는 바닷가 작은 마을 출신이에요.
+Q 제이가 자란 곳은 어디인가요? | 부산 | 서울 | 바닷가 작은 마을
+P I live in Seoul. | 서울에 살아요. | 도시와 나라에는 in을 써요. | 역 근처에 살아요. | I live near the station. | I'm living in Seoul; I live in Seoul now
+P I grew up in Busan. | 부산에서 자랐어요. | grow up의 과거형은 grew up이에요. | 시골에서 자랐어요. | I grew up in the country. | I was raised in Busan
+P How about you? | 그쪽은요? | 대답한 뒤에 이 말을 붙이면 대화가 이어져요. | 가족분들은요? | How about your family? | What about you?; And you?
+M 지금 사는 곳과 자란 곳을 소개하고 상대에게도 물어보세요. | 사는 곳을 말했다;자란 곳을 말했다;상대에게 되물었다 | I live in Incheon, but I grew up in Daegu. How about you?
+
+# 관심사 | 새로 알게 된 사람과 취미 이야기를 합니다.
+A What do you do for fun? | 취미로 뭐 하세요?
+B I enjoy hiking. | 등산을 즐겨요.
+A Really? How often do you go? | 정말요? 얼마나 자주 가세요?
+B I usually go on Sundays. | 보통 일요일에 가요.
+B Do you like hiking too? | 등산도 좋아하세요?
+A I do, but I'm not very good at it. | 좋아하는데 잘하지는 못해요.
+Q 등산에 대해 여자가 한 말은 무엇인가요? | 좋아하지만 잘하지는 못한다 | 매주 일요일에 간다 | 한 번도 해 본 적이 없다
+P I enjoy hiking. | 등산을 즐겨요. | enjoy 뒤에는 to가 아니라 -ing를 써요. | 요리를 즐겨요. | I enjoy cooking. | I like hiking; I enjoy going hiking
+P I usually go on Sundays. | 보통 일요일에 가요. | 요일에 s를 붙이면 '매주 그 요일마다'라는 뜻이에요. | 보통 아침에 가요. | I usually go in the morning. | I usually go on Sunday; Usually I go on Sundays
+P Do you like hiking too? | 등산도 좋아하세요? | 상대와의 공통점을 찾는 질문이에요. | 음악도 좋아하세요? | Do you like music too? | Do you enjoy hiking too?; Do you also like hiking?
+M 취미를 소개하고 언제 하는지 말해 보세요. 상대에게도 질문하세요. | 취미를 말했다;언제 하는지 말했다;질문했다 | I enjoy swimming. I usually go on Saturdays. Do you like swimming too?
+
+# 모임에서 | 독서 모임에 처음 참석했습니다.
+A Hi! Is this your first meeting? | 안녕하세요! 모임은 처음이세요?
+B Yes, it's my first time here. | 네, 여기 처음이에요.
+A Welcome! Did you come alone? | 환영해요! 혼자 오셨어요?
+B No, I came with a friend. | 아니요, 친구랑 왔어요.
+B How long have you been a member? | 회원 하신 지 얼마나 됐어요?
+A About two years. | 2년쯤이요.
+Q 여자는 모임에 다닌 지 얼마나 됐나요? | 2년쯤 | 2주쯤 | 오늘이 처음
+P It's my first time here. | 여기 처음이에요. | 새로운 장소에서 도움을 받기 좋은 말이에요. | 한국은 처음이에요. | It's my first time in Korea. | This is my first time here; I'm new here
+P I came with a friend. | 친구랑 왔어요. | came은 come의 과거형이에요. | 동생이랑 왔어요. | I came with my brother. | I'm here with a friend; I came here with a friend
+P How long have you been a member? | 회원 하신 지 얼마나 됐어요? | 과거부터 지금까지 이어지는 기간은 have been으로 물어요. | 교사 하신 지 얼마나 됐어요? | How long have you been a teacher? | How long have you been a member here?
+R 독서 모임 안내 | Welcome to the Book Club! We meet every second Tuesday at 7 p.m. New members are free for the first month. Please bring your own cup. | 새 회원이 가져와야 할 것은 무엇인가요? | 컵 | 회비 | 책 세 권
+M 모임에 처음 온 자신을 소개하고, 다른 회원에게 질문해 보세요. | 처음이라고 말했다;누구와 왔는지 말했다;회원에게 질문했다 | Hi, it's my first time here. I came with my sister. How long have you been a member?
+
+# 공통점 찾기 | 쉬는 시간에 동료와 커피를 마십니다.
+A I'm learning to cook these days. | 요즘 요리를 배우고 있어요.
+B So am I! | 저도요!
+B What do you like to cook? | 어떤 요리를 좋아하세요?
+A Mostly Italian food. Pasta is easy. | 주로 이탈리아 음식이요. 파스타는 쉬워요.
+B Maybe we can cook together. | 같이 요리해도 좋겠네요.
+A That sounds fun! | 재밌겠어요!
+Q 두 사람의 공통점은 무엇인가요? | 요리를 배우는 중이다 | 이탈리아에 가 봤다 | 식당에서 일한다
+P So am I. | 저도요. | 상대가 I'm으로 말했을 때 쓰는 맞장구예요. I like로 말했다면 So do I라고 해요. | 저도요. (상대가 I like it이라고 했을 때) | So do I. | Me too; I am too; So am I!
+P What do you like to cook? | 어떤 요리를 좋아하세요? | What do you like to 뒤의 동사만 바꾸면 어떤 취향이든 물을 수 있어요. | 어떤 걸 즐겨 읽으세요? | What do you like to read? | What do you like cooking?; What do you enjoy cooking?
+P Maybe we can cook together. | 같이 요리해도 좋겠네요. | Maybe를 앞에 두면 부담 없는 제안이 돼요. | 같이 공부해도 좋겠네요. | Maybe we can study together. | Maybe we could cook together
+M 운동을 배우고 있다는 사람에게 맞장구치고, 함께하자고 제안해 보세요. | 나도 그렇다고 했다;어떤 운동인지 물었다;함께하자고 했다 | So am I! What do you like to do? Maybe we can exercise together.
+
+# 연락처 나누기 | 모임이 끝났습니다. 계속 연락하고 싶습니다.
+A It was great talking to you. | 이야기 즐거웠어요.
+B You too. Shall we stay in touch? | 저도요. 계속 연락할까요?
+A Definitely. | 당연하죠.
+B Here's my email address. | 여기 제 이메일 주소예요.
+A Thanks. I'll write to you tonight. | 고마워요. 오늘 밤에 쓸게요.
+B Great. I'd love to meet again. | 좋아요. 또 만나고 싶어요.
+Q 여자는 오늘 밤에 무엇을 할까요? | 이메일을 쓴다 | 전화를 건다 | 다시 모임에 온다
+P Shall we stay in touch? | 계속 연락할까요? | stay in touch는 '연락하고 지내다'라는 뜻이에요. | 커피 한잔할까요? | Shall we have a coffee? | Should we stay in touch?; Let's stay in touch; Can we stay in touch?
+P Here's my email address. | 여기 제 이메일 주소예요. | 무언가를 건넬 때는 Here's로 시작하면 돼요. | 여기 제 전화번호예요. | Here's my phone number. | This is my email address; Here's my email
+P I'd love to meet again. | 또 만나고 싶어요. | I'd love to는 '정말 ~하고 싶다'는 따뜻한 표현이에요. | 또 이야기하고 싶어요. | I'd love to talk again. | I'd like to meet again; I'd love to meet you again; I'd love to see you again
+M 새 친구에게 전화번호를 주면서 다시 만나고 싶다고 말해 보세요. | 연락하자고 했다;전화번호를 건넸다;다시 만나고 싶다고 했다 | Shall we stay in touch? Here's my phone number. I'd love to meet again.
+
+# 2주차 도전 | 동호회 새 회원 두 명이 이야기합니다. 처음 듣는 대화예요.
+A Hi, are you new here too? | 안녕하세요, 그쪽도 처음이세요?
+B Yes. I'm Daniel, but call me Dan. | 네. 대니얼인데 댄이라고 불러 주세요.
+A Nice to meet you, Dan. Do you play tennis a lot? | 반가워요, 댄. 테니스 자주 치세요?
+B Not really. I started last month. | 별로요. 지난달에 시작했어요.
+A So did I! Maybe we can practice together. | 저도요! 같이 연습해도 좋겠네요.
+B I'd love that. I'm free on weekends. | 좋아요. 저는 주말에 시간 돼요.
+Q 두 사람의 공통점은 무엇인가요? | 지난달에 테니스를 시작했다 | 주말에 일한다 | 어릴 때부터 친구다
+R 회원 소개 글 | My name is Hana. I'm a nurse and I live near City Park. I love taking photos of birds. I work at night, so I'm usually free in the afternoon. | 하나를 만나기 좋은 때는 언제인가요? | 오후 | 밤 | 이른 아침
+M 하나에게 보낼 메시지를 써 보세요. 자신을 소개하고, 공통점이나 관심을 표현하고, 질문하세요. | 이름과 취미를 소개했다;공통점이나 관심을 표현했다;질문을 했다 | Hi Hana, I'm Jae. I enjoy taking photos too. Where do you usually go? Maybe we can go together.

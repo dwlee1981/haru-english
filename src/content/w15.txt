@@ -1,0 +1,93 @@
+W 피드백 | 협업 | 모호한 의견을 구체적으로 묻고 개선안으로 바꿉니다.
+
+# 의견 부탁하기 | 완성한 초안을 동료에게 보여 줍니다.
+B Could you take a look at my draft? | 제 초안 좀 봐 주시겠어요?
+A Sure. What should I focus on? | 네. 어디를 중점적으로 볼까요?
+B I'm not sure about the ending. | 끝부분이 확신이 안 서요.
+A Okay. When do you need my comments? | 알겠어요. 의견은 언제까지 필요해요?
+B Any time before Thursday is fine. | 목요일 전이면 언제든 괜찮아요.
+A I'll read it tonight. | 오늘 밤에 읽어 볼게요.
+Q 남자가 걱정하는 부분은 어디인가요? | 끝부분 | 첫 부분 | 제목
+P Could you take a look at my draft? | 제 초안 좀 봐 주시겠어요? | take a look at은 가볍게 '살펴보다'예요. | 이 디자인 좀 봐 주시겠어요? | Could you take a look at this design? | Can you take a look at my draft?; Could you have a look at my draft?
+P I'm not sure about the ending. | 끝부분이 확신이 안 서요. | 어떤 의견이 필요한지 알려 주면 더 좋은 답을 받아요. | 제목이 확신이 안 서요. | I'm not sure about the title. | I'm unsure about the ending; I'm not certain about the ending
+P Any time before Thursday is fine. | 목요일 전이면 언제든 괜찮아요. | before Thursday에는 목요일이 들어가지 않아요. | 점심 후면 언제든 괜찮아요. | Any time after lunch is fine. | Anytime before Thursday is fine; Any time before Thursday is okay
+M 발표 자료를 봐 달라고 부탁하세요. 걱정되는 부분과 기한을 넣으세요. | 봐 달라고 부탁했다;걱정되는 부분을 말했다;기한을 말했다 | Could you take a look at my slides? I'm not sure about the first page. Any time before Friday is fine.
+
+# 칭찬과 제안 | 동료의 시안에 의견을 줍니다.
+A So, what do you think? | 어떻게 생각해요?
+B The colors work really well. | 색이 정말 잘 어울려요.
+A Thanks! Anything to improve? | 고마워요! 고칠 점은요?
+B The text could be a little bigger. | 글자가 조금 더 크면 좋겠어요.
+A Good idea. What about the photo? | 좋은 생각이에요. 사진은요?
+B Have you thought about using a real customer? | 실제 고객을 쓰는 건 생각해 봤어요?
+A No, but I love that. | 아니요, 그런데 정말 좋네요.
+Q 남자가 바꾸자고 한 것은 무엇인가요? | 글자 크기 | 배경색 | 회사 이름
+P The colors work really well. | 색이 정말 잘 어울려요. | 막연히 좋다고 하기보다 어떤 점이 좋은지 말해요. | 제목이 정말 잘 어울려요. | The title works really well. | The colors work very well; The colors look really good
+P The text could be a little bigger. | 글자가 조금 더 크면 좋겠어요. | could be + 비교급은 부드러운 개선 제안이에요. | 소개가 조금 더 짧으면 좋겠어요. | The introduction could be a little shorter. | The text could be a bit bigger; The text could be slightly bigger
+P Have you thought about using a real customer? | 실제 고객을 쓰는 건 생각해 봤어요? | 지시가 아니라 질문으로 제안하는 방법이에요. | 영상을 추가하는 건 생각해 봤어요? | Have you thought about adding a video? | Have you considered using a real customer?; Did you think about using a real customer?
+M 동료의 포스터에 의견을 주세요. 칭찬 하나와 제안 하나를 넣으세요. | 구체적으로 칭찬했다;부드럽게 개선점을 말했다;새 아이디어를 제안했다 | The photo works really well. The date could be a little bigger. Have you thought about adding a map?
+
+# 모호한 의견 되묻기 | 상사의 의견이 분명하지 않습니다.
+A It doesn't feel right. | 뭔가 느낌이 안 맞아요.
+B Could you be more specific? | 더 구체적으로 말씀해 주시겠어요?
+A It's too serious for our customers. | 우리 고객에게는 너무 진지해요.
+B Do you mean the words or the pictures? | 글이요, 그림이요?
+A The words. The pictures are fine. | 글이요. 그림은 괜찮아요.
+B So a friendlier tone would be better? | 그러니까 더 친근한 말투가 좋겠다는 거죠?
+A Yes, exactly. | 네, 바로 그거예요.
+Q 바꿔야 할 것은 무엇인가요? | 글의 말투 | 그림 | 고객 목록
+P Could you be more specific? | 더 구체적으로 말씀해 주시겠어요? | 모호한 말을 들었을 때 가장 먼저 물을 말이에요. | 더 조심해 주시겠어요? | Could you be more careful? | Can you be more specific?; Could you be a bit more specific?
+P Do you mean the words or the pictures? | 글이요, 그림이요? | 둘로 좁혀 물으면 상대도 답하기 쉬워요. | 크기요, 색이요? | Do you mean the size or the color? | Do you mean the text or the pictures?
+P A friendlier tone would be better? | 더 친근한 말투가 좋겠다는 거죠? | 의견을 고칠 방향으로 바꿔 확인하는 질문이에요. | 더 짧은 제목이 좋겠다는 거죠? | A shorter title would be better? | So a friendlier tone would be better?; Would a friendlier tone be better?
+M 상사가 "It needs more energy."라고만 했습니다. 구체적으로 무엇을 바꿔야 하는지 물어보세요. | 구체적으로 말해 달라고 했다;둘 중 하나로 좁혀 물었다;고칠 방향을 확인했다 | Could you be more specific? Do you mean the music or the colors? So brighter colors would be better?
+
+# 이유 묻기 | 수정 요청의 이유를 알고 싶습니다.
+A Please move the button to the top. | 버튼을 위로 옮겨 주세요.
+B Sure. May I ask why? | 네. 이유를 여쭤봐도 될까요?
+A People can't find it on their phones. | 사람들이 휴대폰에서 못 찾아요.
+B That makes sense. | 그렇군요. 이해돼요.
+B What if we make it bigger as well? | 크기도 키우면 어떨까요?
+A Even better. Let's try both. | 더 좋네요. 둘 다 해 보죠.
+Q 버튼을 옮기는 이유는 무엇인가요? | 휴대폰에서 찾기 어려워서 | 색이 눈에 띄지 않아서 | 고객이 버튼을 싫어해서
+P May I ask why? | 이유를 여쭤봐도 될까요? | Why?만 쓰면 따지는 느낌이 날 수 있어요. | 누구인지 여쭤봐도 될까요? | May I ask who? | Can I ask why?; Could I ask why?
+P That makes sense. | 그렇군요. 이해돼요. | 이유를 듣고 납득했을 때 쓰는 말이에요. | 이해가 안 돼요. | That doesn't make sense. | It makes sense; Makes sense
+P What if we make it bigger as well? | 크기도 키우면 어떨까요? | What if는 새 아이디어를 가볍게 던질 때 써요. | 내일 시작하면 어떨까요? | What if we start tomorrow? | What if we make it bigger too?; What if we also make it bigger?
+R 검토 의견 | Review Notes. Page 1: great photo, keep it. Page 2: too many words, cut half. Page 3: the price is wrong, it should be $45. Page 4: no changes. Please send the new version by Tuesday. | 내용이 틀려서 고쳐야 하는 쪽은 어디인가요? | 3쪽 | 2쪽 | 1쪽
+M 상사가 제목을 바꾸라고 합니다. 이유를 묻고, 이해했다고 한 뒤, 아이디어를 내세요. | 이유를 물었다;이해했다고 했다;아이디어를 제안했다 | Sure. May I ask why? That makes sense. What if we use a question as the title?
+
+# 비판 받아들이기 | 발표가 끝난 뒤 의견을 듣습니다.
+A The content was good, but you spoke too fast. | 내용은 좋았는데 말이 너무 빨랐어요.
+B Thanks for the honest feedback. | 솔직한 의견 고마워요.
+A Were you nervous? | 긴장했어요?
+B Yes, a little. I'll slow down next time. | 네, 조금요. 다음에는 천천히 할게요.
+A You could also pause more. | 중간에 더 쉬어도 좋아요.
+B Good tip. I'll work on that. | 좋은 조언이네요. 그 부분을 연습할게요.
+Q 여자가 좋다고 한 것은 무엇인가요? | 발표 내용 | 말하는 속도 | 목소리 크기
+P Thanks for the honest feedback. | 솔직한 의견 고마워요. | feedback은 셀 수 없어서 a를 붙이지 않아요. | 유용한 조언 고마워요. | Thanks for the useful advice. | Thank you for the honest feedback; Thanks for your honest feedback
+P I'll slow down next time. | 다음에는 천천히 할게요. | 변명 대신 다음 행동을 말하면 믿음이 가요. | 다음에는 더 일찍 시작할게요. | I'll start earlier next time. | Next time, I'll slow down; I'll speak more slowly next time
+P I'll work on that. | 그 부분을 연습할게요. | 부족한 점을 고치겠다는 짧은 약속이에요. | 제 발음을 연습할게요. | I'll work on my pronunciation. | I will work on it; I'll work on it
+M 보고서가 너무 길다는 의견을 들었습니다. 감사하고 다음에 어떻게 할지 말하세요. | 의견에 감사했다;인정했다;다음 행동을 말했다 | Thanks for the honest feedback. You're right, it was too long. I'll keep it to two pages next time.
+
+# 고친 것 보여 주기 | 의견을 반영한 새 버전을 보여 줍니다.
+B I've updated the page based on your comments. | 주신 의견대로 페이지를 수정했어요.
+A Wow, that was quick. What changed? | 와, 빠르네요. 뭐가 바뀌었어요?
+B I made the text shorter and clearer. | 글을 더 짧고 분명하게 했어요.
+A I like it. Did you change the photo? | 좋네요. 사진도 바꿨어요?
+B No, I kept it because customers liked it. | 아니요, 고객들이 좋아해서 그대로 뒀어요.
+A Fair enough. It's ready to go. | 그럴 만하네요. 이제 내보내도 되겠어요.
+Q 사진을 바꾸지 않은 이유는 무엇인가요? | 고객들이 좋아해서 | 새 사진이 없어서 | 시간이 부족해서
+P I've updated the page based on your comments. | 주신 의견대로 페이지를 수정했어요. | based on은 '~을 바탕으로'예요. | 결과를 바탕으로 계획을 수정했어요. | I've updated the plan based on the results. | I updated the page based on your comments; I've updated the page based on your feedback
+P I made the text shorter and clearer. | 글을 더 짧고 분명하게 했어요. | make + 목적어 + 비교급으로 바뀐 점을 말해요. | 버튼을 더 크고 밝게 했어요. | I made the button bigger and brighter. | I've made the text shorter and clearer
+P I kept it because customers liked it. | 고객들이 좋아해서 그대로 뒀어요. | 반영하지 않은 의견에는 이유를 붙이세요. | 비용이 덜 들어서 골랐어요. | I chose it because it costs less. | I kept it because the customers liked it
+M 의견을 반영해 메뉴판을 고쳤습니다. 바꾼 점 하나와 그대로 둔 점 하나를 이유와 함께 설명하세요. | 수정했다고 했다;바꾼 점을 말했다;그대로 둔 이유를 말했다 | I've updated the menu based on your comments. I made the prices bigger. I kept the photos because customers liked them.
+
+# 15주차 도전 | 앱 시안을 검토하는 회의입니다. 처음 듣는 대화예요.
+A The first screen looks a bit empty. | 첫 화면이 조금 비어 보여요.
+B Do you mean it needs more pictures? | 그림이 더 필요하다는 말씀인가요?
+A No, more information. Users should see today's price right away. | 아니요, 정보요. 사용자가 오늘 가격을 바로 봐야 해요.
+B That makes sense. What if we put it under the logo? | 그렇군요. 로고 아래에 넣으면 어떨까요?
+A Perfect. And keep the blue. Everyone likes it. | 완벽해요. 파란색은 그대로 두세요. 다들 좋아해요.
+B Okay. I'll send you a new version tomorrow. | 네. 내일 새 버전을 보내 드릴게요.
+Q 첫 화면에 추가할 것은 무엇인가요? | 오늘 가격 | 그림 | 새 로고
+R 고객 의견 | We like the new brochure, but we have two requests. The front page feels cold, so please use a photo with people. Also, our phone number is missing. We don't need any other changes. | 고객이 요청하지 않은 것은 무엇인가요? | 가격 수정 | 사람이 있는 사진 | 전화번호 추가
+M 고객 의견을 반영했다고 알리는 메일을 쓰세요. 바꾼 두 가지를 넣고 확인을 부탁하세요. | 의견대로 수정했다고 했다;두 가지 변경을 모두 썼다;확인을 부탁했다 | I've updated the brochure based on your comments. The front page now has a photo with people, and I added your phone number. Could you take a look at it?

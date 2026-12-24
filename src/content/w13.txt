@@ -1,0 +1,94 @@
+W 회의 참여 | 협업 | 회의에서 의견을 내고, 되묻고, 들은 내용을 정리합니다.
+
+# 회의 시작하기 | 회의를 진행하게 되었습니다.
+B Thanks for joining, everyone. | 모두 참석해 주셔서 감사합니다.
+A Is Tom coming? | 톰도 오나요?
+B He'll be a little late. Let's get started. | 조금 늦는대요. 시작하죠.
+A Okay. What's on the agenda? | 네. 안건이 뭐죠?
+B We have three things to cover today. | 오늘 다룰 내용은 세 가지입니다.
+A Do we have an hour? | 한 시간인가요?
+B Only thirty minutes, so let's be quick. | 30분뿐이니 빨리 하죠.
+Q 회의 시간은 얼마인가요? | 30분 | 1시간 | 15분
+P Thanks for joining, everyone. | 모두 참석해 주셔서 감사합니다. | 화상 회의와 대면 회의 모두에서 첫마디로 써요. | 모두 기다려 주셔서 감사합니다. | Thanks for waiting, everyone. | Thank you for joining, everyone; Thanks, everyone, for joining
+P Let's get started. | 시작하죠. | Let's start보다 회의에서 자주 들려요. | 준비하죠. | Let's get ready. | Let's begin; Let's start
+P We have three things to cover today. | 오늘 다룰 내용은 세 가지입니다. | cover는 회의에서 내용을 '다루다'라는 뜻이에요. | 오늘 결정할 내용은 두 가지입니다. | We have two things to decide today. | There are three things to cover today; We have three topics to cover today
+M 회의를 여는 말을 해 보세요. 감사 인사, 시작, 안건 수를 넣으세요. | 참석에 감사했다;시작하자고 했다;안건 수를 말했다 | Thanks for joining, everyone. Let's get started. We have two things to cover today.
+
+# 의견 말하기 | 새 광고에 대한 의견을 나눕니다.
+A What do you think of the new ad? | 새 광고 어떻게 생각해요?
+B I like the idea, but it's too long. | 아이디어는 좋은데 너무 길어요.
+A How would you fix it? | 어떻게 고칠까요?
+B In my opinion, we should cut the first part. | 제 생각에는 앞부분을 잘라야 해요.
+A But that's the funny part. | 하지만 거기가 재미있는 부분인데요.
+B That's a good point. Let me think about it. | 좋은 지적이에요. 생각해 볼게요.
+Q 남자가 생각하는 광고의 문제는 무엇인가요? | 너무 길다 | 재미가 없다 | 비용이 많이 든다
+P I like the idea, but it's too long. | 아이디어는 좋은데 너무 길어요. | 좋은 점을 먼저 말하면 비판이 부드러워져요. | 색은 좋은데 너무 어두워요. | I like the color, but it's too dark. | The idea is good, but it's too long
+P In my opinion, we should cut the first part. | 제 생각에는 앞부분을 잘라야 해요. | In my opinion과 I think는 함께 쓰지 않아요. | 제 생각에는 금요일까지 기다려야 해요. | In my opinion, we should wait until Friday. | I think we should cut the first part
+P That's a good point. | 좋은 지적이에요. | 생각이 달라도 먼저 인정할 때 쓸 수 있어요. | 좋은 질문이에요. | That's a good question. | Good point; You have a good point
+M 새 로고 시안에 의견을 내세요. 좋은 점, 문제, 제안을 넣으세요. | 좋은 점을 말했다;문제를 말했다;제안했다 | I like the color, but it's too small. In my opinion, we should make the name bigger.
+
+# 끼어들기와 되묻기 | 이야기를 놓치지 않으려고 질문합니다.
+A So sales went down in the north and up in the west. | 그래서 북부는 매출이 줄고 서부는 늘었어요.
+B Sorry to interrupt, but I have a question. | 말씀 중에 죄송한데 질문이 있어요.
+A Sure, go ahead. | 네, 하세요.
+B What do you mean by the west? | 서부가 무엇을 말하는 거죠?
+A All the shops along the coast. | 해안을 따라 있는 매장 전부요.
+B I see. Could you go back one slide? | 그렇군요. 한 장 앞으로 가 주시겠어요?
+A Of course. | 그럼요.
+Q 남자가 물어본 것은 무엇인가요? | 서부가 어디인지 | 매출이 왜 줄었는지 | 발표가 언제 끝나는지
+P Sorry to interrupt, but I have a question. | 말씀 중에 죄송한데 질문이 있어요. | 끼어들 때 이 한마디면 충분히 정중해요. | 말씀 중에 죄송한데 시간이 다 됐어요. | Sorry to interrupt, but we're out of time. | I'm sorry to interrupt, but I have a question
+P What do you mean by the west? | 서부가 무엇을 말하는 거죠? | 단어의 범위나 뜻을 분명히 할 때 써요. | 곧이라는 게 언제를 말하는 거죠? | What do you mean by soon? | What do you mean by west?
+P Could you go back one slide? | 한 장 앞으로 가 주시겠어요? | 이전 화면은 go back, 다음 화면은 go to the next slide예요. | 처음으로 돌아가 주시겠어요? | Could you go back to the beginning? | Can you go back one slide?; Could you go back a slide?
+M 발표 중에 이해되지 않는 단어가 나왔습니다. 정중히 끼어들어 뜻을 물어보세요. | 끼어드는 것을 사과했다;무엇이 궁금한지 물었다 | Sorry to interrupt, but I have a question. What do you mean by active users?
+
+# 동의하고 반대하기 | 회의 날짜를 두고 의견이 갈립니다.
+A I think we should launch in March. | 3월에 출시해야 한다고 생각해요.
+B I see your point, but March is too early. | 말씀은 이해하지만 3월은 너무 일러요.
+A Why do you say that? | 왜 그렇게 생각하세요?
+B We haven't finished the tests yet. | 아직 테스트를 끝내지 못했어요.
+A What about April, then? | 그럼 4월은요?
+B I agree with that. April is safer. | 그건 동의해요. 4월이 더 안전해요.
+Q 남자가 3월에 반대한 이유는 무엇인가요? | 테스트가 끝나지 않아서 | 예산이 부족해서 | 직원이 휴가라서
+P I see your point, but March is too early. | 말씀은 이해하지만 3월은 너무 일러요. | You're wrong 대신 쓰는 정중한 반대예요. | 말씀은 이해하지만 비용이 너무 높아요. | I see your point, but the cost is too high. | I understand your point, but March is too early
+P We haven't finished the tests yet. | 아직 테스트를 끝내지 못했어요. | 반대할 때는 의견보다 사실을 근거로 대세요. | 아직 예산을 받지 못했어요. | We haven't received the budget yet. | We haven't finished testing yet; We didn't finish the tests yet
+P I agree with that. | 그건 동의해요. | agree 앞에 am을 붙이지 않아요. | 당신 의견에 동의해요. | I agree with you. | I agree; I agree with it
+R 회의 안건 | Agenda. 1) New office hours, 10 minutes, Lisa. 2) Summer event budget, 15 minutes, Kevin. 3) Questions, 5 minutes. Please read Kevin's budget file before the meeting. | 회의 전에 해야 할 일은 무엇인가요? | 예산 파일 읽기 | 행사 장소 정하기 | 질문 보내기
+M 동료가 회의를 매일 하자고 합니다. 정중히 반대하고 이유와 대안을 말하세요. | 상대의 의견을 인정했다;이유를 말했다;대안을 말했다 | I see your point, but every day is too much. We have a lot of work. How about twice a week?
+
+# 다른 사람 의견 묻기 | 조용한 참석자의 의견을 듣고 싶습니다.
+B Emma, what's your view on this? | 에마, 이 부분은 어떻게 보세요?
+A I'm not sure. The plan looks risky. | 잘 모르겠어요. 계획이 위험해 보여요.
+B Could you tell us more about that? | 그 부분을 더 말씀해 주시겠어요?
+A We only have two people for it. | 그 일에 두 명뿐이잖아요.
+B So you're saying we need more people. | 그러니까 사람이 더 필요하다는 말씀이군요.
+A Exactly. At least one more. | 맞아요. 적어도 한 명 더요.
+Q 에마가 걱정하는 것은 무엇인가요? | 인원 부족 | 예산 초과 | 일정 지연
+P What's your view on this? | 이 부분은 어떻게 보세요? | 회의에서 특정 사람의 의견을 청할 때 알맞아요. | 가격은 어떻게 보세요? | What's your view on the price? | What do you think about this?; What are your thoughts on this?
+P Could you tell us more about that? | 그 부분을 더 말씀해 주시겠어요? | 판단하기 전에 더 듣겠다는 태도를 보여 줘요. | 그 고객에 대해 더 말씀해 주시겠어요? | Could you tell us more about the client? | Can you tell us more about that?; Could you say more about that?
+P So you're saying we need more people. | 그러니까 사람이 더 필요하다는 말씀이군요. | 들은 말을 정리해 확인하는 표현이에요. | 그러니까 기다려야 한다는 말씀이군요. | So you're saying we should wait. | You're saying we need more people; So you mean we need more people
+M 회의에서 톰의 의견을 묻고, "예산이 걱정돼요"라는 답을 정리해 확인하세요. | 톰의 의견을 물었다;더 말해 달라고 했다;들은 내용을 확인했다 | Tom, what's your view on this? Could you tell us more about that? So you're saying the budget is too small.
+
+# 회의 마무리하기 | 회의 시간이 거의 끝났습니다.
+B We're almost out of time. | 시간이 거의 다 됐어요.
+A What did we decide? | 뭘 정했죠?
+B To sum up, we'll launch in April. | 정리하면 4월에 출시합니다.
+A And who is writing the plan? | 계획은 누가 쓰나요?
+B I'll write it and send it by Monday. | 제가 써서 월요일까지 보낼게요.
+B Does anyone have anything to add? | 더 하실 말씀 있는 분 계세요?
+A No, I think we're good. | 아니요, 된 것 같아요.
+Q 남자가 월요일까지 할 일은 무엇인가요? | 계획을 써서 보낸다 | 제품을 출시한다 | 회의를 다시 연다
+P We're almost out of time. | 시간이 거의 다 됐어요. | out of는 '다 떨어진' 상태예요. | 종이가 거의 다 떨어졌어요. | We're almost out of paper. | We're running out of time; We are nearly out of time
+P To sum up, we'll launch in April. | 정리하면 4월에 출시합니다. | 회의 끝에 결정을 한 문장으로 정리해요. | 정리하면 도움이 더 필요합니다. | To sum up, we need more help. | In summary, we'll launch in April; To sum up, we will launch in April
+P Does anyone have anything to add? | 더 하실 말씀 있는 분 계세요? | anyone은 단수라 does를 써요. | 질문 있는 분 계세요? | Does anyone have any questions? | Anything to add?; Does anybody have anything to add?
+M 회의를 마무리하세요. 결정 하나를 정리하고 추가할 말이 있는지 물어보세요. | 시간이 다 됐다고 했다;결정을 정리했다;추가 의견을 물었다 | We're almost out of time. To sum up, we'll move the event to June. Does anyone have anything to add?
+
+# 13주차 도전 | 제품 회의의 일부입니다. 처음 듣는 대화예요.
+A I think we should lower the price. | 가격을 낮춰야 한다고 생각해요.
+B I see your point, but our costs went up this year. | 말씀은 이해하지만 올해 비용이 올랐어요.
+A Then how do we get more customers? | 그럼 고객을 어떻게 늘리죠?
+B We could offer a free first month. | 첫 달을 무료로 제공할 수 있어요.
+A I like that. The price stays the same, but people can try it. | 좋네요. 가격은 그대로인데 써 볼 수 있잖아요.
+B Exactly. Let's test it with a small group. | 맞아요. 작은 집단으로 시험해 보죠.
+Q 두 사람이 시험하기로 한 것은 무엇인가요? | 첫 달 무료 제공 | 가격 인하 | 비용 절감
+R 회의 발췌 | Amy: The training should be online. It's cheaper. Ben: Online is cheaper, but people learn better in person. Amy: Then let's do the first day in person and the rest online. Ben: That works for me. | 에이미와 벤이 합의한 것은 무엇인가요? | 첫날만 대면으로 한다 | 전부 온라인으로 한다 | 전부 대면으로 한다
+M 에이미와 벤의 의견과 결론을 요약한 뒤, 확인할 질문을 하나 하세요. | 에이미의 의견을 말했다;벤의 의견을 말했다;결론과 질문을 말했다 | Amy said online is cheaper, but Ben said people learn better in person. To sum up, the first day will be in person. When does it start?

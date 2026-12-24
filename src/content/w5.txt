@@ -1,0 +1,91 @@
+W 일과 설명 | 시간과 일상 | 하루를 순서대로 설명하고 평일과 주말을 비교합니다.
+
+# 아침 일과 | 동료가 아침 습관을 묻습니다.
+A You're always early. What's your secret? | 항상 일찍 오시네요. 비결이 뭐예요?
+B I get up at six. | 저는 여섯 시에 일어나요.
+A Every day? Wow. | 매일요? 와.
+B Then I go for a short walk. | 그다음 짧게 산책해요.
+A Do you have breakfast? | 아침은 드세요?
+B I skip breakfast most days. | 거의 매일 아침을 걸러요.
+Q 남자가 거의 하지 않는 것은 무엇인가요? | 아침 식사 | 산책 | 일찍 일어나기
+P I get up at six. | 저는 여섯 시에 일어나요. | wake up은 잠이 깨는 것, get up은 침대에서 나오는 것이에요. | 저는 열한 시에 자요. | I go to bed at eleven. | I wake up at six; I get up at six o'clock
+P Then I go for a short walk. | 그다음 짧게 산책해요. | then으로 순서를 이어 가면 설명이 쉬워져요. | 그다음 가볍게 뛰어요. | Then I go for a short run. | Then I take a short walk
+P I skip breakfast most days. | 거의 매일 아침을 걸러요. | most days는 앞에 on 없이 문장 끝에 붙여요. | 거의 매일 커피를 마셔요. | I drink coffee most days. | I usually skip breakfast; Most days I skip breakfast
+M 자신의 아침을 세 문장으로 순서대로 말해 보세요. | 일어나는 시각을 말했다;then으로 이어 말했다;아침 식사에 대해 말했다 | I get up at seven. Then I take a shower. I skip breakfast most days.
+
+# 출퇴근 | 새 동료와 통근 이야기를 합니다.
+A How do you get to work? | 회사에 어떻게 오세요?
+B I take the subway. | 지하철을 타요.
+A How long does it take? | 얼마나 걸려요?
+B It takes about forty minutes. | 40분쯤 걸려요.
+A That's not bad. What do you do on the train? | 나쁘지 않네요. 지하철에서 뭐 하세요?
+B I listen to podcasts on the way. | 가는 길에 팟캐스트를 들어요.
+Q 남자의 출근 시간은 얼마나 되나요? | 약 40분 | 약 14분 | 약 1시간
+P I take the subway. | 지하철을 타요. | 교통수단을 이용한다고 할 때는 take를 써요. | 버스를 타요. | I take the bus. | I go by subway; I use the subway
+P It takes about forty minutes. | 40분쯤 걸려요. | 걸리는 시간은 It takes로 시작해요. | 한 시간쯤 걸려요. | It takes about an hour. | It takes around forty minutes; About forty minutes
+P I listen to podcasts on the way. | 가는 길에 팟캐스트를 들어요. | listen 뒤에는 to가 꼭 필요해요. | 가는 길에 커피를 사요. | I buy coffee on the way. | On the way, I listen to podcasts
+M 회사나 자주 가는 곳까지 어떻게 가는지, 얼마나 걸리는지, 가면서 무엇을 하는지 말해 보세요. | 교통수단을 말했다;걸리는 시간을 말했다;가면서 하는 일을 말했다 | I take the bus. It takes about thirty minutes. I read the news on the way.
+
+# 하는 일 설명하기 | 모임에서 하는 일을 묻습니다.
+A What do you do? | 무슨 일 하세요?
+B I work for a small company. | 작은 회사에서 일해요.
+A What's a normal day like? | 보통 하루가 어때요?
+B I spend a lot of time in meetings. | 회의하는 데 시간을 많이 써요.
+A That sounds tiring. | 피곤하겠어요.
+B Sometimes, but I like my team. | 가끔은요. 그래도 팀이 좋아요.
+Q 남자가 일에서 좋아하는 것은 무엇인가요? | 팀 | 회의 | 출장
+P I work for a small company. | 작은 회사에서 일해요. | 소속은 for, 장소는 at이나 in을 써요. | 병원에서 일해요. | I work at a hospital. | I work at a small company; I work in a small company
+P I spend a lot of time in meetings. | 회의하는 데 시간을 많이 써요. | spend 시간 + in 명사 또는 -ing 형태로 써요. | 요리하는 데 시간을 많이 써요. | I spend a lot of time cooking. | I spend much time in meetings; I spend lots of time in meetings
+P Sometimes, but I like my team. | 가끔은요. 그래도 팀이 좋아요. | 단점 뒤에 but으로 장점을 붙이면 대화가 밝아져요. | 가끔은요. 그래도 제 일이 좋아요. | Sometimes, but I like my job. | Sometimes. But I like my team
+M 하는 일이나 공부를 소개하고, 가장 시간을 많이 쓰는 일과 좋은 점을 말해 보세요. | 하는 일을 말했다;시간을 많이 쓰는 일을 말했다;좋은 점을 말했다 | I work for a design company. I spend a lot of time drawing. It's hard, but I like my team.
+
+# 저녁 시간 | 퇴근 후 무엇을 하는지 이야기합니다.
+A What time do you finish work? | 몇 시에 퇴근하세요?
+B I usually finish around six. | 보통 여섯 시쯤 끝나요.
+A And after that? | 그다음엔요?
+B I make dinner at home. | 집에서 저녁을 만들어 먹어요.
+B After dinner, I watch TV with my family. | 저녁 먹고 가족과 TV를 봐요.
+A Sounds like a nice evening. | 좋은 저녁이네요.
+Q 남자가 저녁 식사 뒤에 하는 일은? | 가족과 TV를 본다 | 산책을 한다 | 다시 일한다
+P I usually finish around six. | 보통 여섯 시쯤 끝나요. | usually는 일반 동사 앞에 와요. | 보통 일곱 시쯤 먹어요. | I usually eat around seven. | I usually finish at around six; I usually finish work around six
+P I make dinner at home. | 집에서 저녁을 만들어 먹어요. | cook dinner도 좋아요. 집에서는 at home이에요. | 집에서 점심을 먹어요. | I have lunch at home. | I cook dinner at home; I cook at home
+P After dinner, I watch TV with my family. | 저녁 먹고 가족과 TV를 봐요. | After 뒤에 명사만 놓으면 순서를 쉽게 말할 수 있어요. | 퇴근하고 친구들과 운동해요. | After work, I exercise with my friends. | I watch TV with my family after dinner
+R 하루 일정표 | Mina's Day. 7:00 wake up. 8:30 leave home. 9:00 to 5:30 work. 6:30 yoga class (Monday and Thursday). 8:00 dinner. 11:00 bed. | 미나가 월요일 6시 30분에 하는 일은? | 요가 수업 | 저녁 식사 | 퇴근
+M 퇴근이나 수업 후 저녁 시간을 순서대로 설명해 보세요. | 끝나는 시각을 말했다;저녁 식사를 말했다;after로 다음 일을 말했다 | I usually finish around seven. I have dinner at home. After dinner, I read a book.
+
+# 주말 이야기 | 월요일 아침, 동료가 주말을 묻습니다.
+A How was your weekend? | 주말 어땠어요?
+B It was great. I slept in on Saturday. | 좋았어요. 토요일에는 늦잠을 잤어요.
+A Lucky you! And Sunday? | 부러워요! 일요일은요?
+B I went to the beach with my kids. | 아이들과 바닷가에 갔어요.
+A Was it crowded? | 사람 많았어요?
+B Not at all. We had a good time. | 전혀요. 즐거운 시간을 보냈어요.
+Q 바닷가는 어땠나요? | 붐비지 않았다 | 사람이 많았다 | 비가 왔다
+P I slept in on Saturday. | 토요일에는 늦잠을 잤어요. | sleep in은 일부러 늦게까지 자는 것이에요. 실수로 늦잠을 자면 overslept예요. | 일요일에는 집에 있었어요. | I stayed home on Sunday. | On Saturday, I slept in; I slept late on Saturday
+P I went to the beach with my kids. | 아이들과 바닷가에 갔어요. | go의 과거형은 went예요. | 친구와 영화관에 갔어요. | I went to the movies with a friend. | I went to the beach with my children; I went to the sea with my kids
+P We had a good time. | 즐거운 시간을 보냈어요. | '재미있게 놀았다'는 played보다 had a good time이 자연스러워요. | 우리는 긴 대화를 나눴어요. | We had a long talk. | We had a great time; We had fun
+M 지난 주말에 한 일 두 가지와 느낌을 말해 보세요. | 토요일이나 일요일을 말했다;한 일 두 가지를 말했다;느낌을 말했다 | I slept in on Saturday. On Sunday, I went to a park with a friend. We had a good time.
+
+# 평일과 주말 비교 | 평일과 주말이 어떻게 다른지 이야기합니다.
+A Are your weekends busy too? | 주말도 바쁘세요?
+B No, weekends are much slower. | 아니요, 주말은 훨씬 느긋해요.
+A What's different? | 뭐가 달라요?
+B On weekdays, I eat quickly. | 평일에는 빨리 먹어요.
+B But on weekends, I take my time. | 하지만 주말에는 여유를 부려요.
+A I should do that too. | 저도 그래야겠어요.
+Q 남자의 평일 식사는 어떤가요? | 빨리 먹는다 | 천천히 먹는다 | 먹지 않는다
+P Weekends are much slower. | 주말은 훨씬 느긋해요. | 비교급을 강조할 때는 very가 아니라 much를 써요. | 평일은 훨씬 바빠요. | Weekdays are much busier. | The weekends are much slower; Weekends are a lot slower
+P On weekdays, I eat quickly. | 평일에는 빨리 먹어요. | 평일은 weekday, 주말은 weekend예요. | 평일에는 일찍 일어나요. | On weekdays, I get up early. | I eat quickly on weekdays; I eat fast on weekdays
+P On weekends, I take my time. | 주말에는 여유를 부려요. | take my time은 '서두르지 않다'라는 뜻이에요. | 주말에는 책을 읽어요. | On weekends, I read books. | I take my time on weekends; But on weekends, I take my time
+M 자신의 평일과 주말을 비교해 두 가지 차이를 말해 보세요. | 평일을 설명했다;주말을 설명했다;but으로 비교했다 | On weekdays, I get up at six, but on weekends, I sleep in. Weekends are much slower.
+
+# 5주차 도전 | 라디오에서 한 요리사를 인터뷰합니다. 처음 듣는 대화예요.
+A Chef Marco, what time does your day start? | 마르코 셰프님, 하루가 언제 시작되나요?
+B I get up at five and go to the fish market. | 다섯 시에 일어나 수산시장에 가요.
+A So early! When do you open? | 정말 일찍이네요! 가게는 언제 여나요?
+B At eleven. But on Mondays, we're closed. | 열한 시요. 하지만 월요일은 쉬어요.
+A What do you do on Mondays? | 월요일에는 뭐 하세요?
+B I never cook! My wife makes dinner. | 절대 요리 안 해요! 아내가 저녁을 만들어요.
+Q 마르코가 월요일에 하지 않는 일은 무엇인가요? | 요리 | 저녁 식사 | 휴식
+R 두 사람의 하루 | Ken starts work at 9 and takes the bus. He has lunch with his team. Rita works from home. She starts at 7 and finishes at 3. She eats lunch at her desk. | 리타에 대해 맞는 것은 무엇인가요? | 집에서 일한다 | 버스로 출근한다 | 팀과 점심을 먹는다
+M 켄과 리타의 하루에서 다른 점 두 가지를 영어로 설명해 보세요. | 두 사람을 모두 말했다;차이를 두 가지 말했다;but을 사용했다 | Ken takes the bus to work, but Rita works from home. Ken starts at nine, but Rita starts at seven.

@@ -1,0 +1,93 @@
+W 협업 종합 | 협업 | 바뀐 상황에 맞춰 우선순위를 다시 정하고 팀에 알립니다.
+
+# 변경 사항 알리기 | 고객 요청이 바뀌었습니다.
+B There's been a change of plan. | 계획이 바뀌었어요.
+A Again? What is it this time? | 또요? 이번엔 뭐예요?
+B The client wants the app in two languages. | 고객이 앱을 두 언어로 원해요.
+A That's a lot more work. | 일이 훨씬 많아지네요.
+B I know. This will affect our schedule. | 알아요. 우리 일정에 영향이 있을 거예요.
+A We should talk to the whole team. | 팀 전체와 이야기해야겠어요.
+Q 고객이 새로 요청한 것은 무엇인가요? | 두 언어 지원 | 더 빠른 출시 | 더 낮은 가격
+P There's been a change of plan. | 계획이 바뀌었어요. | 바뀐 내용을 말하기 전에 주의를 끄는 표현이에요. | 실수가 있었어요. | There's been a mistake. | There has been a change of plans; The plan has changed
+P The client wants the app in two languages. | 고객이 앱을 두 언어로 원해요. | 언어나 색상, 크기는 in으로 나타내요. | 고객이 로고를 파란색으로 원해요. | The client wants the logo in blue. | The customer wants the app in two languages
+P This will affect our schedule. | 우리 일정에 영향이 있을 거예요. | affect는 동사라 뒤에 바로 대상이 와요. | 우리 예산에 영향이 있을 거예요. | This will affect our budget. | It will affect our schedule; This is going to affect our schedule
+M 고객이 행사 인원을 두 배로 늘렸습니다. 팀에 변화와 영향을 알리세요. | 계획이 바뀌었다고 했다;무엇이 바뀌었는지 말했다;영향을 말했다 | There's been a change of plan. The client wants the event for two hundred people. This will affect our budget.
+
+# 우선순위 정하기 | 할 일이 너무 많아 순서를 정합니다.
+A We can't do everything this week. | 이번 주에 다 할 수는 없어요.
+B I agree. What's the top priority? | 동의해요. 최우선이 뭐죠?
+A The payment page. It must work by Friday. | 결제 페이지요. 금요일까지 꼭 돼야 해요.
+B Then the blog can wait. | 그럼 블로그는 나중에 해도 돼요.
+A And the newsletter? | 소식지는요?
+B Let's put it off until next week. | 다음 주로 미루죠.
+Q 이번 주에 꼭 끝내야 하는 일은 무엇인가요? | 결제 페이지 | 블로그 | 소식지
+P What's the top priority? | 최우선이 뭐죠? | 여러 일이 겹쳤을 때 가장 먼저 물을 말이에요. | 다음 단계가 뭐죠? | What's the next step? | What is our top priority?; What's our top priority?
+P The blog can wait. | 블로그는 나중에 해도 돼요. | 사물이 주어여도 '급하지 않다'는 뜻으로 써요. | 회의는 나중에 해도 돼요. | The meeting can wait. | Then the blog can wait
+P Let's put it off until next week. | 다음 주로 미루죠. | put off는 '미루다'이고 it은 가운데에 와요. | 내일로 미루죠. | Let's put it off until tomorrow. | Let's postpone it until next week; Let's delay it until next week
+M 보고서, 회식, 고객 발표가 겹쳤습니다. 최우선을 정하고 나머지를 어떻게 할지 말하세요. | 최우선을 말했다;기다려도 되는 일을 말했다;미룰 날짜를 말했다 | The top priority is the client presentation. The report can wait. Let's put the team dinner off until next week.
+
+# 인원이 줄었을 때 | 팀원 한 명이 갑자기 빠졌습니다.
+A Jim is sick, so we're one person short. | 짐이 아파서 한 명이 부족해요.
+B Who can cover for him? | 누가 대신할 수 있죠?
+A Lily can, but only in the morning. | 릴리가 되는데 오전만요.
+B Then I'll take over his calls. | 그럼 짐의 전화는 제가 이어받을게요.
+A What about his report? | 짐의 보고서는요?
+B We'll have to cut a few pages. | 몇 쪽은 줄여야 할 거예요.
+Q 짐의 전화 업무는 누가 맡나요? | 남자 | 릴리 | 여자
+P We're one person short. | 한 명이 부족해요. | short는 '모자란'이라는 뜻으로도 써요. | 의자 두 개가 부족해요. | We're two chairs short. | We are short one person; We're short by one person
+P Who can cover for him? | 누가 대신할 수 있죠? (그를) | cover for는 자리를 비운 사람의 일을 '대신하다'예요. | 저를 대신해 줄 수 있어요? | Can you cover for me? | Who can fill in for him?
+P I'll take over his calls. | 짐의 전화는 제가 이어받을게요. | take over는 하던 일을 '넘겨받다'예요. | 그녀의 프로젝트는 제가 이어받을게요. | I'll take over her project. | Then I'll take over his calls; I will take over his calls
+M 동료가 이번 주 휴가입니다. 인원이 부족하다고 알리고 일을 다시 나누세요. | 인원이 부족하다고 했다;대신할 사람을 물었다;자신이 맡을 일을 말했다 | Mina is on holiday, so we're one person short. Who can cover for her meetings? I'll take over her emails.
+
+# 팀에 공지하기 | 바뀐 계획을 팀에 글로 알리려고 합니다.
+A Have you told the team yet? | 팀에 말했어요?
+B I'm writing the message now. | 지금 메시지를 쓰고 있어요.
+A Start with the main point. | 핵심부터 쓰세요.
+B Please note that the launch is now May fifth. | 출시일이 5월 5일로 바뀌었으니 확인해 주세요.
+A Good. And what should they do? | 좋아요. 팀은 뭘 해야 하죠?
+B Please update your tasks by tomorrow. | 내일까지 각자 할 일을 수정해 주세요.
+B Everything else stays the same. | 나머지는 모두 그대로입니다.
+Q 팀원들이 내일까지 해야 할 일은 무엇인가요? | 할 일 수정 | 출시 준비 완료 | 새 계획 제안
+P Please note that the launch is now May fifth. | 출시일이 5월 5일로 바뀌었으니 확인해 주세요. | 공지에서 중요한 변경을 알릴 때 써요. | 사무실이 내일 닫으니 확인해 주세요. | Please note that the office is closed tomorrow. | Please note that the launch date is now May fifth
+P Please update your tasks by tomorrow. | 내일까지 각자 할 일을 수정해 주세요. | 공지에는 읽는 사람이 할 일을 한 문장으로 넣으세요. | 금요일까지 비밀번호를 바꿔 주세요. | Please update your password by Friday. | Please update your task list by tomorrow
+P Everything else stays the same. | 나머지는 모두 그대로입니다. | 바뀌지 않은 것을 밝히면 질문이 줄어요. | 가격은 그대로입니다. | The price stays the same. | Everything else is the same; Everything else remains the same
+R 팀 공지 | Hi all, The Monday meeting is moving to Tuesday at 10. We'll use the small room because the large one is being repaired. Please send me your questions by Monday noon. The agenda stays the same. - Ravi | 바뀌지 않은 것은 무엇인가요? | 안건 | 요일 | 회의실
+M 팀 교육 날짜가 9일에서 12일로 바뀌었습니다. 공지를 쓰세요. | 새 날짜를 알렸다;팀이 할 일을 썼다;그대로인 것을 밝혔다 | Please note that the training is now on the twelfth, not the ninth. Please update your calendar by tomorrow. Everything else stays the same.
+
+# 다른 팀에 협조 구하기 | 옆 팀의 도움이 필요합니다.
+B We could really use your team's help. | 그쪽 팀 도움이 정말 필요해요.
+A What do you need? | 뭐가 필요해요?
+B Someone who can speak Spanish. | 스페인어를 할 수 있는 사람이요.
+A For how long? | 얼마나요?
+B Just two hours a day this week. | 이번 주에 하루 두 시간만요.
+A I'll ask Carla. She might be free. | 카를라에게 물어볼게요. 시간이 될지도 몰라요.
+B In return, we can help with your event. | 대신 저희가 그쪽 행사를 도울게요.
+Q 남자의 팀에 필요한 사람은 누구인가요? | 스페인어를 하는 사람 | 행사를 준비할 사람 | 운전할 수 있는 사람
+P We could really use your team's help. | 그쪽 팀 도움이 정말 필요해요. | could use는 '있으면 좋겠다'는 뜻의 구어 표현이에요. | 조언이 정말 필요해요. | We could really use some advice. | We really need your team's help
+P Just two hours a day this week. | 이번 주에 하루 두 시간만요. | 부탁의 범위를 정확히 밝히면 승낙받기 쉬워요. | 다음 달에 일주일에 하루만요. | Just one day a week next month. | Only two hours a day this week
+P In return, we can help with your event. | 대신 저희가 그쪽 행사를 도울게요. | in return은 '보답으로, 대신'이에요. | 대신 저희가 데이터를 공유할게요. | In return, we can share our data. | In return, we'll help with your event; In return, we can help you with your event
+M 디자인팀에 도움을 요청하세요. 필요한 일, 기간, 대신 해 줄 수 있는 일을 넣으세요. | 도움이 필요하다고 했다;필요한 범위를 말했다;대신 해 줄 일을 말했다 | We could really use your team's help with a poster. Just one day this week. In return, we can help with your survey.
+
+# 프로젝트 돌아보기 | 프로젝트가 끝나고 팀이 모였습니다.
+A Let's talk about what went well. | 잘된 점을 이야기해 보죠.
+B Our communication was much better this time. | 이번에는 소통이 훨씬 좋았어요.
+A True. What was the hardest part? | 맞아요. 가장 어려웠던 건요?
+B We should have tested it earlier. | 더 일찍 테스트했어야 했어요.
+A Good lesson for next time. | 다음번을 위한 좋은 교훈이네요.
+B I couldn't have done it without you all. | 여러분이 없었다면 해내지 못했을 거예요.
+Q 남자가 아쉬워한 것은 무엇인가요? | 테스트가 늦은 것 | 소통이 부족한 것 | 사람이 적은 것
+P Our communication was much better this time. | 이번에는 소통이 훨씬 좋았어요. | 비교급 앞에 much를 넣어 강조해요. | 이번에는 결과가 훨씬 좋았어요. | Our results were much better this time. | This time, our communication was much better
+P We should have tested it earlier. | 더 일찍 테스트했어야 했어요. | should have + 과거분사는 하지 못한 일에 대한 아쉬움이에요. | 더 일찍 도움을 청했어야 했어요. | We should have asked for help earlier. | We should've tested it earlier; We should have tested earlier
+P I couldn't have done it without you all. | 여러분이 없었다면 해내지 못했을 거예요. | 공을 함께 나누는 따뜻한 마무리 인사예요. | 당신 도움이 없었다면 해내지 못했을 거예요. | I couldn't have done it without your help. | I couldn't have done it without all of you; I couldn't have done this without you all
+M 끝난 일을 돌아보세요. 잘된 점, 아쉬운 점, 감사 인사를 넣으세요. | 잘된 점을 말했다;아쉬운 점을 말했다;동료에게 감사했다 | Our planning was much better this time. We should have started earlier. I couldn't have done it without you all.
+
+# 16주차 도전 | 급하게 열린 팀 회의입니다. 처음 듣는 대화예요.
+A Two people are leaving the project this week. | 이번 주에 두 명이 프로젝트를 떠나요.
+B So we're down to four. Can we still finish by June? | 그럼 네 명이네요. 그래도 6월까지 끝낼 수 있을까요?
+A Yes, if we drop the video. The client agreed to that. | 네, 영상을 빼면요. 고객도 동의했어요.
+B Good. Then the website is the top priority. | 좋아요. 그럼 웹사이트가 최우선이네요.
+A Right. Can you take over the testing from Neil? | 맞아요. 닐의 테스트를 이어받아 줄 수 있어요?
+B Sure, but I'll need his notes by Thursday. | 네, 하지만 목요일까지 닐의 메모가 필요해요.
+Q 프로젝트에서 빠지는 일은 무엇인가요? | 영상 | 웹사이트 | 테스트
+R 업무 기록 | Plan A: 5 people, 3 tasks (guide, training, survey), done by July 31. New situation: only 3 people from July 1. The client says the guide and the training are a must. The survey can move to August. | 새 상황에서 미룰 수 있는 일은 무엇인가요? | 설문 | 안내서 | 교육
+M 업무 기록을 바탕으로 바뀐 계획을 팀에 알리는 공지를 쓰세요. | 인원이 줄었다고 했다;먼저 할 두 가지를 썼다;미룰 일과 때를 썼다 | Please note that we will have only three people from July 1. The guide and the training are the top priorities. We'll put the survey off until August.

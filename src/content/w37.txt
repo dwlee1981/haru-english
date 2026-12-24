@@ -1,0 +1,91 @@
+W 핵심 요약 | 정보 파악 | 긴 이야기에서 요지와 근거를 골라 짧게 전합니다.
+
+# 한 문장으로 말하기 | 동료가 긴 기사를 읽고 있습니다.
+A That's a long article. What's it about? | 긴 기사네요. 무슨 내용이에요?
+B Basically, cities are getting hotter than the countryside. | 요컨대 도시가 시골보다 더 더워지고 있다는 거예요.
+A Because of cars? | 자동차 때문에요?
+B Partly, but the main reason is a lack of trees. | 일부는요. 하지만 주된 이유는 나무가 부족해서래요.
+A Do they suggest anything? | 제안하는 것도 있어요?
+B Yes, planting trees on every new street. | 네, 새로 만드는 길마다 나무를 심자고요.
+Q 기사가 말하는 주된 원인은 무엇인가요? | 나무 부족 | 자동차 | 높은 건물
+P Basically, cities are getting hotter than the countryside. | 요컨대 도시가 시골보다 더 더워지고 있다는 거예요. | Basically로 시작하면 핵심만 말하겠다는 신호가 돼요. | 요컨대 사람들이 더 적게 자고 있다는 거예요. | Basically, people are sleeping less. | Basically, cities are becoming hotter than the countryside
+P The main reason is a lack of trees. | 주된 이유는 나무가 부족해서래요. | a lack of는 '~의 부족'이에요. | 주된 이유는 시간이 부족해서예요. | The main reason is a lack of time. | The main cause is a lack of trees
+P Do they suggest anything? | 제안하는 것도 있어요? | 문제만이 아니라 해결책까지 묻는 질문이에요. | 이유를 설명하기도 해요? | Do they explain the reason? | Do they have any suggestions?
+M 최근에 읽은 기사나 본 영상을 동료에게 소개하세요. 요지, 주된 이유, 제안을 한 문장씩 말하세요. | 요지를 한 문장으로 말했다;이유를 말했다;제안이나 결론을 말했다 | Basically, people are walking less than before. The main reason is a lack of safe streets. They suggest closing some roads to cars on weekends.
+
+# 핵심과 세부 구분하기 | 회의에 늦은 동료에게 요약해 줍니다.
+B Sorry I'm late. What did I miss? | 늦어서 미안해요. 제가 뭘 놓쳤죠?
+A The key point is that we're moving offices in May. | 핵심은 5월에 사무실을 옮긴다는 거예요.
+B Wow. Where's the new office? | 와. 새 사무실은 어디예요?
+A Near the river. The details aren't final yet. | 강 근처로요. 세부 사항은 아직 확정이 아니에요.
+B Is there anything I need to do? | 제가 해야 할 일이 있나요?
+A Just clean out your desk by the twentieth. | 20일까지 책상만 비우면 돼요.
+Q 지금 확정된 내용은 무엇인가요? | 5월에 사무실을 옮긴다 | 새 사무실의 자리 배치 | 이사 업체
+P What did I miss? | 제가 뭘 놓쳤죠? | 늦게 합류했을 때 요점을 부탁하는 말이에요. | 그녀가 뭐라고 했죠? | What did she say? | Did I miss anything?
+P The key point is that we're moving offices in May. | 핵심은 5월에 사무실을 옮긴다는 거예요. | The key point is that 뒤에 가장 중요한 문장 하나만 넣어요. | 핵심은 돈이 더 필요하다는 거예요. | The key point is that we need more money. | The main point is that we're moving offices in May
+P The details aren't final yet. | 세부 사항은 아직 확정이 아니에요. | 정해진 것과 아닌 것을 구분해 알려 줘요. | 날짜는 아직 확정이 아니에요. | The date isn't final yet. | The details are not final yet
+M 회의를 놓친 동료에게 요약해 주세요. 핵심은 새 고객이 생긴 것, 미정인 것은 시작일, 할 일은 자료 읽기입니다. | 핵심을 말했다;미정인 것을 말했다;할 일을 말했다 | The key point is that we have a new client. The start date isn't final yet. You just need to read the client's website by Friday.
+
+# 뉴스 듣고 전하기 | 라디오 뉴스를 들은 뒤 이야기합니다.
+A Did you hear the news about the school buses? | 학교 버스 뉴스 들었어요?
+B I only caught the end. What did they say? | 끝부분만 들었어요. 뭐라고 했어요?
+A The city is replacing all of them with electric ones. | 시에서 전부 전기 버스로 바꾼대요.
+B All of them? How soon? | 전부요? 언제까지요?
+A Within five years, starting with the oldest. | 5년 안에, 가장 오래된 것부터요.
+B Who's going to pay for it? | 비용은 누가 내고요?
+A They didn't say. | 그건 말하지 않았어요.
+Q 뉴스에서 다루지 않은 내용은 무엇인가요? | 비용을 누가 내는지 | 언제까지 바꾸는지 | 무엇부터 바꾸는지
+P I only caught the end. | 끝부분만 들었어요. | 일부만 들었다고 솔직히 말하면 상대가 채워 줘요. | 첫 부분만 들었어요. | I only caught the first part. | I just caught the end
+P The city is replacing all of them with electric ones. | 시에서 전부 전기 버스로 바꾼대요. | replace A with B는 'A를 B로 바꾸다'예요. | 우리는 종이컵을 유리컵으로 바꾸고 있어요. | We're replacing the paper cups with glass ones. | The city will replace all of them with electric ones
+P They didn't say. | 그건 말하지 않았어요. | 자료에 없는 내용은 지어내지 말고 이렇게 답해요. | 이유는 말하지 않았어요. | They didn't say why. | They didn't mention it
+M 들은 소식을 전하세요. 시립 수영장이 낡은 난방을 새것으로 바꾸려고 석 달 문을 닫습니다. 다시 여는 날짜는 발표되지 않았습니다. | 핵심을 말했다;이유를 말했다;모르는 것을 밝혔다 | The city pool is closing for three months. They're replacing the old heating with a new system. I asked about the opening date, but they didn't say.
+
+# 제목 없는 글 읽기 | 글에 어울리는 제목을 함께 찾습니다.
+B What would be a good title for this? | 이 글에 어떤 제목이 좋을까요?
+A It talks about bees, farms, and fruit prices. | 벌과 농장, 과일값 이야기가 나와요.
+B But they're all connected, right? | 하지만 다 연결되어 있잖아요?
+A Yes. Fewer bees mean less fruit and higher prices. | 네. 벌이 줄면 과일이 줄고 값이 올라요.
+B So the point isn't really about bees. | 그럼 요점은 사실 벌이 아니네요.
+A Right, it's about what we pay for losing them. | 맞아요, 벌을 잃은 대가에 관한 거예요.
+Q 글의 요점은 무엇인가요? | 벌이 줄어서 생기는 비용 | 벌을 키우는 방법 | 과일 농장의 역사
+P It talks about bees, farms, and fruit prices. | 벌과 농장, 과일값 이야기가 나와요. | 글이나 책이 주어일 때도 talk about을 쓸 수 있어요. | 음식과 가족, 기억 이야기가 나와요. | It talks about food, family, and memory. | It is about bees, farms, and fruit prices
+P Fewer bees mean less fruit and higher prices. | 벌이 줄면 과일이 줄고 값이 올라요. | A means B로 원인과 결과를 압축해요. | 차가 줄면 공기가 더 깨끗해져요. | Fewer cars mean cleaner air. | Fewer bees means less fruit and higher prices
+P The point isn't really about bees. | 요점은 사실 벌이 아니에요. | 소재와 요점을 구분할 때 쓰는 말이에요. | 문제는 사실 돈이 아니에요. | The problem isn't really about money. | The point is not really about bees
+R 제목 없는 기사 | A small town in Norway gives every new baby a tree. Parents plant it in the town forest, and the child visits it each birthday. The forest now has 3,000 trees. But the mayor says the real result is something else: young people who leave for college often come back. | 시장이 말하는 진짜 성과는 무엇인가요? | 젊은이들이 마을로 돌아온다 | 숲에 나무가 많아졌다 | 아기가 더 많이 태어난다
+M 읽은 글의 핵심을 한 문장으로, 근거를 두 가지로 전하세요. 제목은 말하지 마세요. | 핵심을 한 문장으로 말했다;첫째 근거를 말했다;둘째 근거를 말했다 | The key point is that a simple tradition can bring people back home. In one town, every baby gets a tree and visits it each birthday. The mayor says young people who leave often return.
+
+# 길이를 줄여 말하기 | 발표 내용을 1분으로 줄이려고 합니다.
+A Your summary is longer than the article! | 요약이 기사보다 길잖아요!
+B I know. I don't know what to cut. | 그러게요. 뭘 빼야 할지 모르겠어요.
+A Ask yourself if the reader needs each number. | 독자에게 숫자 하나하나가 필요한지 자문해 보세요.
+B Probably just one or two of them. | 아마 한두 개만요.
+A Then leave out the rest. | 그럼 나머지는 빼세요.
+B In short, the plan saves money but takes longer. | 간단히 말해 그 계획은 돈은 아끼지만 더 오래 걸린다.
+Q 여자의 조언은 무엇인가요? | 꼭 필요한 숫자만 남기기 | 숫자를 모두 넣기 | 기사를 다시 읽기
+P I don't know what to cut. | 뭘 빼야 할지 모르겠어요. | cut은 글이나 예산에서 '덜어 내다'예요. | 뭘 더해야 할지 모르겠어요. | I don't know what to add. | I'm not sure what to cut
+P Leave out the rest. | 나머지는 빼세요. | the rest는 '그 밖의 나머지'예요. | 이름은 빼세요. | Leave out the names. | Then leave out the rest; Leave the rest out
+P In short, the plan saves money but takes longer. | 간단히 말해 그 계획은 돈은 아끼지만 더 오래 걸려요. | In short는 말한 내용을 짧게 묶을 때 써요. | 간단히 말해 영화는 길지만 훌륭해요. | In short, the movie is long but great. | In short, the plan is cheaper but slower
+M 좋아하는 영화나 책의 줄거리를 세 문장으로 줄여 말하세요. 마지막 문장은 In short로 시작하세요. | 배경을 말했다;핵심 사건을 말했다;한 문장으로 묶었다 | An old man lives alone and hates his neighbors. Then a young family moves in and keeps asking for help. In short, it's about how a small favor can change a life.
+
+# 요약 확인받기 | 내가 정리한 내용이 맞는지 묻습니다.
+B Let me check if I got the main idea. | 요지를 제대로 이해했는지 확인할게요.
+A Sure, go on. | 네, 말씀하세요.
+B You're saying the problem is trust, not money. | 문제는 돈이 아니라 신뢰라는 말씀이죠.
+A Mostly. Money matters, but trust comes first. | 대체로요. 돈도 중요하지만 신뢰가 먼저예요.
+B So both, but in that order. | 그러니까 둘 다인데, 그 순서대로요.
+A Exactly. You put it better than I did. | 맞아요. 저보다 더 잘 정리하셨네요.
+Q 여자의 의견은 무엇인가요? | 신뢰가 돈보다 먼저다 | 돈은 중요하지 않다 | 돈이 신뢰보다 먼저다
+P Let me check if I got the main idea. | 요지를 제대로 이해했는지 확인할게요. | if는 여기서 '~인지'라는 뜻이에요. | 제가 이름을 제대로 들었는지 확인할게요. | Let me check if I got your name right. | Let me see if I got the main idea
+P You're saying the problem is trust, not money. | 문제는 돈이 아니라 신뢰라는 말씀이죠. | 상대의 말을 내 말로 바꿔 확인하는 표현이에요. | 답이 '아니요'가 아니라 '아직'이라는 말씀이죠. | You're saying the answer is not yet, not no. | So you're saying the problem is trust, not money
+P You put it better than I did. | 저보다 더 잘 정리하셨네요. | 상대의 요약을 칭찬하는 말이에요. | 저보다 더 잘 아시네요. | You know it better than I do. | You said it better than I did
+M 상대가 '운동은 시간보다 꾸준함이 중요하다'고 길게 설명했습니다. 요지를 정리해 맞는지 확인하세요. | 확인하겠다고 했다;요지를 말했다;맞는지 물었다 | Let me check if I got the main idea. You're saying that exercising often matters more than exercising for a long time. So ten minutes every day is better than two hours on Sunday. Is that right?
+
+# 37주차 도전 | 짧은 라디오 뉴스입니다. 처음 듣는 말이에요.
+A Now, local news. The old cinema on Bridge Street will not become a parking lot after all. | 지역 소식입니다. 브리지가의 옛 극장이 결국 주차장이 되지 않게 되었습니다.
+A More than four thousand people signed a letter asking the city to save it. | 4천 명이 넘는 시민이 극장을 지켜 달라는 편지에 서명했습니다.
+A The city has agreed to turn the building into an arts center. | 시는 건물을 예술 센터로 바꾸기로 했습니다.
+A Work will begin next spring and should take about a year. | 공사는 내년 봄에 시작되어 1년쯤 걸릴 예정입니다.
+A Until then, the building will stay closed. | 그때까지 건물은 닫혀 있습니다.
+Q 이 뉴스의 핵심은 무엇인가요? | 옛 극장이 예술 센터로 바뀐다 | 옛 극장이 주차장이 된다 | 옛 극장이 다시 영화를 상영한다
+R 짧은 기사 | Researchers followed 1,200 office workers for two years. Those who took a real lunch break, away from their desks, reported 20% less stress. Surprisingly, the length of the break did not matter much. Even fifteen minutes helped, as long as people left their screens. | 연구가 밝힌 중요한 조건은 무엇인가요? | 화면에서 떨어지는 것 | 한 시간 이상 쉬는 것 | 동료와 함께 먹는 것
+M 읽은 기사를 점심을 책상에서 먹는 동료에게 요약해 주세요. 핵심 한 문장과 근거 두 가지를 넣으세요. | 핵심을 한 문장으로 말했다;근거 두 가지를 말했다;동료의 상황과 연결했다 | Basically, you should eat lunch away from your desk. A two-year study found that people who did had twenty percent less stress. Even fifteen minutes helped. The point isn't really about time. It's about leaving your screen.

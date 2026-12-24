@@ -1,0 +1,79 @@
+# 하루 영어
+
+한국어 사용자를 위한 생활 영어 학습 웹앱입니다. 휴대폰과 PC 브라우저에서 같은 화면을 쓰고, 홈 화면에 설치할 수 있습니다.
+
+- 52주 과정. 생활 영어(1~8주), 업무 영어(9~16주), 여행과 관계, 설명과 요약, 의견과 협상, 종합 프로젝트(49~52주)
+- 수업 364개, 표현 936개, 문장마다 음원
+- 듣기 → 새 표현 → 단어 바꿔 말하기 → 역할극 → (읽기) → 실전 과제
+- 배운 표현은 1·3·7·14·30·60일 간격으로 복습
+- 로그인 없이 사용 가능. 로그인하면 기기 간 기록이 자동으로 합쳐짐
+
+## 실행
+
+Node.js 22.18 이상이 필요합니다.
+
+```sh
+npm ci
+npm run dev
+```
+
+| 명령 | 하는 일 |
+|---|---|
+| `npm test` | 콘텐츠 검수, 채점·복습·병합 규칙 시험 |
+| `npm run e2e` | Edge로 전체 흐름 시험(모의 서버 사용). Chrome은 `E2E_BROWSER=chrome` |
+| `npm run fonts` | 화면과 수업에 쓰인 글자만 담아 글꼴 다시 만들기 |
+| `npm run build` | 타입 검사 후 `dist` 생성 |
+| `npm run deploy` | 시험, 빌드, Cloudflare 배포 |
+
+## 기기 간 이어하기 (Supabase)
+
+1. Supabase SQL Editor에서 [sync.sql](sync.sql)을 실행합니다. 이미 `study_backups` 테이블이 있으면 건너뜁니다.
+2. `.env.local`에 공개용 값 두 개를 넣고 다시 빌드합니다. `VITE_`로 시작하는 값은 누구나 볼 수 있으므로 비밀 키를 넣지 마세요.
+
+```dotenv
+VITE_SUPABASE_URL=https://YOUR_PROJECT.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=YOUR_PUBLISHABLE_KEY
+```
+
+3. Supabase의 Authentication > URL Configuration에서 Site URL과 Redirect URLs에 배포 주소를 넣습니다. 가입 확인과 비밀번호 재설정 메일의 링크에 쓰입니다.
+4. 혼자 쓴다면 계정을 만든 뒤 신규 가입을 꺼 두세요.
+
+기록은 먼저 기기에 저장되고, 로그인한 동안 자동으로 서버와 합쳐집니다. 무료 프로젝트는 약 1주일 쓰지 않으면 정지될 수 있습니다. 정지되어도 학습은 되며, Supabase 대시보드에서 프로젝트를 다시 켜면 기기의 기록이 합쳐집니다.
+
+## 배포 (Cloudflare Workers 정적 자산)
+
+```sh
+npx wrangler login
+npm run deploy
+```
+
+처음 배포할 때 계정의 `workers.dev` 하위 도메인을 정하라는 안내가 나올 수 있습니다. 이후에는 `npm run deploy`만 실행하면 됩니다. 앱 이름은 [wrangler.jsonc](wrangler.jsonc)의 `name`에서 바꿉니다.
+
+## 수업 고치기
+
+`src/content/w1.txt`~`w52.txt`에 주차별 수업이 들어 있습니다. 줄 첫 글자가 종류를 뜻합니다.
+
+| 표시 | 내용 |
+|---|---|
+| `W` | 주제 \| 단원 \| 소개 (`year.json`과 같아야 함) |
+| `#` | 수업 제목 \| 상황 |
+| `A`, `B` | 대사 \| 해석 (A는 여성, B는 남성 음성) |
+| `Q` | 질문 \| 정답 \| 오답 \| 오답 |
+| `P` | 표현 \| 뜻 \| 설명 \| 바꿔 말할 뜻 \| 바꾼 문장 \| 다른 정답(세미콜론으로 구분) |
+| `R` | 제목 \| 글 \| 질문 \| 정답 \| 오답 \| 오답 |
+| `M` | 과제 \| 점검 항목(세미콜론으로 구분) \| 예시 답안 |
+
+고친 뒤 `npm run fonts`와 음원 만들기를 실행하고 `npm test`로 누락을 확인합니다. 음성 도구는 용량이 커서 앱 의존성에 넣지 않았습니다. 별도 폴더에 설치하고 `TTS_DIR`로 알려 주세요. 첫 실행 때 약 330MB 모델을 내려받습니다.
+
+```sh
+npm i --prefix ../tts kokoro-js @breezystack/lamejs
+TTS_DIR=../tts npm run audio
+```
+
+양이 많으면 `node scripts/make-audio.mjs 0/6`부터 `5/6`까지 여섯 개를 함께 실행합니다. 바뀐 문장의 예전 음원은 `npm test`가 알려 주니 지우세요.
+
+음성은 [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)(Apache-2.0)으로 만들었습니다. 글꼴은 Jua, Gowun Dodum, Nunito이며 라이선스(OFL)는 `src/fonts`에 있습니다.
+
+## 개인정보
+
+직접 쓴 답변과 음성은 저장하거나 앱 서버로 보내지 않습니다. 말하기의 음성 인식은 동의한 뒤에만 켜지며, 브라우저에 따라 음성이 Google이나 Apple로 전송될 수 있습니다.

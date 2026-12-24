@@ -1,0 +1,93 @@
+W 진행 보고 | 업무 소통 | 어디까지 했는지, 무엇이 막혔는지, 무엇이 필요한지 보고합니다.
+
+# 현재 상황 말하기 | 아침 회의에서 진행 상황을 묻습니다.
+A How's the report coming along? | 보고서는 어떻게 되어 가요?
+B It's going well. I'm about halfway through. | 잘되고 있어요. 절반쯤 했어요.
+A Good. What's left? | 좋아요. 뭐가 남았죠?
+B I still need to add the charts. | 아직 차트를 넣어야 해요.
+A Can you finish today? | 오늘 끝낼 수 있어요?
+B Yes, I'm on track to finish by five. | 네, 다섯 시까지 예정대로 끝낼 수 있어요.
+Q 보고서에서 남은 일은 무엇인가요? | 차트 넣기 | 자료 모으기 | 제목 정하기
+P I'm about halfway through. | 절반쯤 했어요. | 진행 정도를 한마디로 말할 수 있어요. | 거의 끝나 가요. | I'm almost finished. | I'm halfway through; I'm about half done
+P I still need to add the charts. | 아직 차트를 넣어야 해요. | still need to는 남은 일을 말할 때 써요. | 아직 숫자를 확인해야 해요. | I still need to check the numbers. | I still have to add the charts
+P I'm on track to finish by five. | 다섯 시까지 예정대로 끝낼 수 있어요. | on track은 '계획대로 가고 있는' 상태예요. | 금요일까지 예정대로 끝낼 수 있어요. | I'm on track to finish by Friday. | I'm on track to finish by five o'clock; I should finish by five
+M 맡은 일의 진행 정도, 남은 일, 끝나는 때를 보고하세요. | 진행 정도를 말했다;남은 일을 말했다;끝나는 때를 말했다 | It's going well. I'm about halfway through. I still need to check the numbers, but I'm on track to finish by Thursday.
+
+# 일일 회의 | 팀이 돌아가며 짧게 보고합니다.
+A Who wants to go first? | 누가 먼저 할래요?
+B I can. Yesterday I finished the design. | 제가 할게요. 어제 디자인을 끝냈어요.
+A Nice work! And today? | 수고했어요! 오늘은요?
+B Today I'm working on the login page. | 오늘은 로그인 페이지를 작업해요.
+A Any problems? | 문제는 없어요?
+B Nothing is blocking me right now. | 지금은 막히는 게 없어요.
+Q 남자가 오늘 하는 일은 무엇인가요? | 로그인 페이지 | 디자인 마무리 | 고객 회의
+P Yesterday I finished the design. | 어제 디자인을 끝냈어요. | yesterday가 있으면 have finished가 아니라 과거형을 써요. | 어제 고객을 만났어요. | Yesterday I met the client. | I finished the design yesterday
+P Today I'm working on the login page. | 오늘은 로그인 페이지를 작업해요. | work on은 진행 중인 일을 말할 때 써요. | 오늘은 발표 자료를 작업해요. | Today I'm working on the presentation. | I'm working on the login page today
+P Nothing is blocking me right now. | 지금은 막히는 게 없어요. | 막히는 일이 있으면 I'm blocked by로 말해요. | 지금은 걱정되는 게 없어요. | Nothing is worrying me right now. | I have no blockers right now; Nothing's blocking me at the moment
+M 일일 회의에서 어제 한 일, 오늘 할 일, 막히는 점을 말하세요. | 어제 한 일을 말했다;오늘 할 일을 말했다;막히는 점이 있는지 말했다 | Yesterday I finished the report. Today I'm working on the slides. Nothing is blocking me right now.
+
+# 문제 보고하기 | 예상하지 못한 문제가 생겼습니다.
+B We've run into a problem. | 문제가 생겼어요.
+A What happened? | 무슨 일이에요?
+B The supplier can't deliver on time. | 공급 업체가 제때 납품할 수 없대요.
+A How long is the delay? | 얼마나 늦어지나요?
+B It may take three more days. | 사흘 더 걸릴 수도 있어요.
+A Okay. Does the client know? | 알겠어요. 고객도 아나요?
+B Not yet. I wanted to tell you first. | 아직이요. 먼저 말씀드리고 싶었어요.
+Q 문제의 원인은 무엇인가요? | 공급 업체의 납품 지연 | 고객의 주문 취소 | 직원의 결근
+P We've run into a problem. | 문제가 생겼어요. | run into a problem은 '문제에 부딪히다'예요. | 몇 가지 문제가 생겼어요. | We've run into some problems. | We ran into a problem; We have a problem
+P The supplier can't deliver on time. | 공급 업체가 제때 납품할 수 없대요. | on time은 정해진 시각에, in time은 늦지 않게라는 뜻이에요. | 저희가 제때 끝낼 수 없어요. | We can't finish on time. | The supplier can't deliver it on time; The supplier is unable to deliver on time
+P It may take three more days. | 사흘 더 걸릴 수도 있어요. | 확실하지 않을 때는 will 대신 may나 might를 써요. | 한 주 더 걸릴 수도 있어요. | It may take one more week. | It might take three more days; It could take three more days
+M 시스템 오류로 작업이 늦어지고 있습니다. 상사에게 문제와 예상 지연을 보고하세요. | 문제가 생겼다고 했다;원인을 말했다;얼마나 늦는지 말했다 | We've run into a problem. The system isn't working. It may take two more days.
+
+# 도움 요청하기 | 혼자 해결하기 어려운 일이 있습니다.
+B I'm stuck on this part. | 이 부분에서 막혔어요.
+A Let me see. What have you tried? | 볼게요. 뭘 해 봤어요?
+B I've already checked the settings. | 설정은 이미 확인했어요.
+A Hmm, maybe it's the account. | 음, 계정 문제일 수도 있어요.
+B Could you give me a hand with it? | 좀 도와주실 수 있어요?
+A Sure. Give me five minutes. | 그럼요. 5분만 주세요.
+Q 남자가 이미 해 본 것은 무엇인가요? | 설정 확인 | 계정 변경 | 다시 시작
+P I'm stuck on this part. | 이 부분에서 막혔어요. | 어디에서 막혔는지 on 뒤에 구체적으로 말해요. | 마지막 단계에서 막혔어요. | I'm stuck on the last step. | I got stuck on this part; I'm stuck here
+P I've already checked the settings. | 설정은 이미 확인했어요. | 해 본 일을 말하면 도움을 더 빨리 받아요. | IT팀에는 이미 물어봤어요. | I've already asked the IT team. | I already checked the settings; I have checked the settings already
+P Could you give me a hand with it? | 좀 도와주실 수 있어요? | give a hand는 '일손을 보태다'예요. | 이 상자 좀 도와주실 수 있어요? | Could you give me a hand with this box? | Can you give me a hand with it?; Could you help me with it?
+R 작업 현황 | Project Update. Design: done. Text: 80% done, waiting for Maria. Photos: not started, no photographer yet. Launch date: June 20. We need help with photos this week. | 아직 시작하지 못한 것은 무엇인가요? | 사진 | 디자인 | 글
+M 표 만들기에서 막혔습니다. 해 본 일을 말하고 도움을 요청하세요. | 막힌 부분을 말했다;해 본 일을 말했다;도움을 요청했다 | I'm stuck on this table. I've already tried a new file. Could you give me a hand with it?
+
+# 일정 다시 잡기 | 예정보다 늦어져 새 계획이 필요합니다.
+A Are we still on schedule? | 아직 일정대로인가요?
+B No, we're two days behind schedule. | 아니요, 일정보다 이틀 늦었어요.
+A What's your plan? | 계획이 뭐예요?
+B We're going to test and write at the same time. | 테스트와 작성을 동시에 하려고요.
+A Will that be enough? | 그걸로 충분할까요?
+B Yes, we can make up the time by Friday. | 네, 금요일까지 만회할 수 있어요.
+Q 팀은 지연을 어떻게 해결하려고 하나요? | 두 가지 일을 동시에 한다 | 마감일을 늦춘다 | 사람을 더 뽑는다
+P We're two days behind schedule. | 일정보다 이틀 늦었어요. | 빠를 때는 ahead of schedule이라고 해요. | 일정보다 하루 빨라요. | We're one day ahead of schedule. | We are behind schedule by two days
+P We're going to test and write at the same time. | 테스트와 작성을 동시에 하려고요. | at the same time은 두 일을 함께 할 때 문장 끝에 와요. | 디자인과 제작을 동시에 하려고요. | We're going to design and build at the same time. | We'll test and write at the same time
+P We can make up the time by Friday. | 금요일까지 만회할 수 있어요. | make up the time은 늦은 시간을 '메우다'예요. | 다음 주까지 만회할 수 있어요. | We can make up the time by next week. | We can catch up by Friday
+M 프로젝트가 사흘 늦었습니다. 상황과 만회할 방법을 보고하세요. | 얼마나 늦었는지 말했다;해결 방법을 말했다;언제까지 만회할지 말했다 | We're three days behind schedule. Two people are going to work on it at the same time. We can make up the time by next Wednesday.
+
+# 완료 보고하기 | 맡은 일을 끝내고 결과를 알립니다.
+B Good news. The project is finally done. | 좋은 소식이에요. 프로젝트가 드디어 끝났어요.
+A Great! How did it go? | 잘됐네요! 어땠어요?
+B It went better than expected. | 예상보다 잘됐어요.
+A Did we stay within the budget? | 예산 안에서 했나요?
+B Yes, we even saved a little money. | 네, 돈을 조금 아끼기까지 했어요.
+A Excellent. What are the next steps? | 훌륭해요. 다음 단계는요?
+B I'll share the results with everyone tomorrow. | 내일 모두에게 결과를 공유할게요.
+Q 비용은 어떻게 되었나요? | 예산보다 적게 들었다 | 예산을 넘었다 | 아직 모른다
+P The project is finally done. | 프로젝트가 드디어 끝났어요. | finally는 be동사 뒤에 와요. | 보고서가 드디어 준비됐어요. | The report is finally ready. | The project is finally finished; The project is finally complete
+P It went better than expected. | 예상보다 잘됐어요. | than 뒤에 expected만 써도 완전한 표현이에요. | 예상보다 오래 걸렸어요. | It took longer than expected. | It went better than we expected
+P I'll share the results with everyone tomorrow. | 내일 모두에게 결과를 공유할게요. | share A with B 순서로 써요. | 오늘 팀에 파일을 공유할게요. | I'll share the file with the team today. | I'll share the results with everybody tomorrow
+M 행사가 끝났습니다. 결과가 어땠는지, 다음에 무엇을 할지 보고하세요. | 끝났다고 했다;결과를 평가했다;다음 할 일을 말했다 | The event is finally done. It went better than expected. I'll share the photos with everyone on Monday.
+
+# 11주차 도전 | 팀 회의 녹음의 일부입니다. 처음 듣는 대화예요.
+A Let's start with the app. Where are we? | 앱부터 시작하죠. 어디까지 됐어요?
+B The screens are done, but we've run into a problem with payments. | 화면은 끝났는데 결제에 문제가 생겼어요.
+A Is it serious? | 심각한가요?
+B It works on phones, but not on tablets. | 휴대폰에서는 되는데 태블릿에서는 안 돼요.
+A What do you need? | 뭐가 필요해요?
+B I need someone from Kate's team for two days. | 케이트 팀에서 이틀 동안 한 사람이 필요해요.
+Q 결제 기능의 현재 상태는 어떤가요? | 태블릿에서만 안 된다 | 휴대폰에서만 안 된다 | 어디서도 안 된다
+R 주간 보고 | This week we finished 8 of 10 tasks. The two open tasks are the user guide and the final test. The guide is late because the screens changed. We can finish both by Tuesday if Jim joins us on Monday. | 화요일까지 끝내려면 무엇이 필요한가요? | 월요일에 짐이 합류하는 것 | 화면을 다시 바꾸는 것 | 할 일을 두 개 줄이는 것
+M 주간 보고 내용을 상사에게 말로 요약하세요. 문제와 필요한 도움을 넣으세요. | 진행 정도를 말했다;늦은 이유를 말했다;필요한 도움을 말했다 | We finished eight of ten tasks. The guide is late because the screens changed. If Jim joins us on Monday, we can finish by Tuesday.

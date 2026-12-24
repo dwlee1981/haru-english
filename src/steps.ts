@@ -1,0 +1,30 @@
+import type { Lesson, Phrase } from './course'
+import type { Doc } from './doc'
+
+export type Step =
+  | { kind: 'listen' } | { kind: 'learn'; phrase: Phrase } | { kind: 'recall'; phrase: Phrase }
+  | { kind: 'role' } | { kind: 'read' } | { kind: 'mission' }
+
+/** 수업을 작은 단계로 나눈다. 순서가 고정되어 있어 단계 번호만 저장해도 같은 자리에서 이어진다. */
+export function stepsOf(l: Lesson, all: Lesson[]): Step[] {
+  const steps: Step[] = [{ kind: 'listen' }]
+  if (l.phrases.length) {
+    // 바로 따라 하지 않고 다른 표현을 거친 뒤 떠올리도록 섞는다.
+    steps.push(...l.phrases.map(phrase => ({ kind: 'learn' as const, phrase })), ...l.phrases.map(phrase => ({ kind: 'recall' as const, phrase })), { kind: 'role' })
+  } else {
+    all.filter(x => x.week === l.week && x.phrases.length).forEach((x, i) => steps.push({ kind: 'recall', phrase: x.phrases[(i * 2) % x.phrases.length] }))
+  }
+  if (l.read) steps.push({ kind: 'read' })
+  steps.push({ kind: 'mission' })
+  return steps
+}
+
+/** 오늘 이어서 할 수업: 하다 만 수업 → 시작 위치 이후 첫 미완료 → 처음부터 첫 미완료 */
+export function nextLesson(doc: Doc, all: Lesson[]): Lesson | undefined {
+  const open = all.filter(l => !doc.lessons[l.id]?.done)
+  const half = open.filter(l => (doc.lessons[l.id]?.step ?? 0) > 0).sort((a, b) => doc.lessons[b.id].at - doc.lessons[a.id].at)[0]
+  if (half) return half
+  const start = Math.max(0, all.findIndex(l => l.id === doc.settings.start))
+  return open.find(l => all.indexOf(l) >= start) ?? open[0]
+}
+export const reviewCap = (goal: number) => goal === 10 ? 4 : goal === 20 ? 8 : 12

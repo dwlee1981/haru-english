@@ -1,0 +1,92 @@
+W 체크인 | 여행 | 체크인하고 시설과 규칙을 물으며 불편을 해결합니다.
+
+# 체크인하기 | 호텔 프런트에 도착했습니다.
+A Good evening. Do you have a reservation? | 안녕하세요. 예약하셨나요?
+B Yes, it's under the name Park. | 네, 박이라는 이름으로 했어요.
+A May I see your passport, please? | 여권을 보여 주시겠어요?
+B Here you go. Is breakfast included? | 여기요. 아침 식사가 포함인가요?
+A Yes, it's served from seven to ten. | 네, 7시부터 10시까지 제공됩니다.
+A You're in room five oh three. Here's your key. | 503호입니다. 열쇠 여기 있어요.
+Q 아침 식사는 몇 시까지 먹을 수 있나요? | 10시 | 7시 | 11시
+P It's under the name Park. | 박이라는 이름으로 했어요. | 예약자 이름을 말할 때 under를 써요. | 김이라는 이름으로 했어요. | It's under the name Kim. | It's under Park; The reservation is under the name Park
+P Is breakfast included? | 아침 식사가 포함인가요? | 요금에 들어 있는지 물을 때 is included를 써요. | 와이파이가 포함인가요? | Is Wi-Fi included? | Does it include breakfast?
+P It's served from seven to ten. | 7시부터 10시까지 제공됩니다. | 식사는 '제공되는' 것이라 served라고 해요. | 저녁은 6시부터 9시까지 제공됩니다. | Dinner is served from six to nine. | Breakfast is served from seven to ten
+M 호텔에 도착했습니다. 예약자 이름을 말하고 아침 식사 포함 여부와 시간을 물어보세요. | 예약자 이름을 말했다;포함인지 물었다;시간을 물었다 | Hi, I have a reservation. It's under the name Lee. Is breakfast included? What time is it served?
+
+# 시설 묻기 | 짐을 풀고 호텔 시설을 묻습니다.
+B Is there a gym I can use? | 제가 쓸 수 있는 헬스장이 있나요?
+A Yes, it's open twenty-four hours. | 네, 24시간 열려 있어요.
+B How do I get in? | 어떻게 들어가나요?
+A Just use your room key. | 방 열쇠를 쓰시면 돼요.
+B And where can I wash some clothes? | 옷은 어디서 빨 수 있나요?
+A There's a laundry room in the basement. | 지하에 세탁실이 있어요.
+Q 헬스장에 들어가려면 무엇이 필요한가요? | 방 열쇠 | 직원의 안내 | 별도 입장권
+P Is there a gym I can use? | 제가 쓸 수 있는 헬스장이 있나요? | 명사 뒤에 I can use를 바로 붙여 꾸며요. | 제가 쓸 수 있는 컴퓨터가 있나요? | Is there a computer I can use? | Do you have a gym I can use?
+P How do I get in? | 어떻게 들어가나요? | get in은 닫힌 곳에 '들어가다'예요. | 밖으로 어떻게 나가나요? | How do I get out? | How can I get in?
+P Where can I wash some clothes? | 옷은 어디서 빨 수 있나요? | Where can I ~?로 할 수 있는 장소를 물어요. | 가방은 어디에 맡길 수 있나요? | Where can I leave my bags? | And where can I wash some clothes?; Where can I do my laundry?
+M 숙소 직원에게 수영장이 있는지, 언제 여는지, 수건은 어디서 받는지 물어보세요. | 시설이 있는지 물었다;여는 시간을 물었다;수건 받는 곳을 물었다 | Is there a pool I can use? What time does it open? And where can I get some towels?
+
+# 방에 문제가 있을 때 | 방에서 프런트로 전화합니다.
+A Front desk. How can I help you? | 프런트입니다. 무엇을 도와드릴까요?
+B The heater in my room isn't working. | 방 난방기가 작동하지 않아요.
+A I'm sorry. I'll send someone up right away. | 죄송합니다. 바로 사람을 올려 보내겠습니다.
+B Also, there's no hot water. | 그리고 온수가 안 나와요.
+A Oh dear. Would you prefer to change rooms? | 저런. 방을 바꾸시겠어요?
+B Yes, that would be better. | 네, 그게 낫겠어요.
+Q 남자는 결국 어떻게 하기로 했나요? | 방을 바꾸기 | 수리 기사를 기다리기 | 환불받기
+P The heater in my room isn't working. | 방 난방기가 작동하지 않아요. | 기계 고장은 isn't working 하나로 말할 수 있어요. | 방 전등이 작동하지 않아요. | The light in my room isn't working. | The heater in my room doesn't work
+P I'll send someone up right away. | 바로 사람을 올려 보내겠습니다. | 위층으로 보내므로 up을 붙여요. | 바로 수건을 올려 보내겠습니다. | I'll send some towels up right away. | I'll send somebody up right away
+P Would you prefer to change rooms? | 방을 바꾸시겠어요? | 둘 중 원하는 쪽을 정중히 묻는 말이에요. | 나중에 결제하시겠어요? | Would you prefer to pay later? | Would you like to change rooms?
+M 방에 도착했는데 에어컨이 고장이고 옆방이 시끄럽습니다. 프런트에 전화해 방을 바꿔 달라고 하세요. | 고장을 말했다;소음을 말했다;방을 바꿔 달라고 했다 | Hi, the air conditioner in my room isn't working. Also, the next room is very loud. Could I change rooms, please?
+
+# 규칙 확인하기 | 민박집 주인이 이용 규칙을 알려 줍니다.
+A Let me go over a few house rules. | 집 규칙 몇 가지를 알려 드릴게요.
+B Sure, go ahead. | 네, 말씀하세요.
+A Please take off your shoes at the door. | 문 앞에서 신발을 벗어 주세요.
+B Okay. Are we allowed to cook? | 네. 요리해도 되나요?
+A Yes, as long as you clean up afterward. | 네, 나중에 치우기만 하시면요.
+B Of course. Is there a curfew? | 그럼요. 통금 시간이 있나요?
+A No, but please be quiet after eleven. | 아니요, 하지만 11시 이후에는 조용히 해 주세요.
+Q 부엌을 쓰려면 무엇을 지켜야 하나요? | 쓴 뒤 치우기 | 11시 전에 끝내기 | 미리 돈 내기
+P Are we allowed to cook? | 요리해도 되나요? | be allowed to는 규칙으로 허락되는지를 물어요. | 여기에 주차해도 되나요? | Are we allowed to park here? | Can we cook here?; Is it okay to cook?
+P As long as you clean up afterward. | 나중에 치우기만 하시면요. | as long as는 '~하기만 하면'이라는 조건이에요. | 7시까지 돌아오기만 하시면요. | As long as you come back by seven. | As long as you clean up after
+P Please be quiet after eleven. | 11시 이후에는 조용히 해 주세요. | 규칙을 말할 때도 Please로 시작하면 부드러워요. | 자정 이후에는 문을 잠가 주세요. | Please lock the door after midnight. | But please be quiet after eleven
+R 숙소 이용 규칙 | Welcome to Cedar Guesthouse! Check-out is at 11. You can leave your bags in the hall until 5 p.m. The kitchen is open to guests from 8 a.m. to 9 p.m. No smoking anywhere inside. Lost keys cost $20. | 체크아웃한 뒤 짐은 언제까지 맡길 수 있나요? | 오후 5시 | 오전 11시 | 오후 9시
+M 읽은 규칙을 함께 묵을 친구에게 두 가지 이상 설명하세요. | 부엌 사용 시간을 말했다;체크아웃이나 짐을 말했다;조건을 정확히 전했다 | We're allowed to use the kitchen from eight in the morning to nine at night. Check-out is at eleven, but we can leave our bags in the hall until five.
+
+# 더 머물고 싶을 때 | 하루 더 묵으려고 합니다.
+B Would it be possible to stay one more night? | 하루 더 묵는 것이 가능할까요?
+A Let me see. Your room is booked tomorrow. | 볼게요. 손님 방은 내일 예약이 되어 있네요.
+B Do you have anything else? | 다른 방이 있나요?
+A Yes, but you'd have to move to a smaller room. | 네, 하지만 더 작은 방으로 옮기셔야 해요.
+B That's fine with me. | 저는 괜찮아요.
+A Great. You can move your things at noon. | 좋습니다. 정오에 짐을 옮기시면 돼요.
+Q 하루 더 묵으려면 남자는 어떻게 해야 하나요? | 더 작은 방으로 옮기기 | 다른 호텔을 찾기 | 돈을 두 배로 내기
+P Would it be possible to stay one more night? | 하루 더 묵는 것이 가능할까요? | 어려울 수 있는 부탁을 아주 정중하게 꺼내는 표현이에요. | 늦게 체크아웃하는 것이 가능할까요? | Would it be possible to check out late? | Is it possible to stay one more night?
+P You'd have to move to a smaller room. | 더 작은 방으로 옮기셔야 해요. | would have to는 '그러려면 ~해야 한다'는 조건을 담아요. | 다음 주까지 기다리셔야 해요. | You'd have to wait until next week. | You would have to move to a smaller room
+P That's fine with me. | 저는 괜찮아요. | 제안된 조건을 받아들일 때 써요. | 아침 일찍도 저는 괜찮아요. | Early morning is fine with me. | It's fine with me; That's okay with me
+M 체크아웃을 오후 2시로 늦추고 싶습니다. 가능한지, 추가 요금이 있는지 묻고 조건을 받아들이세요. | 가능한지 물었다;추가 요금을 물었다;괜찮다고 했다 | Would it be possible to check out at two? Is there an extra charge? Ten dollars? That's fine with me.
+
+# 체크아웃하기 | 떠나는 날 아침, 계산을 확인합니다.
+B Hi, I'd like to check out. | 안녕하세요, 체크아웃할게요.
+A Certainly. How was your stay? | 네. 머무시는 동안 어떠셨어요?
+B Very comfortable, thank you. | 아주 편했어요, 감사합니다.
+A Here's your bill. | 계산서입니다.
+B I think there's a mistake. I didn't use the minibar. | 실수가 있는 것 같아요. 저는 미니바를 안 썼어요.
+A Let me take that off for you. I'm sorry about that. | 그건 빼 드리겠습니다. 죄송합니다.
+Q 계산서에서 잘못된 부분은 무엇인가요? | 쓰지 않은 미니바 요금 | 숙박 일수 | 아침 식사 요금
+P I'd like to check out. | 체크아웃할게요. | 짧게 끝내지 않고 I'd like to로 말하면 정중해요. | 방을 바꾸고 싶어요. | I'd like to change my room. | I would like to check out
+P I think there's a mistake. | 실수가 있는 것 같아요. | I think를 붙이면 따지는 느낌이 줄어요. | 문제가 있는 것 같아요. | I think there's a problem. | I think there is a mistake here
+P Let me take that off for you. | 그건 빼 드리겠습니다. | take off는 계산서에서 '빼다'라는 뜻도 있어요. | 그건 제가 들어 드리겠습니다. | Let me carry that for you. | I'll take that off for you
+M 체크아웃하는데 계산서에 주차비가 있습니다. 차 없이 왔다고 말하고 고쳐 달라고 하세요. | 체크아웃하겠다고 했다;잘못된 항목을 말했다;고쳐 달라고 했다 | Hi, I'd like to check out. I think there's a mistake on my bill. I didn't come by car. Could you take the parking off, please?
+
+# 22주차 도전 | 새 숙소에 도착한 손님이 설명을 듣습니다. 처음 듣는 대화예요.
+A Welcome! You're in the blue room, just up these stairs. | 환영합니다! 이 계단 바로 위 파란 방이에요.
+B Thanks. Is there anything I should know? | 감사합니다. 제가 알아야 할 것이 있나요?
+A The front door locks itself at midnight, so take your key. | 자정에 현관문이 저절로 잠기니 열쇠를 가지고 다니세요.
+B Good to know. Can I use the garden? | 알아 두면 좋겠네요. 정원을 써도 되나요?
+A Until nine. After that, the dogs are out there. | 9시까지요. 그 후에는 개들이 나와 있어요.
+B Ha, okay. I'll be inside by nine, then. | 하하, 네. 그럼 9시까지 들어올게요.
+Q 9시 이후에 정원을 쓸 수 없는 이유는 무엇인가요? | 개들이 나와 있어서 | 문이 잠겨서 | 청소를 해서
+R 객실 안내문 | Dear guest, hot water is available from 6 a.m. to 11 p.m. The rooftop is closed this week for repairs. Extra blankets are in the closet. If you check out before 7, please leave the key in the box by the door. | 아침 6시 30분에 떠나는 손님은 열쇠를 어떻게 해야 하나요? | 문 옆 상자에 넣는다 | 프런트 직원에게 준다 | 방에 두고 간다
+M 함께 묵을 친구에게 읽은 안내문의 이용 조건 두 가지를 전하세요. | 온수 시간이나 옥상을 말했다;다른 조건을 하나 더 말했다;정확하게 전했다 | There's hot water from six in the morning to eleven at night. We can't use the rooftop this week. If we leave before seven, we should put the key in the box by the door.

@@ -1,0 +1,92 @@
+W 대안 제시 | 협상 | 조건을 주고받으며 서로 받아들일 수 있는 안을 만듭니다.
+
+# 조건부로 제안하기 | 가구를 대량으로 주문하려고 합니다.
+B If we order fifty chairs, can you lower the price? | 의자 쉰 개를 주문하면 가격을 낮춰 주실 수 있나요?
+A For fifty, I could take five percent off. | 쉰 개면 5퍼센트를 깎아 드릴 수 있어요.
+B What if we also buy the tables from you? | 탁자도 여기서 사면요?
+A Then we could talk about ten. | 그러면 10퍼센트도 이야기해 볼 수 있죠.
+B That's more like it. | 이제야 이야기가 되네요.
+A But I'd need payment within thirty days. | 대신 30일 안에 결제해 주셔야 해요.
+Q 10퍼센트 할인을 받기 위한 조건은 무엇인가요? | 탁자도 사고 30일 안에 결제하기 | 의자를 100개 사기 | 현금으로 미리 내기
+P If we order fifty chairs, can you lower the price? | 의자 쉰 개를 주문하면 가격을 낮춰 주실 수 있나요? | 깎아 달라고만 하지 말고 줄 것을 if에 담으세요. | 오늘 결제하면 하나 더 주실 수 있나요? | If we pay today, can you add one more? | Can you lower the price if we order fifty chairs?
+P That's more like it. | 이제야 이야기가 되네요. | 제안이 기대에 가까워졌을 때 써요. | 그게 우리 예산에 더 가깝네요. | That's closer to our budget. | Now that's more like it
+P I'd need payment within thirty days. | 30일 안에 결제해 주셔야 해요. | I'd need으로 양보의 대가를 부드럽게 요구해요. | 내일까지 답을 주셔야 해요. | I'd need an answer by tomorrow. | But I'd need payment within thirty days
+M 카페를 운영합니다. 원두 업체에 1년 계약을 조건으로 할인을 요청하고, 상대의 조건에도 답하세요. | 줄 것을 조건으로 말했다;원하는 것을 말했다;상대 조건에 답했다 | If we sign a contract for a year, can you lower the price by ten percent? You'd need payment every two weeks? That's fine with us, if you also deliver for free.
+
+# 역제안하기 | 고객의 요구가 예산과 맞지 않습니다.
+A We'd like the whole house painted for two thousand. | 집 전체를 2천 달러에 칠하고 싶어요.
+B I'm afraid that wouldn't cover the materials. | 죄송하지만 그걸로는 재료비도 안 돼요.
+A Our budget is fixed. | 예산은 정해져 있어요.
+B How about we do the inside now and the outside next year? | 안쪽은 지금 하고 바깥쪽은 내년에 하면 어떨까요?
+A Hmm. Would you hold the price until then? | 음. 그때까지 가격을 유지해 주실 건가요?
+B If you decide by the end of this month, yes. | 이번 달 말까지 결정하시면요.
+Q 남자가 예산 문제를 푼 방법은 무엇인가요? | 일을 두 해로 나누기 | 재료를 싼 것으로 바꾸기 | 값을 반으로 깎기
+P That wouldn't cover the materials. | 그걸로는 재료비도 안 돼요. | cover는 돈이 비용을 '충당하다'예요. | 그걸로는 비행기 값도 안 돼요. | That wouldn't cover the flight. | It wouldn't cover the materials
+P Our budget is fixed. | 예산은 정해져 있어요. | 더 낼 수 없는 선을 분명히 하는 말이에요. | 날짜는 정해져 있어요. | The date is fixed. | We have a fixed budget
+P Would you hold the price until then? | 그때까지 가격을 유지해 주실 건가요? | hold the price는 가격을 '올리지 않고 묶어 두다'예요. | 금요일까지 방을 잡아 주실 건가요? | Would you hold the room until Friday? | Could you hold the price until then?
+M 손님이 500달러에 웹사이트 열 쪽을 원하지만 비용이 맞지 않습니다. 이유를 말하고 단계를 나눈 대안을 내세요. | 안 되는 이유를 말했다;나누어 하는 대안을 냈다;조건을 붙였다 | I'm afraid five hundred wouldn't cover ten pages. How about we do four pages now and the rest in the fall? If you decide by Friday, I'll hold the price until then.
+
+# 양보할 것과 지킬 것 | 협상 전에 팀끼리 준비합니다.
+A What can we give up, and what can't we? | 뭘 양보할 수 있고 뭘 못 하죠?
+B I'm flexible on the start date. | 시작일은 조정할 수 있어요.
+A And the price? | 가격은요?
+B We can go down to nine thousand, but no lower. | 9천까지는 내릴 수 있지만 그 아래는 안 돼요.
+A So nine thousand is our bottom line. | 그럼 9천이 우리 최저선이네요.
+B Right, but let's not show that too early. | 맞아요, 하지만 너무 일찍 보여 주지 말죠.
+Q 팀이 쉽게 양보할 수 있는 것은 무엇인가요? | 시작일 | 9천 아래의 가격 | 계약 기간
+P I'm flexible on the start date. | 시작일은 조정할 수 있어요. | flexible on으로 양보할 수 있는 항목을 알려요. | 색상은 조정할 수 있어요. | I'm flexible on the color. | I can be flexible on the start date
+P We can go down to nine thousand, but no lower. | 9천까지는 내릴 수 있지만 그 아래는 안 돼요. | but no lower로 한계를 딱 잘라 말해요. | 6시까지는 기다릴 수 있지만 그 이후는 안 돼요. | We can wait until six, but no later. | We can go down to nine thousand but not lower
+P Nine thousand is our bottom line. | 9천이 우리 최저선이에요. | bottom line은 더 물러설 수 없는 '마지노선'이에요. | 30일이 우리 최저선이에요. | Thirty days is our bottom line. | Our bottom line is nine thousand
+M 월세 협상을 준비합니다. 입주일은 조정 가능하고, 월세는 850달러까지, 반려동물은 꼭 허용되어야 합니다. 동거인에게 정리해 말하세요. | 조정할 수 있는 것을 말했다;금액의 한계를 말했다;꼭 지킬 것을 말했다 | I'm flexible on the move-in date. We can go up to eight hundred and fifty a month, but no higher. And the dog has to come with us. That's our bottom line.
+
+# 예산에 맞춰 다시 짜기 | 고객의 예산이 줄었습니다.
+A Our budget has been cut to six thousand. | 저희 예산이 6천으로 줄었어요.
+B Then let's look at what's essential. | 그럼 꼭 필요한 것부터 보죠.
+A We need the training, but the videos are optional. | 교육은 필요하지만 영상은 선택이에요.
+B Without the videos, it comes to sixty-five hundred. | 영상을 빼면 6,500이에요.
+A Still a little over. | 아직 조금 넘네요.
+B If we do it online instead of in person, I can make six work. | 직접 만나지 않고 온라인으로 하면 6천에 맞출 수 있어요.
+Q 예산에 맞추려고 바꾸기로 한 것은 무엇인가요? | 영상을 빼고 온라인으로 교육하기 | 교육을 빼고 영상만 만들기 | 교육 기간을 두 배로 늘리기
+P Let's look at what's essential. | 꼭 필요한 것부터 보죠. | essential은 '없어서는 안 될', 반대는 optional이에요. | 새로운 것부터 보죠. | Let's look at what's new. | Then let's look at what is essential
+P Still a little over. | 아직 조금 넘네요. | 정해진 금액을 넘었다는 뜻으로 over만 쓰기도 해요. | 아직 조금 이르네요. | Still a little early. | It's still a little over
+P I can make six work. | 6천에 맞출 수 있어요. | make ~ work는 '~으로 되게 하다'예요. | 월요일로 맞출 수 있어요. | I can make Monday work. | I can make six thousand work
+R 고객 요구와 예산표 | Client: school trip, 40 students, budget $3,000. Wants: bus ($900), museum tickets ($15 each), hot lunch ($20 each), photographer ($400), T-shirts ($12 each). Must have: bus and tickets. Sandwich lunch is $9 each. | 꼭 필요한 두 항목의 비용은 모두 얼마인가요? | 1,500달러 | 900달러 | 2,300달러
+M 읽은 예산표의 고객이 원하는 것을 모두 하면 3,180달러입니다. 3천 달러 안에서 가능한 대안을 제시하세요. | 예산을 넘는다고 했다;바꿀 항목을 말했다;꼭 필요한 것을 지켰다 | Everything together is a little over your budget. Let's look at what's essential. The bus and the tickets stay. If we have sandwiches instead of a hot lunch, we save eleven dollars per student. Then you can still have the photographer and the T-shirts.
+
+# 서로 얻는 안 만들기 | 두 가게가 주차장을 나눠 쓰려 합니다.
+B You need the parking lot in the morning, right? | 아침에 주차장이 필요하신 거죠?
+A Yes, our bakery is busiest before ten. | 네, 저희 빵집은 10시 전이 제일 바빠요.
+B And our restaurant opens at five. | 저희 식당은 5시에 열어요.
+A So we could share it and split the cost. | 그럼 함께 쓰고 비용을 나누면 되겠네요.
+B In exchange, could we use your storage room? | 그 대신 저희가 창고를 써도 될까요?
+A As long as you keep it clean, it's a deal. | 깨끗이만 쓰신다면 좋아요.
+Q 두 가게가 주차장을 함께 쓸 수 있는 이유는 무엇인가요? | 바쁜 시간이 서로 달라서 | 손님이 같아서 | 주인이 가족이라서
+P We could share it and split the cost. | 함께 쓰고 비용을 나누면 되겠네요. | split은 비용을 '나누어 내다'예요. | 피자를 시켜서 돈을 나눠 내면 되겠네요. | We could order pizza and split the bill. | So we could share it and split the cost
+P In exchange, could we use your storage room? | 그 대신 저희가 창고를 써도 될까요? | in exchange는 '맞바꾸는 조건으로'예요. | 그 대신 저희 로고를 넣어 주시겠어요? | In exchange, could you add our logo? | In return, could we use your storage room?
+P It's a deal. | 좋아요. | 조건에 합의했다는 뜻의 짧은 마무리예요. | 좋은 거래네요. | It's a good deal. | Deal; That's a deal
+M 나는 영어를, 이웃은 요리를 잘합니다. 서로 얻는 것이 있는 제안을 하고 조건을 하나 붙이세요. | 줄 수 있는 것을 말했다;대신 받을 것을 말했다;조건을 붙였다 | I could help your son with English twice a week. In exchange, could you teach me to cook? As long as we finish by eight, any evening works for me.
+
+# 결정 미루기 | 바로 답하기 어려운 제안을 받았습니다.
+A This offer is only good today. | 이 제안은 오늘만 유효해요.
+B I appreciate that, but I need to sleep on it. | 감사하지만 하룻밤 생각해 봐야겠어요.
+A What's holding you back? | 뭐가 망설여지세요?
+B The two-year contract. One year would be easier to accept. | 2년 계약이요. 1년이면 받아들이기 쉬울 텐데요.
+A Let me see if I can get that approved. | 승인받을 수 있는지 볼게요.
+B If you can, I'll sign tomorrow morning. | 된다면 내일 아침에 서명하겠습니다.
+Q 남자가 바로 서명하지 않은 이유는 무엇인가요? | 계약 기간이 너무 길어서 | 가격이 너무 비싸서 | 회사를 믿지 못해서
+P I need to sleep on it. | 하룻밤 생각해 봐야겠어요. | 급한 결정을 미룰 때 쓰는 표현이에요. | 팀과 이야기해 봐야겠어요. | I need to talk to my team. | I have to sleep on it
+P What's holding you back? | 뭐가 망설여지세요? | hold back은 앞으로 나가지 못하게 '붙잡다'예요. | 뭐가 신경 쓰이세요? | What's bothering you? | What is holding you back?
+P Let me see if I can get that approved. | 승인받을 수 있는지 볼게요. | get + 대상 + 과거분사로 '~되게 하다'를 나타내요. | 오늘 고쳐질 수 있는지 볼게요. | Let me see if I can get it fixed today. | I'll see if I can get that approved
+M 헬스장 직원이 오늘만 50% 할인이라며 1년 계약을 권합니다. 압박에 휘둘리지 말고 망설이는 이유와 바라는 조건을 말하세요. | 바로 결정하지 않겠다고 했다;망설이는 이유를 말했다;받아들일 조건을 말했다 | I appreciate the offer, but I need to sleep on it. One year is a long time, because I may move in the summer. If you can offer six months at the same price, I'll sign tomorrow.
+
+# 46주차 도전 | 밴드와 축제 담당자의 협상입니다. 처음 듣는 대화예요.
+A We can offer eight hundred for a one-hour show. | 한 시간 공연에 800달러를 드릴 수 있어요.
+B We usually get twelve hundred, and we have six people. | 저희는 보통 1,200을 받고, 여섯 명이에요.
+A Eight hundred is all I have, but the audience is five thousand. | 가진 게 800이 전부지만 관객이 5천 명이에요.
+B Could we sell our T-shirts there? | 거기서 저희 티셔츠를 팔아도 될까요?
+A Sure, and you'd keep all the money. | 그럼요, 돈은 전부 가지셔도 돼요.
+B And if you cover our hotel, we can make eight hundred work. | 그리고 호텔비를 내 주시면 800에 맞출 수 있어요.
+A Two rooms, and it's a deal. | 방 두 개, 그럼 합의예요.
+Q 밴드가 낮은 출연료를 받아들인 이유는 무엇인가요? | 티셔츠를 팔 수 있고 호텔비를 받아서 | 공연 시간을 줄여서 | 관객이 적어서
+R 고객 메일 | Hi, we love your plan, but our budget is now $7,000 instead of $10,000. We still need the opening event on May 3. We could live without the printed book, and we're flexible on the number of photos. Is there any way to make this work? - Tara | 타라가 양보할 수 없는 것은 무엇인가요? | 5월 3일 개막 행사 | 인쇄한 책 | 사진의 수
+M 책 제작이 2,000달러, 사진은 한 장에 20달러씩 100장이었습니다. 타라에게 7천 달러에 맞춘 대안을 메일로 제시하세요. | 지킬 것을 확인했다;뺄 것과 줄일 것을 썼다;조건이나 기한을 붙였다 | Hi Tara, we can make seven thousand work. The opening event stays on May third. If we leave out the printed book, that saves two thousand. If we also take fifty photos instead of a hundred, that saves another thousand. If you decide by Friday, we can hold the date.

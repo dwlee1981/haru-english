@@ -1,0 +1,92 @@
+W 협상 종합 | 협상 | 마지막 조건을 분명히 말하고, 글로 남겨 합의를 마칩니다.
+
+# 마지막 제안하기 | 여러 번 오간 협상을 끝내려 합니다.
+A We're almost there. What would it take to close this today? | 거의 다 왔네요. 오늘 마무리하려면 뭐가 필요할까요?
+B If you can do eighteen thousand, we have a deal. | 1만 8천에 해 주시면 합의입니다.
+A Eighteen five. This is my final offer. | 1만 8,500이요. 이게 제 마지막 제안이에요.
+B Would that include training for our staff? | 직원 교육이 포함되나요?
+A One full day, yes. | 하루 종일이요, 네.
+B Then I can live with that. | 그럼 받아들일 수 있겠네요.
+Q 남자가 1만 8,500을 받아들인 까닭은 무엇인가요? | 직원 교육이 포함되어서 | 예산이 늘어나서 | 다른 업체가 없어서
+P What would it take to close this today? | 오늘 마무리하려면 뭐가 필요할까요? | 상대가 원하는 마지막 조건을 직접 묻는 질문이에요. | 당신 마음을 바꾸려면 뭐가 필요할까요? | What would it take to change your mind? | What will it take to close this today?
+P This is my final offer. | 이게 제 마지막 제안이에요. | 정말 마지막일 때만 써야 힘이 있어요. | 이게 저희 마지막 가격이에요. | This is our final price. | That's my final offer
+P Would that include training for our staff? | 직원 교육이 포함되나요? | 가격이 멈추면 가격 말고 다른 가치를 물어요. | 배송이 포함되나요? | Would that include delivery? | Does that include training for our staff?
+M 중고차 값이 거의 정해졌습니다. 마무리 조건을 묻고, 가격 말고 다른 것을 하나 요청한 뒤 합의하세요. | 마무리 조건을 물었다;다른 가치를 요청했다;합의를 표시했다 | What would it take to close this today? Seven thousand two hundred is your final offer? Would that include new winter tires? Then we have a deal.
+
+# 숫자 되짚기 | 합의한 숫자를 소리 내어 확인합니다.
+B Just so we're on the same page, let me read it back. | 서로 같은 내용인지 다시 읽어 볼게요.
+A Go ahead. | 네.
+B Two hundred units at nine dollars each. | 200개, 개당 9달러고요.
+A Nine fifty. We changed that last week. | 9달러 50이요. 지난주에 바꿨어요.
+B You're right, my mistake. That makes nineteen hundred in total. | 맞네요, 제 실수예요. 그럼 총 1,900달러네요.
+A Exactly. Delivered by the thirtieth. | 정확해요. 30일까지 배송이고요.
+Q 숫자를 되짚어 발견한 것은 무엇인가요? | 개당 가격이 달랐다 | 수량이 달랐다 | 배송일이 달랐다
+P Just so we're on the same page, let me read it back. | 서로 같은 내용인지 다시 읽어 볼게요. | on the same page는 '같은 내용으로 이해한'이에요. | 서로 같은 내용인지 그걸 메일로 보낼게요. | Just so we're on the same page, I'll email it to you. | Just so we're on the same page, let me read that back
+P Two hundred units at nine dollars each. | 200개, 개당 9달러고요. | 수량 뒤에 at으로 단가를 붙여요. | 표 서른 장, 장당 12달러고요. | Thirty tickets at twelve dollars each. | Two hundred units for nine dollars each
+P That makes nineteen hundred in total. | 그럼 총 1,900달러네요. | 계산 결과는 That makes로 말해요. | 그럼 우리 다섯 명이네요. | That makes five of us. | That comes to nineteen hundred in total
+M 티셔츠 80장을 장당 11달러에 12일까지 받기로 했습니다. 상대에게 되읽고 총액까지 확인하세요. | 되읽겠다고 했다;수량과 단가를 말했다;총액과 날짜를 확인했다 | Just so we're on the same page, let me read it back. Eighty T-shirts at eleven dollars each. That makes eight hundred and eighty in total, delivered by the twelfth. Is that right?
+
+# 바뀐 조건 짚기 | 받은 계약서가 이야기한 것과 다릅니다.
+A Did you find anything in the contract? | 계약서에서 뭔가 찾으셨어요?
+B Yes. We agreed on ninety days, but this says sixty. | 네. 90일로 합의했는데 여기는 60일로 돼 있어요.
+A Oh, that must be from the old version. | 아, 예전 버전 내용인가 봐요.
+B Could you have it corrected before we sign? | 서명하기 전에 고쳐 주시겠어요?
+A Of course. Anything else? | 그럼요. 다른 건요?
+B Page four mentions a fee we never discussed. | 4쪽에 저희가 논의한 적 없는 요금이 있어요.
+Q 계약서에서 남자가 찾은 문제는 몇 가지인가요? | 두 가지 | 한 가지 | 네 가지
+P We agreed on ninety days, but this says sixty. | 90일로 합의했는데 여기는 60일로 돼 있어요. | 합의한 것과 적힌 것을 나란히 놓아 짚어요. | 5시로 합의했는데 여기는 6시로 돼 있어요. | We agreed on five, but this says six. | We agreed to ninety days, but it says sixty here
+P Could you have it corrected before we sign? | 서명하기 전에 고쳐 주시겠어요? | have + 대상 + 과거분사는 '~되게 해 두다'예요. | 금요일까지 배송되게 해 주시겠어요? | Could you have it delivered by Friday? | Can you have it corrected before we sign?
+P Page four mentions a fee we never discussed. | 4쪽에 저희가 논의한 적 없는 요금이 있어요. | a fee (that) we never discussed처럼 문장으로 명사를 꾸며요. | 메일에 제가 들어 본 적 없는 이름이 있어요. | The email mentions a name I've never heard. | There's a fee on page four that we never discussed
+M 임대 계약서에 월세가 700달러가 아니라 750달러로, 청소비가 새로 적혀 있습니다. 차이를 짚고 수정을 요청하세요. | 합의한 것과 적힌 것을 비교했다;논의하지 않은 항목을 짚었다;서명 전 수정을 요청했다 | We agreed on seven hundred, but this says seven hundred and fifty. It also mentions a cleaning fee we never discussed. Could you have it corrected before we sign?
+
+# 서면으로 확인하기 | 합의한 내용을 메일로 정리합니다.
+B I'll put everything in writing tonight. | 오늘 밤 모두 글로 정리할게요.
+A Please include the payment dates. | 결제일을 꼭 넣어 주세요.
+B Half on signing and half on delivery, correct? | 서명할 때 절반, 배송 때 절반, 맞죠?
+A Correct. And who's our contact person? | 맞아요. 저희 담당자는 누구죠?
+B I am, until the project ends. | 프로젝트가 끝날 때까지 저예요.
+A Great. We'll reply to confirm. | 좋아요. 확인 답장 드릴게요.
+Q 대금은 어떻게 나누어 내나요? | 서명할 때 절반, 배송 때 절반 | 배송 때 전부 | 매달 조금씩
+P I'll put everything in writing. | 모두 글로 정리할게요. | put ~ in writing은 말로 한 합의를 '문서로 남기다'예요. | 그걸 글로 남겨 주시겠어요? | Could you put that in writing? | I'll put it all in writing
+P Half on signing and half on delivery. | 서명할 때 절반, 배송 때 절반이요. | on 뒤에 때가 되는 일을 넣어 지급 시점을 말해요. | 도착할 때 전액이요. | Full payment on arrival. | Half when we sign and half on delivery
+P We'll reply to confirm. | 확인 답장 드릴게요. | 답장까지 받아야 서면 합의가 완성돼요. | 확인차 전화드릴게요. | We'll call to confirm. | We will reply to confirm
+R 수정 견적 | Revised quote, June 3. Website design: $4,200 (was $4,800). Pages: 8 (was 10). Photos: provided by client. First draft: June 24. Final version: July 15. Two rounds of changes included; further changes $90 per hour. Valid until June 10. | 세 번째로 수정을 요청하면 어떻게 되나요? | 시간당 90달러를 내야 한다 | 무료로 해 준다 | 해 주지 않는다
+M 읽은 수정 견적을 받아들이는 메일을 쓰세요. 금액, 범위, 기한을 정확히 되풀이하고 확인을 요청하세요. | 금액을 정확히 썼다;쪽수나 수정 횟수를 썼다;초안과 완성 날짜를 썼다 | Thank you for the revised quote. We are happy to accept it. To confirm, you will design eight pages for four thousand two hundred dollars, and two rounds of changes are included. We will send the photos. The first draft is due on June twenty-fourth and the final version on July fifteenth. Please reply to confirm.
+
+# 합의 뒤 관계 다지기 | 협상을 마치고 인사를 나눕니다.
+A It's been a pleasure doing business with you. | 함께 일하게 되어 즐거웠습니다.
+B Likewise. You drive a hard bargain! | 저도요. 협상을 정말 야무지게 하시네요!
+A Ha! I hope we both got what we needed. | 하하! 서로 필요한 걸 얻었길 바라요.
+B I think so. This could be the start of something long-term. | 그런 것 같아요. 오래갈 관계의 시작일 수도 있겠네요.
+A I'd like that. Shall we check in after the first month? | 좋죠. 첫 달이 지나고 한번 점검할까요?
+B Yes, I'll set it up. | 네, 제가 일정을 잡을게요.
+Q 두 사람은 언제 다시 이야기하기로 했나요? | 첫 달이 지난 뒤 | 다음 주 | 내년 초
+P It's been a pleasure doing business with you. | 함께 일하게 되어 즐거웠습니다. | 거래를 마칠 때 쓰는 격식 있는 인사예요. | 함께 팀을 이루어 즐거웠습니다. | It's been a pleasure working on your team. | It has been a pleasure doing business with you
+P I hope we both got what we needed. | 서로 필요한 걸 얻었길 바라요. | 이긴 쪽이 아니라 양쪽을 말해 관계를 지켜요. | 찾으시던 걸 찾았길 바라요. | I hope you found what you needed. | I hope both of us got what we needed
+P Shall we check in after the first month? | 첫 달이 지나고 한번 점검할까요? | check in은 진행을 보려고 '가볍게 연락하다'예요. | 매주 금요일에 점검할까요? | Shall we check in every Friday? | Should we check in after the first month?
+M 긴 협상 끝에 인쇄 업체와 계약했습니다. 감사 인사, 좋았던 점, 다음에 연락할 때를 넣어 마무리하세요. | 감사 인사를 했다;양쪽을 존중하는 말을 했다;다음 연락을 정했다 | It's been a pleasure doing business with you. I hope we both got what we needed. You were always clear about the costs, and that helped a lot. Shall we check in after the first order?
+
+# 깨끗하게 물러나기 | 조건이 맞지 않아 협상을 끝냅니다.
+B I don't think we can make this work. | 이건 맞추기 어려울 것 같습니다.
+A Is it only the price? | 가격 때문만인가요?
+B The price and the timing. We need it by March. | 가격과 시기요. 저희는 3월까지 필요해요.
+A I understand. We can't promise that. | 이해합니다. 저희가 약속드릴 수 없네요.
+B I appreciate your honesty. Let's keep in touch. | 솔직하게 말씀해 주셔서 감사해요. 계속 연락하고 지내요.
+A Absolutely. Things may look different next year. | 그럼요. 내년에는 상황이 다를 수도 있으니까요.
+Q 협상이 이루어지지 않은 이유는 무엇인가요? | 가격과 시기가 모두 맞지 않아서 | 서로 믿지 못해서 | 품질이 나빠서
+P I don't think we can make this work. | 이건 맞추기 어려울 것 같습니다. | No보다 부드럽지만 뜻은 분명한 거절이에요. | 그 날짜를 맞추기 어려울 것 같습니다. | I don't think we can make that date. | I don't think this is going to work
+P I appreciate your honesty. | 솔직하게 말씀해 주셔서 감사해요. | 거래가 안 되어도 신뢰는 남길 수 있어요. | 기다려 주셔서 감사해요. | I appreciate your patience. | Thank you for your honesty
+P Things may look different next year. | 내년에는 상황이 다를 수도 있어요. | 문을 닫지 않고 다음 기회를 남기는 말이에요. | 내일은 상황이 더 나아 보일 수도 있어요. | Things may look better tomorrow. | Things might be different next year
+M 광고 회사의 최종 제안이 예산보다 3천 달러 많습니다. 이유를 말하고 정중하게 협상을 끝내되 관계를 남기세요. | 맞추기 어렵다고 했다;이유를 말했다;다음 가능성을 남겼다 | Thank you for the final offer. I don't think we can make this work, because it's three thousand over our budget. I appreciate your honesty about the costs. Let's keep in touch. Things may look different next year.
+
+# 48주차 도전 | 책 출판을 두고 작가와 출판사가 마지막 통화를 합니다. 처음 듣는 대화예요.
+A So we're agreed on ten percent of sales for you? | 그럼 판매액의 10퍼센트를 드리는 걸로 합의한 거죠?
+B Ten for the first five thousand copies, then twelve. | 처음 5천 부까지 10, 그다음부터 12요.
+A Right, sorry. Twelve after five thousand. | 맞네요, 죄송해요. 5천 부 이후 12요.
+B And I deliver the text by the end of August. | 그리고 원고는 8월 말까지 드리고요.
+A Could you do the middle of August? Printing takes six weeks. | 8월 중순은 어려울까요? 인쇄에 6주가 걸려서요.
+B Only if the cover is ready before I finish. | 제가 끝내기 전에 표지가 준비된다면요.
+A You'll see it by July. I'll send all of this in writing. | 7월까지 보여 드릴게요. 모두 글로 보내 드리겠습니다.
+Q 작가가 원고를 앞당기는 조건은 무엇인가요? | 표지가 먼저 준비되는 것 | 인쇄를 6주 안에 끝내는 것 | 판매액의 12퍼센트를 처음부터 받는 것
+R 협상 대화 메모 | Call with Paul, Nov 8. Rent: $2,100/month (asked 2,300, we offered 1,950). Lease: 3 years. First month free. They fix the heating before Dec 15. We pay for the new floor. Parking: 2 spaces, Paul will check a third. Sign on Nov 20. | 아직 확정되지 않은 조건은 무엇인가요? | 세 번째 주차 자리 | 한 달 임대료 | 계약 기간
+M 읽은 메모를 바탕으로 폴에게 보낼 확인 메일을 쓰세요. 금액, 기간, 각자의 할 일, 남은 문제를 정확히 넣으세요. | 금액과 기간을 정확히 썼다;각자 할 일과 기한을 썼다;남은 문제를 밝혔다 | Hi Paul, I'm putting our agreement in writing. The rent is two thousand one hundred dollars a month for three years, and the first month is free. You will fix the heating before December fifteenth, and we will pay for the new floor. We have two parking spaces, and the third is still open. We'll sign on November twentieth. Please reply to confirm.

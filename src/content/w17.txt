@@ -1,0 +1,91 @@
+W 방향 설명 | 이동 | 길을 자세히 묻고, 순서와 표지물을 넣어 안내합니다.
+
+# 가장 빠른 길 묻기 | 호텔 프런트에서 미술관 가는 길을 묻습니다.
+B What's the best way to get to the museum? | 미술관까지 가는 가장 좋은 방법이 뭐예요?
+A It's a nice day, so I'd walk. | 날이 좋으니 저라면 걷겠어요.
+B Is it far from here? | 여기서 먼가요?
+A About ten minutes. Go straight until you see a bridge. | 십 분쯤이요. 다리가 보일 때까지 쭉 가세요.
+B And then? | 그다음은요?
+A Cross it, and the museum is on your right. | 다리를 건너면 오른쪽에 미술관이 있어요.
+Q 미술관은 어디에 있나요? | 다리를 건너 오른쪽 | 다리 바로 앞 왼쪽 | 호텔 맞은편
+P What's the best way to get to the museum? | 미술관까지 가는 가장 좋은 방법이 뭐예요? | 걷기와 교통편을 한꺼번에 물을 수 있는 질문이에요. | 공항까지 가는 가장 좋은 방법이 뭐예요? | What's the best way to get to the airport? | What is the best way to the museum?
+P It's a nice day, so I'd walk. | 날이 좋으니 저라면 걷겠어요. | I'd는 I would예요. '저라면 ~하겠어요'라고 부드럽게 권할 때 써요. | 늦었으니 저라면 택시를 타겠어요. | It's late, so I'd take a taxi. | It's a nice day, so I would walk; I'd walk because it's a nice day
+P Go straight until you see a bridge. | 다리가 보일 때까지 쭉 가세요. | until 뒤에는 미래 일이라도 현재형을 써요. | 은행이 보일 때까지 쭉 가세요. | Go straight until you see a bank. | Keep going straight until you see a bridge
+M 관광객이 시장 가는 길을 묻습니다. 십 분을 걸어 공원이 보일 때까지 직진하고, 시장은 왼쪽이라고 알려 주세요. | 걸리는 시간을 말했다;어디까지 직진할지 말했다;왼쪽이라고 말했다 | It's about ten minutes on foot. Go straight until you see a park. The market is on your left.
+
+# 표지물로 설명하기 | 친구가 처음 집에 찾아옵니다.
+A I just got off the bus. Which way do I go? | 방금 버스에서 내렸어. 어느 쪽으로 가?
+B Can you see a big supermarket? | 큰 슈퍼마켓 보여?
+A Yes, it's right in front of me. | 응, 바로 앞에 있어.
+B Walk past it and turn left at the corner. | 그걸 지나서 모퉁이에서 왼쪽으로 돌아.
+A Okay. Then what? | 알았어. 그다음은?
+B My building is the one with the green door. | 우리 건물은 초록색 문이 있는 거야.
+Q 남자의 건물은 어떻게 알아볼 수 있나요? | 문이 초록색이다 | 1층이 슈퍼마켓이다 | 버스 정류장 바로 앞이다
+P Which way do I go? | 어느 쪽으로 가? | 갈림길에서 바로 쓸 수 있는 짧은 질문이에요. | 몇 번 출구로 나가? | Which exit do I take? | Which way should I go?
+P Walk past it and turn left at the corner. | 그걸 지나서 모퉁이에서 왼쪽으로 돌아. | walk past는 '그냥 지나쳐 걷다'예요. | 약국을 지나서 신호등에서 오른쪽으로 돌아. | Walk past the pharmacy and turn right at the light. | Go past it and turn left at the corner
+P My building is the one with the green door. | 우리 건물은 초록색 문이 있는 거야. | the one with로 여럿 가운데 하나를 짚어 줘요. | 우리 차는 지붕이 검은 거야. | Our car is the one with the black roof. | It's the building with the green door
+M 친구가 역에서 집으로 옵니다. 빵집을 지나 모퉁이에서 도는 길과 집을 알아볼 특징을 알려 주세요. | 지나갈 곳을 말했다;도는 방향을 말했다;집의 특징을 말했다 | Walk past the bakery and turn right at the corner. My house is the one with the blue roof.
+
+# 잘못 온 것 같을 때 | 지도를 봐도 식당이 보이지 않아 행인에게 묻습니다.
+B Excuse me, I think I'm lost. | 실례합니다, 길을 잃은 것 같아요.
+A Where are you trying to go? | 어디로 가시려고요?
+B This restaurant. It should be around here. | 이 식당이요. 이 근처일 텐데요.
+A Oh, you're on the wrong side of the river. | 아, 강 반대편에 계시네요.
+B Really? Should I go back the way I came? | 정말요? 왔던 길로 돌아가야 하나요?
+A Yes. Take the first bridge and turn right. | 네. 첫 번째 다리를 건너서 오른쪽으로 도세요.
+Q 남자가 식당을 찾지 못한 이유는 무엇인가요? | 강 반대편에 있어서 | 식당이 문을 닫아서 | 지도를 잃어버려서
+P Where are you trying to go? | 어디로 가시려고요? | trying to가 들어가면 헤매는 사람에게 묻는 느낌이 나요. | 뭘 찾으시려고요? | What are you trying to find? | Where do you want to go?
+P It should be around here. | 이 근처일 텐데요. | should는 '그럴 것이다'라는 예상도 나타내요. | 2층에 있을 텐데요. | It should be on the second floor. | It must be around here; It should be near here
+P Should I go back the way I came? | 왔던 길로 돌아가야 하나요? | the way I came은 '내가 온 길'이에요. | 똑같은 방법으로 해야 하나요? | Should I do it the same way? | Do I need to go back the way I came?
+M 약국을 찾다가 길을 잃었습니다. 행인에게 상황을 말하고 돌아가야 하는지 물어보세요. | 길을 잃었다고 했다;찾는 곳을 말했다;돌아가야 하는지 물었다 | Excuse me, I think I'm lost. I'm looking for a pharmacy. It should be around here. Should I go back the way I came?
+
+# 건물 안에서 찾기 | 큰 병원 안내 데스크입니다.
+B Hi, I'm here to see Dr. Allen. | 안녕하세요, 앨런 선생님을 뵈러 왔어요.
+A She's on the fourth floor. Take the elevator over there. | 4층에 계세요. 저쪽 엘리베이터를 타세요.
+B Which room is it? | 몇 호실인가요?
+A Room four twelve. It's at the end of the hall. | 412호요. 복도 끝에 있어요.
+B Do I need to check in here first? | 여기서 먼저 접수해야 하나요?
+A No, there's a desk upstairs. | 아니요, 위층에 데스크가 있어요.
+Q 남자는 어디에서 접수해야 하나요? | 위층 데스크 | 지금 있는 안내 데스크 | 엘리베이터 앞
+P I'm here to see Dr. Allen. | 앨런 선생님을 뵈러 왔어요. | 접수처에서 방문 목적을 말하는 기본 표현이에요. | 소포를 찾으러 왔어요. | I'm here to pick up a package. | I've come to see Dr. Allen
+P It's at the end of the hall. | 복도 끝에 있어요. | 끝이라는 한 지점이므로 at을 써요. | 줄 맨 끝에 있어요. | It's at the end of the line. | It is at the end of the hallway
+P Do I need to check in here first? | 여기서 먼저 접수해야 하나요? | check in은 병원과 호텔, 공항에서 두루 써요. | 여기서 먼저 돈을 내야 하나요? | Do I need to pay here first? | Do I have to check in here first?
+R 병원 안내 | Welcome to Green Hill Clinic. New patients: please check in at the front desk on the first floor. Returning patients can go straight to the desk on their doctor's floor. The pharmacy is on the second floor, next to the café. | 전에 온 적 있는 환자는 어디로 가면 되나요? | 담당 의사가 있는 층의 데스크 | 1층 안내 데스크 | 2층 약국
+M 회사 건물 안내 데스크에서 회의하러 왔다고 말하고, 몇 층인지와 먼저 접수해야 하는지 물어보세요. | 온 목적을 말했다;몇 층인지 물었다;접수가 필요한지 물었다 | Hi, I'm here to meet Ms. Brown. Which floor is she on? Do I need to check in here first?
+
+# 전화로 길 안내하기 | 배달 기사가 건물을 찾지 못해 전화했습니다.
+A Hi, I have a delivery, but I can't find the entrance. | 안녕하세요, 배달인데 입구를 못 찾겠어요.
+B Are you facing the main road? | 큰길을 바라보고 계세요?
+A Yes, there's a bank across the street. | 네, 길 건너에 은행이 있어요.
+B The entrance is around the back. | 입구는 뒤쪽으로 돌아가야 있어요.
+A Oh, I see. Do I go left or right? | 아, 그렇군요. 왼쪽인가요, 오른쪽인가요?
+B Left. I'll come down and meet you. | 왼쪽이요. 제가 내려가서 맞을게요.
+Q 건물 입구는 어디에 있나요? | 건물 뒤쪽 | 은행 옆 | 큰길 쪽
+P Are you facing the main road? | 큰길을 바라보고 계세요? | 상대가 보는 방향을 알아야 왼쪽과 오른쪽을 말할 수 있어요. | 강을 바라보고 계세요? | Are you facing the river? | Are you looking at the main road?
+P The entrance is around the back. | 입구는 뒤쪽으로 돌아가야 있어요. | around the back은 '건물 뒤편에'라는 뜻이에요. | 주차장은 뒤쪽으로 돌아가야 있어요. | The parking lot is around the back. | The entrance is at the back
+P I'll come down and meet you. | 제가 내려가서 맞을게요. | 상대가 있는 쪽으로 갈 때는 go가 아니라 come을 써요. | 제가 나가서 도와드릴게요. | I'll come out and help you. | I will come down to meet you
+M 손님이 사무실 건물 앞에서 전화했습니다. 바라보는 방향을 묻고, 입구 위치를 알려 준 뒤 내려가겠다고 하세요. | 방향을 물었다;입구 위치를 말했다;내려가겠다고 했다 | Are you facing the park? The entrance is around the back, next to the café. I'll come down and meet you.
+
+# 두 단계로 정리하기 | 동료에게 회의 장소까지 가는 길을 설명합니다.
+A How do I get to the Lake Building from the station? | 역에서 레이크 빌딩까지 어떻게 가요?
+B It's easy. First, leave the station by exit two. | 쉬워요. 먼저 2번 출구로 역을 나오세요.
+A Exit two. Got it. | 2번 출구요. 알겠어요.
+B After that, follow the river for about five minutes. | 그다음 강을 따라 5분쯤 가세요.
+A So exit two, then along the river. | 그러니까 2번 출구, 그다음 강을 따라서요.
+B Exactly. You can't miss it. | 맞아요. 금방 찾을 거예요.
+Q 여자는 역에서 나온 뒤 무엇을 따라가야 하나요? | 강 | 큰길 | 공원 담장
+P First, leave the station by exit two. | 먼저 2번 출구로 역을 나오세요. | 나가는 문은 by로 나타내요. | 먼저 정문으로 건물을 나오세요. | First, leave the building by the front door. | First, take exit two out of the station
+P After that, follow the river for about five minutes. | 그다음 강을 따라 5분쯤 가세요. | follow는 길이나 강, 표지판을 따라갈 때 써요. | 그다음 표지판을 따라 10분쯤 가세요. | After that, follow the signs for about ten minutes. | Then follow the river for about five minutes
+P You can't miss it. | 금방 찾을 거예요. | '놓칠 수 없다', 곧 눈에 잘 띈다는 뜻이에요. | 우리를 금방 찾을 거예요. | You can't miss us. | You can't miss that
+M 가까운 역에서 내가 자주 가는 곳까지 가는 길을 두 단계로 설명하세요. | 출구나 시작점을 말했다;두 번째 단계를 말했다;찾기 쉽다고 했다 | First, leave the station by exit four. After that, follow the main road for about ten minutes. The library is on your left. You can't miss it.
+
+# 17주차 도전 | 콘서트에 가는 두 사람이 역에서 이야기합니다. 처음 듣는 대화예요.
+A My phone is dead. Do you know the way to the hall? | 휴대폰이 꺼졌어. 공연장 가는 길 알아?
+B I think so. We go out of exit five and walk past the school. | 그럴걸. 5번 출구로 나가서 학교를 지나가.
+A Didn't they say the road by the school is closed? | 학교 옆길은 막혔다고 하지 않았어?
+B Oh, you're right. Then let's use exit three and go through the park. | 아, 맞다. 그럼 3번 출구로 나가서 공원을 가로지르자.
+A Is that longer? | 그게 더 멀어?
+B Only five minutes. The hall is just behind the park. | 5분 정도만. 공연장은 공원 바로 뒤야.
+Q 두 사람은 결국 어떤 길로 가기로 했나요? | 3번 출구로 나가 공원을 지나는 길 | 5번 출구로 나가 학교를 지나는 길 | 버스를 타고 학교 앞에서 내리는 길
+R 찾아오시는 길 | Getting to the Harbor Library: From Central Station, take exit 6 and walk toward the sea. Turn left at the post office. The library is the glass building across from the fish market. Coming by car? Please park behind the building. | 역에서 걸어올 때 어디에서 왼쪽으로 도나요? | 우체국 | 수산 시장 | 주차장
+M 읽은 안내를 바탕으로, 역에서 도서관까지 가는 길을 친구에게 두 단계로 설명하세요. | 몇 번 출구인지 말했다;도는 곳과 방향을 말했다;건물의 특징을 말했다 | First, leave the station by exit six and walk toward the sea. After that, turn left at the post office. The library is the glass building. You can't miss it.

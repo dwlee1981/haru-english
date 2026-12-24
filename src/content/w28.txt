@@ -1,0 +1,92 @@
+W 서비스 종합 | 쇼핑과 서비스 | 잘못된 청구를 바로잡고 원하는 조치를 끝까지 확인합니다.
+
+# 이중 결제 알리기 | 카드 내역을 보고 가게에 전화합니다.
+B I was charged twice for the same meal. | 같은 식사에 두 번 결제됐어요.
+A I'm sorry. When were you here? | 죄송합니다. 언제 오셨나요?
+B Last Saturday, around eight. | 지난 토요일 8시쯤이요.
+A How much was the bill? | 금액이 얼마였나요?
+B Fifty-six dollars. It shows up two times on my card. | 56달러요. 카드에 두 번 나와요.
+A I see it. I'll cancel one of them right now. | 보이네요. 지금 바로 하나를 취소하겠습니다.
+Q 남자가 전화한 이유는 무엇인가요? | 같은 금액이 두 번 결제되어서 | 식사가 마음에 들지 않아서 | 카드를 잃어버려서
+P I was charged twice for the same meal. | 같은 식사에 두 번 결제됐어요. | charge는 '요금을 청구하다'라 손님은 was charged예요. | 같은 표에 두 번 결제됐어요. | I was charged twice for the same ticket. | You charged me twice for the same meal
+P It shows up two times on my card. | 카드에 두 번 나와요. | show up은 화면이나 기록에 '나타나다'예요. | 제 계산서에 나와요. | It shows up on my bill. | It shows up twice on my card
+P I'll cancel one of them right now. | 지금 바로 하나를 취소하겠습니다. | one of 뒤에는 항상 복수가 와요. | 지금 바로 그중 하나를 확인하겠습니다. | I'll check one of them right now. | I will cancel one of them right now
+M 온라인으로 산 영화표가 두 번 결제됐습니다. 고객 센터에 날짜, 금액, 문제를 말하세요. | 두 번 결제됐다고 했다;날짜와 금액을 말했다;취소를 요청했다 | Hi, I was charged twice for the same movie ticket. It was last Sunday, and the price was fifteen dollars. Could you cancel one of them, please?
+
+# 모르는 요금 묻기 | 휴대폰 요금이 평소보다 많이 나왔습니다.
+B My bill is higher than usual this month. | 이번 달 요금이 평소보다 많이 나왔어요.
+A Let me take a look. You used extra data. | 살펴볼게요. 데이터를 더 쓰셨네요.
+B That's strange. What is this ten-dollar charge for? | 이상하네요. 이 10달러는 무슨 요금이에요?
+A That's for a music service. | 음악 서비스 요금이에요.
+B I never signed up for that. | 저는 그걸 신청한 적이 없어요.
+A In that case, I'll remove it and block it. | 그렇다면 삭제하고 차단하겠습니다.
+Q 상담원이 없애 주기로 한 요금은 무엇인가요? | 음악 서비스 요금 | 추가 데이터 요금 | 기본요금
+P My bill is higher than usual this month. | 이번 달 요금이 평소보다 많이 나왔어요. | than usual은 '평소보다'예요. | 오늘은 기차가 평소보다 늦네요. | The train is later than usual today. | My bill this month is higher than usual
+P What is this ten-dollar charge for? | 이 10달러는 무슨 요금이에요? | 문장 끝의 for가 '무엇에 대한' 것인지 물어요. | 이 버튼은 무엇에 쓰는 거예요? | What is this button for? | What's this ten-dollar charge for?
+P I never signed up for that. | 저는 그걸 신청한 적이 없어요. | never로 분명하고 짧게 부인해요. | 저는 그걸 주문한 적이 없어요. | I never ordered that. | I didn't sign up for that
+M 인터넷 요금 청구서에 모르는 영화 채널 요금이 있습니다. 상담원에게 묻고 빼 달라고 하세요. | 평소보다 높다고 했다;무슨 요금인지 물었다;신청하지 않았다고 했다 | My bill is higher than usual this month. What is this eight-dollar charge for? A movie channel? I never signed up for that. Could you take it off, please?
+
+# 상담 순서 버티기 | 여러 번 전화를 옮겨 다녔습니다.
+A Thank you for holding. How can I help you? | 기다려 주셔서 감사합니다. 무엇을 도와드릴까요?
+B I've already explained this to two people. | 이미 두 분께 설명했는데요.
+A I'm very sorry. I have your notes here. | 정말 죄송합니다. 여기 기록이 있습니다.
+B Good. Then can you tell me what's happening? | 좋아요. 그럼 어떻게 되고 있는지 알려 주시겠어요?
+A We're waiting for the bank to answer. | 은행 답변을 기다리고 있습니다.
+B Could I have your name in case I need to call again? | 다시 전화할 경우를 대비해 성함을 알 수 있을까요?
+A Yes, it's Maria, and your case number is four one six. | 네, 마리아이고 접수 번호는 416입니다.
+Q 남자가 상담원의 이름을 물은 이유는 무엇인가요? | 다시 전화할 때를 대비해서 | 칭찬하는 글을 쓰려고 | 은행에 알려 주려고
+P I've already explained this to two people. | 이미 두 분께 설명했는데요. | 되풀이되는 불편을 사실로 차분히 알려요. | 이미 두 번 메일을 보냈는데요. | I've already emailed you twice. | I already explained this to two people
+P Can you tell me what's happening? | 어떻게 되고 있는지 알려 주시겠어요? | 질문이 문장 안에 들어가면 어순이 평서문처럼 돼요. | 뭐가 잘못됐는지 알려 주시겠어요? | Can you tell me what's wrong? | Could you tell me what's happening?
+P Could I have your name in case I need to call again? | 다시 전화할 경우를 대비해 성함을 알 수 있을까요? | in case는 '~할 경우를 대비해'예요. | 늦을 경우를 대비해 전화번호를 알 수 있을까요? | Could I have your number in case I'm late? | Can I have your name in case I need to call again?
+M 환불을 기다린 지 2주가 지났습니다. 이미 두 번 전화했다고 하고, 진행 상황과 상담원 이름을 물어보세요. | 이미 연락했다고 했다;진행 상황을 물었다;이름이나 번호를 받았다 | I've already called you twice about my refund. It's been two weeks. Can you tell me what's happening? Could I have your name in case I need to call again?
+
+# 정정 요청 글쓰기 | 영수증을 보며 메일을 준비합니다.
+A What does the receipt say? | 영수증에 뭐라고 되어 있어?
+B Two hotel nights, but I only stayed one. | 이틀 숙박인데 난 하루만 묵었어.
+A Then ask them to correct the total. | 그럼 총액을 정정해 달라고 해.
+B "Please correct the total to ninety dollars." | "총액을 90달러로 정정해 주세요."
+A And attach a copy of your booking. | 그리고 예약 사본을 첨부해.
+B Right. That proves the dates. | 맞아. 그게 날짜를 증명해 주지.
+Q 남자가 첨부할 자료는 무엇인가요? | 예약 사본 | 카드 사진 | 새 영수증
+P I only stayed one. | 난 하루만 묵었어. | 앞에 나온 night를 되풀이하지 않고 one만 써요. | 난 두 개만 먹었어. | I only ate two. | I stayed only one; I only stayed one night
+P Please correct the total to ninety dollars. | 총액을 90달러로 정정해 주세요. | correct A to B로 바르게 고칠 값을 밝혀요. | 날짜를 5월 1일로 정정해 주세요. | Please correct the date to May first. | Please change the total to ninety dollars
+P Attach a copy of your booking. | 예약 사본을 첨부해. | copy는 원본이 아닌 '사본'이에요. | 여권 사본을 첨부해. | Attach a copy of your passport. | And attach a copy of your booking
+R 결제 영수증 | Bay Car Rental. May 3-5 (2 days): $90. Child seat: $10. Full insurance: $30. Late return (1 hour): $15. Total: $145. Questions? Write to us within 14 days and include your rental number, R-207. | 청구가 잘못됐다고 문의하려면 무엇을 함께 써야 하나요? | 대여 번호 | 보험 번호 | 아이 나이
+M 읽은 영수증을 받았지만 차를 제시간에 반납했습니다. 정정을 요청하는 메일을 쓰세요. | 대여 번호를 썼다;잘못된 항목과 금액을 썼다;정정할 총액을 썼다 | Hello, I'm writing about rental number R two oh seven. I was charged fifteen dollars for a late return, but I returned the car on time. Please correct the total to a hundred and thirty dollars.
+
+# 책임자와 이야기하기 | 문제가 해결되지 않아 더 책임 있는 사람을 찾습니다.
+B I've been waiting for three weeks. May I speak to a manager? | 3주째 기다리고 있어요. 책임자와 이야기할 수 있을까요?
+A I'm the manager. Let me see what I can do. | 제가 책임자입니다. 무엇을 할 수 있는지 볼게요.
+B All I want is my deposit back. | 제가 원하는 건 보증금을 돌려받는 것뿐이에요.
+A You're right. It should have been paid last week. | 맞습니다. 지난주에 지급됐어야 했네요.
+B Can you give me an exact date? | 정확한 날짜를 알려 주시겠어요?
+A Yes. You'll have it by Tuesday. | 네. 화요일까지 받으실 겁니다.
+Q 남자가 요구하는 것은 무엇인가요? | 보증금 돌려받기 | 새 상담원 배정 | 요금 할인
+P May I speak to a manager? | 책임자와 이야기할 수 있을까요? | 목소리를 높이지 않아도 뜻이 분명한 정중한 요청이에요. | 의사 선생님과 이야기할 수 있을까요? | May I speak to a doctor? | Can I speak to a manager, please?
+P All I want is my deposit back. | 제가 원하는 건 보증금을 돌려받는 것뿐이에요. | All I want is로 요구를 하나로 좁혀요. | 제가 원하는 건 명확한 답뿐이에요. | All I want is a clear answer. | I just want my deposit back
+P Can you give me an exact date? | 정확한 날짜를 알려 주시겠어요? | 막연한 약속을 구체적인 날짜로 바꾸는 질문이에요. | 정확한 금액을 알려 주시겠어요? | Can you give me an exact amount? | Could you give me an exact date?
+M 한 달째 세탁기 수리를 기다리고 있습니다. 책임자를 찾고, 원하는 것과 정확한 날짜를 요구하세요. | 기다린 기간을 말했다;원하는 것을 하나로 말했다;정확한 날짜를 물었다 | I've been waiting for a month. May I speak to a manager? All I want is a working washing machine. Can you give me an exact date for the repair?
+
+# 해결 확인하기 | 약속한 환불이 들어왔는지 확인합니다.
+A I'm calling to make sure everything was fixed. | 모두 해결됐는지 확인차 전화드렸습니다.
+B Yes, the money came through this morning. | 네, 오늘 아침에 돈이 들어왔어요.
+A Great. We've also added a ten-dollar coupon. | 다행이네요. 10달러 쿠폰도 넣어 드렸어요.
+B Oh, thank you. That's a nice surprise. | 아, 감사합니다. 뜻밖의 선물이네요.
+A Is there anything else I can help you with? | 더 도와드릴 것이 있을까요?
+B No, that's everything. Thanks for following up. | 아니요, 다 됐어요. 챙겨 주셔서 고마워요.
+Q 고객 센터에서 추가로 해 준 것은 무엇인가요? | 10달러 쿠폰 지급 | 환불 금액 두 배 지급 | 새 제품 배송
+P The money came through this morning. | 오늘 아침에 돈이 들어왔어요. | come through는 기다리던 것이 '처리되어 들어오다'예요. | 어젯밤에 승인이 났어요. | The approval came through last night. | I got the money this morning
+P Is there anything else I can help you with? | 더 도와드릴 것이 있을까요? | 상담을 마칠 때 자주 듣는 말이에요. | 더 알아야 할 것이 있을까요? | Is there anything else I should know? | Can I help you with anything else?
+P Thanks for following up. | 챙겨 주셔서 고마워요. | follow up은 끝난 일을 '다시 챙겨 확인하다'예요. | 이걸 고쳐 주셔서 고마워요. | Thanks for fixing this. | Thank you for following up
+M 요청한 환불이 들어왔습니다. 상담원에게 결과를 알리고 감사 인사를 하는 짧은 답장을 쓰세요. | 돈이 들어왔다고 했다;더 필요한 것이 없다고 했다;감사했다 | Hello Maria, the money came through this morning, so everything is fixed now. There's nothing else I need. Thanks for following up.
+
+# 28주차 도전 | 헬스장 회원이 상담 전화를 합니다. 처음 듣는 대화예요.
+B I canceled my membership in March, but you're still charging me. | 3월에 회원권을 해지했는데 아직도 요금이 나가요.
+A Let me check. Hmm, I don't see a request. | 확인해 볼게요. 음, 요청이 보이지 않네요.
+B I have an email from your office dated March twelfth. | 3월 12일 자로 사무실에서 받은 메일이 있어요.
+A Could you forward it to me? | 저에게 전달해 주시겠어요?
+B I'm sending it now. I've paid for April and May, thirty dollars each. | 지금 보내요. 4월과 5월에 30달러씩 냈어요.
+A Got it. You're right. We'll return both payments this week. | 받았어요. 맞네요. 두 건 모두 이번 주에 돌려드리겠습니다.
+Q 남자가 돌려받을 금액은 모두 얼마인가요? | 60달러 | 30달러 | 90달러
+R 상담 답변 | Hello, We checked your parking payment of June 14. You paid $12, but the correct price was $8, because you left before noon. We will return $4 to your card within 5 working days. If you paid in cash, please visit our office. | 이 답변에 따르면 고객이 돌려받을 금액은 얼마인가요? | 4달러 | 8달러 | 12달러
+M 읽은 답변을 받았지만 현금으로 냈고 사무실은 너무 멉니다. 상황을 알리고 다른 방법을 요청하는 답장을 쓰세요. | 받을 금액을 확인했다;현금으로 냈다고 했다;다른 방법을 요청했다 | Thank you for checking. I understand I should get four dollars back. However, I paid in cash, and your office is far from my home. Is there another way? Could you send it to my bank account?

@@ -1,0 +1,90 @@
+W 의견 종합 | 의견과 근거 | 여러 자료로 선택지를 비교하고, 독자에 맞게 제안합니다.
+
+# 선택지 정리하기 | 사무실 공간 문제를 해결하려고 합니다.
+A We've run out of desks. What are our options? | 책상이 모자라요. 어떤 선택지가 있죠?
+B As I see it, there are three. | 제가 보기에는 세 가지예요.
+B We can rent more space, share desks, or let people work from home. | 공간을 더 빌리거나, 책상을 나눠 쓰거나, 재택근무를 하게 하는 거죠.
+A Which one is the cheapest? | 뭐가 제일 싸요?
+B Sharing desks, but people may not like it. | 책상 나눠 쓰기요. 하지만 사람들이 안 좋아할 수 있어요.
+A Let's weigh the pros and cons of each. | 각각의 장단점을 따져 보죠.
+Q 가장 저렴한 선택지의 약점은 무엇인가요? | 직원들이 싫어할 수 있다 | 시간이 오래 걸린다 | 공간이 더 필요하다
+P As I see it, there are three. | 제가 보기에는 세 가지예요. | As I see it은 '내 관점에서는'이라는 뜻이에요. | 제가 보기에는 진짜 문제는 시간이에요. | As I see it, the real problem is time. | The way I see it, there are three
+P We've run out of desks. | 책상이 모자라요. | run out of는 있던 것이 '다 떨어지다'예요. | 시간이 다 됐어요. | We've run out of time. | We have run out of desks
+P Let's weigh the pros and cons of each. | 각각의 장단점을 따져 보죠. | weigh는 무게를 재듯 '견주어 따지다'예요. | 이사의 장단점을 따져 보죠. | Let's weigh the pros and cons of moving. | Let's look at the pros and cons of each
+M 가족 휴가 장소로 바다, 산, 집에서 쉬기가 후보입니다. 선택지를 정리하고 각각 장단점을 하나씩 말하세요. | 선택지를 정리했다;장점을 말했다;단점을 말했다 | As I see it, there are three options. The beach is fun, but it's crowded in August. The mountains are quiet, but the drive is long. Staying home is cheap, but we'd end up cleaning the house.
+
+# 기준 세우기 | 무엇으로 고를지 먼저 정합니다.
+B Before we choose, what matters most to us? | 고르기 전에, 우리에게 가장 중요한 게 뭐죠?
+A Cost, but not at the expense of quality. | 비용이죠, 하지만 품질을 희생하면서까지는 아니고요.
+B Then I'd put quality first and cost second. | 그럼 품질을 첫째, 비용을 둘째로 두겠어요.
+A Fine. And time? | 좋아요. 시간은요?
+B We have until June, so it's less of an issue. | 6월까지 여유가 있으니 덜 문제예요.
+A Good. That rules out the cheapest one. | 좋아요. 그러면 가장 싼 건 제외되네요.
+Q 가장 싼 선택지가 빠진 이유는 무엇인가요? | 품질을 가장 중요하게 보기로 해서 | 6월까지 끝낼 수 없어서 | 비용이 예산을 넘어서
+P What matters most to us? | 우리에게 가장 중요한 게 뭐죠? | matter는 '중요하다'라는 동사예요. | 당신 가족에게 가장 중요한 게 뭐죠? | What matters most to your family? | What is most important to us?
+P Not at the expense of quality. | 품질을 희생하면서까지는 아니고요. | at the expense of는 '~을 희생하여'예요. | 건강을 희생하면서까지는 아니고요. | Not at the expense of your health. | But not at the expense of quality
+P That rules out the cheapest one. | 그러면 가장 싼 건 제외되네요. | rule out은 후보에서 '제외하다'예요. | 그러면 월요일은 제외되네요. | That rules out Monday. | So that rules out the cheapest one
+M 새 휴대폰을 고르는 친구를 도와주세요. 기준 두 가지의 순서를 정하고, 그 기준으로 하나를 제외하세요. | 가장 중요한 기준을 물었다;순서를 정했다;하나를 제외했다 | What matters most to you? The camera? Then I'd put the camera first and the price second, but not at the expense of battery life. That rules out the small one. It only lasts half a day.
+
+# 전문가 의견 인용하기 | 인터뷰 내용을 제안서에 넣습니다.
+A Do you have anything to support this? | 이걸 뒷받침할 게 있나요?
+B Yes. I spoke to Dr. Lim, who studies workplaces. | 네. 직장 환경을 연구하는 임 박사님과 이야기했어요.
+A What did he say? | 뭐라고 하시던가요?
+B He pointed out that noise is the biggest complaint. | 소음이 가장 큰 불만이라고 지적하셨어요.
+A Does he recommend quiet rooms? | 조용한 방을 권하시나요?
+B Yes, but he also warned that nobody uses them if they're far away. | 네, 하지만 멀리 있으면 아무도 안 쓴다고도 경고하셨어요.
+Q 전문가가 경고한 점은 무엇인가요? | 조용한 방이 멀면 쓰이지 않는다 | 조용한 방은 너무 비싸다 | 소음은 큰 문제가 아니다
+P I spoke to Dr. Lim, who studies workplaces. | 직장 환경을 연구하는 임 박사님과 이야기했어요. | 이름 뒤에 who로 왜 믿을 만한 사람인지 덧붙여요. | 영어를 가르치는 제 여동생과 이야기했어요. | I spoke to my sister, who teaches English. | I talked to Dr. Lim, who studies workplaces
+P He pointed out that noise is the biggest complaint. | 소음이 가장 큰 불만이라고 지적하셨어요. | point out은 사실을 '짚어 주다'예요. | 그녀는 날짜가 틀렸다고 지적했어요. | She pointed out that the date was wrong. | He pointed out that the biggest complaint is noise
+P He also warned that nobody uses them. | 아무도 안 쓴다고도 경고하셨어요. | 유리한 말만이 아니라 경고도 전해야 공정해요. | 그녀는 가격이 오를 거라고도 경고했어요. | She also warned that prices will rise. | He warned that nobody uses them, too
+M 동네 도서관 확장을 제안합니다. 전문가 한 명을 소개하고, 그 사람이 지적한 점과 경고한 점을 전하세요. | 전문가를 소개했다;지적한 점을 전했다;경고한 점을 전했다 | I spoke to Ms. Grant, who has run libraries for twenty years. She pointed out that students need more space in the evening. She also warned that a bigger building costs more to heat.
+
+# 제안문 쓰기 | 두 기사를 읽고 제안서 초안을 만듭니다.
+B Here's my first line. "We recommend sharing desks for six months." | 첫 문장이에요. "여섯 달 동안 책상을 나눠 쓸 것을 제안합니다."
+A Good, it starts with the answer. | 좋아요, 답부터 시작하네요.
+B Then I explain why it beats the other two. | 그다음 왜 다른 둘보다 나은지 설명해요.
+A Mention the risk, too. | 위험도 언급하세요.
+B Won't that weaken it? | 그러면 약해지지 않을까요?
+A No. Readers trust you more when you're open about problems. | 아니요. 문제를 솔직하게 밝히면 독자가 더 믿어요.
+Q 여자가 위험을 언급하라고 한 이유는 무엇인가요? | 독자의 신뢰를 얻을 수 있어서 | 글이 너무 짧아서 | 책임을 피하려고
+P We recommend sharing desks for six months. | 여섯 달 동안 책상을 나눠 쓸 것을 제안합니다. | recommend 뒤에는 to가 아니라 -ing를 써요. | 표를 일찍 살 것을 제안합니다. | We recommend buying tickets early. | We recommend that people share desks for six months
+P It beats the other two. | 다른 둘보다 나아요. | beat은 '이기다'에서 나온 말로 '~보다 낫다'예요. | 아무것도 안 하는 것보다 나아요. | It beats doing nothing. | It's better than the other two
+P Won't that weaken it? | 그러면 약해지지 않을까요? | 부정 의문문으로 걱정을 드러내며 되물어요. | 그러면 시간이 너무 오래 걸리지 않을까요? | Won't that take too long? | Won't it weaken it?
+R 두 기사 | Article 1: After a year of desk sharing, Firm A cut its rent by 30%, but 4 in 10 workers said they felt "homeless" at work. / Article 2: Firm B let people choose. Those who came in three days or more kept their own desk. Rent fell by 18%, and complaints were rare. | 두 회사를 비교한 설명으로 맞는 것은 무엇인가요? | A는 더 아꼈지만 불만이 많았고 B는 그 반대였다 | B가 돈을 더 아꼈다 | 두 회사 모두 불만이 없었다
+M 읽은 두 기사를 근거로 우리 회사에 맞는 방법을 제안하세요. 제안, 근거, 위험 순서로 쓰세요. | 제안을 먼저 썼다;두 회사를 비교한 근거를 썼다;위험이나 약점을 밝혔다 | We recommend letting people choose, as Firm B did. Firm A saved more on rent, but four in ten workers were unhappy. At Firm B, complaints were rare. We would save less money, but not at the expense of our team.
+
+# 다른 독자에게 바꿔 말하기 | 같은 결론을 직원과 사장에게 각각 설명합니다.
+A How would you explain this to the boss? | 사장님께는 이걸 어떻게 설명하겠어요?
+B I'd lead with the savings. | 절약되는 돈부터 말하겠어요.
+A And to the staff? | 직원들에게는요?
+B I'd focus on what they get, like more choice. | 선택권이 늘어나는 것처럼 얻는 것에 초점을 맞추겠어요.
+A Isn't that dishonest? | 그건 정직하지 않은 거 아니에요?
+B Not if both messages are true. You just change the order. | 둘 다 사실이라면 아니죠. 순서만 바꾸는 거예요.
+Q 남자가 말하는 전달 방식의 원칙은 무엇인가요? | 사실은 그대로 두고 강조하는 순서를 바꾼다 | 상대가 듣고 싶은 말만 한다 | 모두에게 같은 글을 보낸다
+P I'd lead with the savings. | 절약되는 돈부터 말하겠어요. | lead with는 가장 앞에 '~을 내세우다'예요. | 좋은 소식부터 말하겠어요. | I'd lead with the good news. | I would start with the savings
+P I'd focus on what they get. | 그들이 얻는 것에 초점을 맞추겠어요. | what they get처럼 명사 자리에 문장을 넣을 수 있어요. | 우리가 바꿀 수 있는 것에 초점을 맞추겠어요. | I'd focus on what we can change. | I'd focus on what they'll get
+P Not if both messages are true. | 둘 다 사실이라면 아니죠. | Not if로 '~라면 그렇지 않다'고 짧게 답해요. | 일찍 떠나면 아니죠. | Not if we leave early. | Not as long as both messages are true
+M '야근을 줄이자'는 같은 결론을 사장과 직원에게 각각 한두 문장으로 설명하세요. 사실은 바꾸지 마세요. | 사장에게 맞는 강조점을 썼다;직원에게 맞는 강조점을 썼다;두 말이 서로 맞았다 | To the boss: Tired people make mistakes, and last year those mistakes cost us two weeks. Less overtime will save money. / To the staff: You will have your evenings back, and we'll plan the work better.
+
+# 질문 예상하고 답하기 | 제안을 발표하기 전에 연습합니다.
+B What's the hardest question they could ask? | 그들이 할 수 있는 가장 어려운 질문이 뭘까요?
+A "What if people simply refuse?" | "사람들이 그냥 거부하면요?"
+B I'd say we'll review it after three months. | 석 달 뒤에 검토하겠다고 하겠어요.
+A And if it hasn't worked? | 그래도 안 되면요?
+B Then we'd go back to the old system. Nothing is permanent. | 그럼 예전 방식으로 돌아가죠. 영구적인 건 없어요.
+A That makes it much easier to say yes. | 그러면 찬성하기가 훨씬 쉬워지네요.
+Q 제안을 받아들이기 쉽게 만든 요소는 무엇인가요? | 되돌릴 수 있는 시험 기간이라는 점 | 비용이 전혀 없다는 점 | 모두가 이미 찬성했다는 점
+P We'll review it after three months. | 석 달 뒤에 검토할 거예요. | 시험 기간을 두면 상대의 부담이 줄어요. | 각 단계가 끝나면 검토할 거예요. | We'll review it after each step. | We will review it after three months
+P We'd go back to the old system. | 예전 방식으로 돌아가죠. | 아직 일어나지 않은 상황이라 would를 써요. | 원래 계획으로 돌아가죠. | We'd go back to the original plan. | Then we'd return to the old system
+P That makes it much easier to say yes. | 그러면 찬성하기가 훨씬 쉬워지네요. | make it + 형용사 + to로 '~하기 ~하게 만들다'예요. | 그러면 집중하기가 훨씬 어려워지네요. | That makes it much harder to focus. | That makes it a lot easier to say yes
+M 새 회의 규칙을 제안하는데 '효과가 없으면 어떻게 하느냐'는 질문을 받았습니다. 검토 시점과 되돌릴 방법을 넣어 답하세요. | 검토할 때를 말했다;안 될 때의 계획을 말했다;부담을 줄이는 말을 했다 | We'll review it after two months. If it hasn't worked, we'd go back to the old rules. Nothing is permanent. I hope that makes it easier to give it a try.
+
+# 44주차 도전 | 마을 회의에서 한 주민이 제안합니다. 처음 듣는 말이에요.
+A We have twenty thousand dollars and three ideas: a playground, a garden, or bus shelters. | 2만 달러와 세 가지 안이 있습니다. 놀이터, 정원, 버스 정류장 지붕입니다.
+A The playground is popular, but the school next door already has one. | 놀이터는 인기 있지만 바로 옆 학교에 이미 있습니다.
+A A garden is lovely, but volunteers would have to look after it. | 정원은 예쁘지만 자원봉사자가 돌봐야 합니다.
+A Shelters aren't exciting, I admit. But four hundred people wait in the rain every day. | 정류장 지붕이 신나지 않는 건 인정합니다. 하지만 매일 400명이 빗속에서 기다립니다.
+A So I recommend starting with the shelters and reviewing the garden next year. | 그래서 정류장 지붕부터 시작하고 정원은 내년에 검토할 것을 제안합니다.
+Q 주민이 정류장 지붕을 고른 기준은 무엇인가요? | 매일 혜택을 받는 사람의 수 | 가장 싼 가격 | 보기에 아름다운 정도
+R 전문가 인터뷰 | Q: Should small towns build bike paths or add buses? "It depends on distance. Under 5 km, bike paths win: they're cheap to maintain. Over 5 km, people simply won't cycle. My advice? Look at where people actually go before you build anything. Most towns skip that step." | 전문가가 가장 강조한 것은 무엇인가요? | 짓기 전에 사람들이 실제로 다니는 곳을 살피기 | 무조건 자전거 도로를 만들기 | 버스를 모두 없애기
+M 주민 대부분이 7km 떨어진 병원과 시장에 다니는 마을입니다. 전문가의 말을 인용해 제안문을 쓰세요. | 제안을 먼저 썼다;전문가의 말을 인용했다;마을 상황과 연결했다 | We recommend adding buses, not bike paths. An expert pointed out that people won't cycle more than five kilometers. Most of our residents travel seven kilometers to the hospital and the market. We could review the plan after six months.

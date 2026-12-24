@@ -1,0 +1,7 @@
+{
+  // Cloudflare Workers 정적 자산 배포. 서버 코드는 없다.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "haru-english",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}

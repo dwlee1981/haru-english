@@ -1,0 +1,91 @@
+W 업무 소개 | 업무 소통 | 내 역할과 담당 업무를 설명하고 알맞은 담당자를 연결합니다.
+
+# 새 동료에게 인사하기 | 출근 첫날, 옆자리 동료가 말을 겁니다.
+A Hi, you must be the new team member. | 안녕하세요, 새로 오신 분이죠?
+B Yes, I just joined the marketing team. | 네, 마케팅팀에 막 합류했어요.
+A Welcome! I'm Sarah from sales. | 환영해요! 영업팀 세라예요.
+B Nice to meet you. I'm looking forward to working with you. | 반가워요. 함께 일하게 되어 기대돼요.
+A Me too. Do you need anything? | 저도요. 필요한 거 있으세요?
+B Could you show me around the office? | 사무실 좀 안내해 주시겠어요?
+Q 남자는 어느 팀에서 일하나요? | 마케팅팀 | 영업팀 | 인사팀
+P I just joined the marketing team. | 마케팅팀에 막 합류했어요. | join 뒤에는 to 없이 바로 팀 이름이 와요. | 디자인팀에 막 합류했어요. | I just joined the design team. | I've just joined the marketing team; I recently joined the marketing team
+P I'm looking forward to working with you. | 함께 일하게 되어 기대돼요. | looking forward to 뒤에는 동사원형이 아니라 -ing가 와요. | 만나 뵙게 되어 기대돼요. | I'm looking forward to meeting you. | I look forward to working with you
+P Could you show me around the office? | 사무실 좀 안내해 주시겠어요? | show around는 '데리고 다니며 보여 주다'예요. | 건물 좀 안내해 주시겠어요? | Could you show me around the building? | Can you show me around the office?; Would you show me around the office?
+M 새 팀에 합류한 첫날입니다. 자신을 소개하고, 기대된다고 말하고, 안내를 부탁하세요. | 어느 팀에 합류했는지 말했다;기대된다고 했다;안내를 부탁했다 | Hi, I just joined the finance team. I'm looking forward to working with you. Could you show me around the office?
+
+# 담당 업무 말하기 | 다른 부서 사람과 점심을 먹습니다.
+A So, what do you do here? | 그래서 여기서 무슨 일 하세요?
+B I'm in charge of our website. | 저희 웹사이트를 담당하고 있어요.
+A Oh, nice. Is that a big job? | 아, 좋네요. 일이 많나요?
+B It keeps me busy. I also help with customer events. | 바쁘게 지내요. 고객 행사도 돕고 있어요.
+A Who do you work with? | 누구와 일하세요?
+B I work closely with the design team. | 디자인팀과 긴밀하게 일해요.
+Q 남자가 주로 담당하는 것은 무엇인가요? | 웹사이트 | 고객 상담 | 제품 디자인
+P I'm in charge of our website. | 저희 웹사이트를 담당하고 있어요. | in charge of는 책임지고 맡은 일을 말할 때 써요. | 예산을 담당하고 있어요. | I'm in charge of the budget. | I'm responsible for our website; I manage our website
+P I also help with customer events. | 고객 행사도 돕고 있어요. | help with 뒤에는 돕는 일이 명사로 와요. | 채용도 돕고 있어요. | I also help with hiring. | I help with customer events too; I also help out with customer events
+P I work closely with the design team. | 디자인팀과 긴밀하게 일해요. | close가 아니라 closely로 써야 '긴밀하게'가 돼요. | 영업팀과 긴밀하게 일해요. | I work closely with the sales team. | I work very closely with the design team
+M 다른 부서 사람에게 담당 업무와 함께 일하는 팀을 소개하세요. | 담당 업무를 말했다;돕는 일을 하나 더 말했다;함께 일하는 팀을 말했다 | I'm in charge of customer support. I also help with training. I work closely with the product team.
+
+# 팀 소개하기 | 거래처 손님에게 팀원을 소개합니다.
+B Let me introduce you to our team. | 저희 팀을 소개해 드릴게요.
+A Thank you. I'd love to meet everyone. | 고맙습니다. 모두 만나 뵙고 싶어요.
+B This is Daniel. He handles contracts. | 이쪽은 대니얼이에요. 계약을 처리해요.
+A Nice to meet you, Daniel. How big is the team? | 반가워요, 대니얼. 팀이 몇 명이에요?
+B There are six of us in total. | 모두 여섯 명이에요.
+A That's a good size. | 딱 좋은 규모네요.
+Q 대니얼이 맡은 일은 무엇인가요? | 계약 | 회계 | 홍보
+P Let me introduce you to our team. | 저희 팀을 소개해 드릴게요. | introduce A to B는 'A를 B에게 소개하다'예요. | 저희 팀장님을 소개해 드릴게요. | Let me introduce you to our manager. | I'd like to introduce you to our team; I'll introduce you to our team
+P He handles contracts. | 그는 계약을 처리해요. | handle은 어떤 업무를 '맡아 처리하다'라는 뜻이에요. | 그는 결제를 처리해요. | He handles payments. | He deals with contracts; He takes care of contracts
+P There are six of us in total. | 모두 여섯 명이에요. | We are six보다 이 표현이 자연스러워요. | 모두 열 명이에요. | There are ten of us in total. | There are six of us; There are six people in total
+M 손님에게 자신의 팀을 소개하세요. 한 사람의 역할과 팀 인원을 넣으세요. | 팀을 소개하겠다고 했다;한 사람의 역할을 말했다;인원을 말했다 | Let me introduce you to our team. This is Mina. She handles design. There are five of us in total.
+
+# 담당자 연결하기 | 다른 부서에서 전화 문의가 왔습니다.
+A Hi, I have a question about an invoice. | 안녕하세요, 청구서 관련해서 질문이 있어요.
+B I'm afraid I'm not the right person for that. | 죄송하지만 그건 제 담당이 아니에요.
+A Oh, who should I talk to? | 아, 누구에게 말하면 될까요?
+B You should speak to Karen in accounting. | 회계팀 캐런에게 말씀하시면 돼요.
+A Do you have her number? | 번호 아세요?
+B I'll put you through to her now. | 지금 연결해 드릴게요.
+Q 전화를 건 사람은 누구와 이야기해야 하나요? | 회계팀 캐런 | 영업팀 캐런 | 전화를 받은 남자
+P I'm not the right person for that. | 그건 제 담당이 아니에요. | It's not my job보다 훨씬 정중하게 들려요. | 이 프로젝트는 제 담당이 아니에요. | I'm not the right person for this project. | I'm afraid I'm not the right person for that; I'm not the best person for that
+P You should speak to Karen in accounting. | 회계팀 캐런에게 말씀하시면 돼요. | 부서 앞에는 in을 써요. | 인사팀 톰에게 말씀하시면 돼요. | You should speak to Tom in human resources. | You should talk to Karen in accounting; Please speak to Karen in accounting
+P I'll put you through to her now. | 지금 연결해 드릴게요. (그녀에게) | put through는 전화를 '연결해 주다'예요. | 지금 영업팀으로 연결해 드릴게요. | I'll put you through to sales now. | I'll connect you to her now; Let me put you through to her; I'll transfer you to her now
+R 부서 안내 | Need help? Contact Leo for laptops and passwords. Contact Nina for travel and hotel bookings. Contact Paul for pay and holidays. For anything else, email the front desk. | 출장 호텔을 예약하려면 누구에게 연락해야 하나요? | 니나 | 리오 | 폴
+M 노트북 고장 문의를 받았지만 담당이 아닙니다. 정중하게 말하고 리오에게 연결하세요. | 담당이 아니라고 정중하게 말했다;담당자를 알려 줬다;연결하겠다고 했다 | I'm afraid I'm not the right person for that. You should speak to Leo in IT. I'll put you through to him now.
+
+# 회사 소개하기 | 행사장에서 처음 만난 사람과 이야기합니다.
+A What does your company do? | 회사는 무슨 일을 하나요?
+B We make software for small shops. | 작은 가게를 위한 소프트웨어를 만들어요.
+A Interesting. Where are you based? | 흥미롭네요. 어디에 있나요?
+B We're based in Seoul. | 본사는 서울에 있어요.
+B We also have an office in Singapore. | 싱가포르에도 사무실이 있어요.
+A Here's my card. Let's talk more. | 제 명함이에요. 더 이야기해요.
+Q 이 회사의 고객은 누구인가요? | 작은 가게 | 큰 은행 | 학교
+P We make software for small shops. | 작은 가게를 위한 소프트웨어를 만들어요. | 회사 소개는 make A for B로 시작하면 쉬워요. | 학교를 위한 앱을 만들어요. | We make apps for schools. | We create software for small shops; We develop software for small shops
+P We're based in Seoul. | 본사는 서울에 있어요. | be based in은 회사나 사람의 주된 활동지를 말해요. | 본사는 런던에 있어요. | We're based in London. | Our company is based in Seoul; Our head office is in Seoul
+P We also have an office in Singapore. | 싱가포르에도 사무실이 있어요. | also는 일반 동사 앞에 와요. | 부산에도 공장이 있어요. | We also have a factory in Busan. | We have an office in Singapore too; We have an office in Singapore as well
+M 행사에서 만난 사람에게 회사를 소개하세요. 하는 일과 위치를 넣으세요. | 회사가 하는 일을 말했다;고객이나 제품을 말했다;위치를 말했다 | We make furniture for offices. We're based in Incheon. We also have a shop in Seoul.
+
+# 요청 받고 답하기 | 동료가 자리로 찾아와 부탁합니다.
+A Do you have a minute? | 잠깐 시간 있으세요?
+B Sure. What can I do for you? | 그럼요. 무엇을 도와드릴까요?
+A Could you check these numbers? | 이 숫자 좀 확인해 주시겠어요?
+B No problem. When do you need it by? | 문제없어요. 언제까지 필요하세요?
+A By the end of the day, if possible. | 가능하면 오늘 안으로요.
+B I'll get back to you this afternoon. | 오후에 답변드릴게요.
+Q 여자가 부탁한 일은 무엇인가요? | 숫자 확인 | 회의 준비 | 전화 연결
+P What can I do for you? | 무엇을 도와드릴까요? | What do you want?는 차갑게 들려서 피하는 편이 좋아요. | 고객님 팀을 위해 무엇을 도와드릴까요? | What can I do for your team? | How can I help you?; How can I help?
+P When do you need it by? | 언제까지 필요하세요? | 끝의 by를 붙여야 마감을 묻는 말이 돼요. | 언제까지 보고서가 필요하세요? | When do you need the report by? | By when do you need it?; When do you need this by?
+P I'll get back to you this afternoon. | 오후에 답변드릴게요. | get back to는 확인한 뒤 '다시 연락하다'예요. | 내일 답변드릴게요. | I'll get back to you tomorrow. | I will get back to you this afternoon; I'll let you know this afternoon
+M 동료가 자료 확인을 부탁했습니다. 기한을 묻고 언제 답할지 알려 주세요. | 돕겠다고 했다;기한을 물었다;답할 때를 말했다 | Sure, no problem. When do you need it by? I'll get back to you tomorrow morning.
+
+# 9주차 도전 | 신입 사원이 회사 투어를 받습니다. 처음 듣는 대화예요.
+A This is the support team. They handle customer calls. | 여기는 지원팀이에요. 고객 전화를 처리해요.
+B And who is in charge of training? | 교육은 누가 담당하나요?
+A That's Julia. She's on the third floor. | 줄리아예요. 3층에 있어요.
+B Should I speak to her about my laptop, too? | 노트북도 그분께 말씀드리면 되나요?
+A No, she's not the right person for that. Ask Ben in IT. | 아니요, 그건 담당이 아니에요. IT팀 벤에게 물어보세요.
+B Got it. Thanks for showing me around. | 알겠습니다. 안내해 주셔서 감사해요.
+Q 노트북 문제는 누구에게 물어야 하나요? | IT팀 벤 | 3층의 줄리아 | 지원팀 직원
+R 업무 요청 메일 | Hi team, I need two things this week. First, the client wants a new price list. Second, the meeting room screen is broken. Emma handles prices, and Ryan takes care of the office. Thanks, Grace | 고장 난 화면은 누가 처리해야 하나요? | 라이언 | 에마 | 그레이스
+M 가격표 요청을 에마에게 전달하세요. 무엇이 필요한지, 누구의 요청인지 넣고 기한을 물어보세요. | 가격표가 필요하다고 했다;누구의 요청인지 말했다;언제까지 되는지 물었다 | Hi Emma, the client wants a new price list. Grace asked for it this week. When can you finish it by?

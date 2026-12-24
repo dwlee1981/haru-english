@@ -1,0 +1,93 @@
+W 갈등 해결 | 협상 | 화난 상대의 말을 듣고 사실을 확인한 뒤 해결안을 맞춥니다.
+
+# 화난 고객 진정시키기 | 고객이 전화로 크게 화를 냅니다.
+A This is the third time I've called about this! | 이 일로 전화한 게 세 번째예요!
+B I'm sorry you've had to call again. I want to get this sorted out today. | 다시 전화하시게 해서 죄송합니다. 오늘 꼭 해결하겠습니다.
+A That's what the last person said. | 지난번 사람도 그렇게 말했어요.
+B I understand why you're upset. Can you walk me through what happened? | 화나신 이유를 이해합니다. 무슨 일이 있었는지 차례대로 말씀해 주시겠어요?
+A Fine. It started on the second of May. | 좋아요. 5월 2일에 시작됐어요.
+B Thank you. I'm writing this down. | 감사합니다. 적고 있습니다.
+Q 남자가 해결책을 말하기 전에 먼저 한 일은 무엇인가요? | 감정을 인정하고 있었던 일을 물었다 | 바로 환불을 약속했다 | 다른 직원을 탓했다
+P I want to get this sorted out today. | 오늘 꼭 해결하겠습니다. | sort out은 문제를 '정리해 해결하다'예요. | 회의 전에 이걸 해결하고 싶어요. | I want to get this sorted out before the meeting. | I'd like to get this sorted out today
+P I understand why you're upset. | 화나신 이유를 이해합니다. | 잘못을 다 인정하지 않아도 감정은 인정할 수 있어요. | 당신이 걱정하는 이유를 이해합니다. | I understand why you're worried. | I can understand why you're upset
+P Can you walk me through what happened? | 무슨 일이 있었는지 차례대로 말씀해 주시겠어요? | walk me through로 순서대로 듣겠다는 뜻을 전해요. | 계획을 차례대로 말씀해 주시겠어요? | Can you walk me through the plan? | Could you walk me through what happened?
+M 이웃이 우리 집 공사 소음으로 화가 나 찾아왔습니다. 감정을 인정하고, 상황을 묻고, 해결 의지를 보이세요. | 감정을 인정했다;있었던 일을 물었다;해결하겠다고 했다 | I'm sorry about the noise. I understand why you're upset. Can you walk me through what happened? At what time was it the worst? I want to get this sorted out today.
+
+# 사실 확인하기 | 서로 말이 달라 기록을 맞춰 봅니다.
+A You promised delivery on the first. | 1일에 배송한다고 약속하셨잖아요.
+B According to our records, it was the tenth. | 저희 기록에는 10일로 되어 있어요.
+A That's not what I was told on the phone. | 전화로 들은 것과 달라요.
+B Do you happen to have the email? | 혹시 메일을 가지고 계세요?
+A Yes. It says "early May." | 네. "5월 초"라고 돼 있어요.
+B I see. So we both have a point. That was too vague. | 그렇군요. 양쪽 다 일리가 있네요. 너무 모호했어요.
+Q 오해가 생긴 원인은 무엇인가요? | 메일의 날짜 표현이 모호했다 | 고객이 메일을 지웠다 | 배송 기사가 길을 잃었다
+P According to our records, it was the tenth. | 저희 기록에는 10일로 되어 있어요. | '당신이 틀렸다' 대신 기록을 주어로 삼아요. | 저희 기록에는 이미 결제하신 걸로 되어 있어요. | According to our records, you've already paid. | Our records say it was the tenth
+P Do you happen to have the email? | 혹시 메일을 가지고 계세요? | happen to를 넣으면 '혹시'라는 부드러운 질문이 돼요. | 혹시 그의 번호를 아세요? | Do you happen to know his number? | Do you have the email, by any chance?
+P We both have a point. | 양쪽 다 일리가 있네요. | have a point는 '일리가 있다'예요. | 그녀 말에 일리가 있네요. | She has a point. | So we both have a point
+M 손님은 무료 수리를 약속받았다고 하지만 기록에는 '50% 할인'입니다. 사실을 확인하고 자료가 있는지 정중히 물어보세요. | 기록의 내용을 말했다;탓하지 않았다;자료가 있는지 물었다 | According to our records, you were offered fifty percent off, not a free repair. Do you happen to have the message we sent you? If it says free, I'll make sure we do that.
+
+# 책임 나누기 | 문제의 원인이 양쪽에 있습니다.
+B Let's not focus on whose fault it is. | 누구 잘못인지에 집중하지 말죠.
+A But you sent the wrong size. | 하지만 다른 크기를 보내셨잖아요.
+B We did, and I take responsibility for that. | 그랬습니다. 그 점은 제가 책임지겠습니다.
+B However, the order form was changed after we confirmed it. | 하지만 저희가 확인한 뒤에 주문서가 바뀌었어요.
+A That's true. We should have called you. | 맞아요. 저희가 전화했어야 했네요.
+B So how can we fix this together? | 그럼 함께 어떻게 고칠까요?
+Q 두 회사가 각각 인정한 잘못은 무엇인가요? | 잘못된 크기를 보낸 것과 변경을 알리지 않은 것 | 늦게 보낸 것과 결제하지 않은 것 | 둘 다 주문서를 잃어버린 것
+P Let's not focus on whose fault it is. | 누구 잘못인지에 집중하지 말죠. | 탓하기에서 해결로 대화의 방향을 돌려요. | 돈에 집중하지 말죠. | Let's not focus on the money. | Let's not worry about whose fault it is
+P I take responsibility for that. | 그 점은 제가 책임지겠습니다. | for that으로 책임지는 범위를 분명히 해요. | 지연에 대해서는 제가 책임지겠습니다. | I take responsibility for the delay. | I take full responsibility for that
+P How can we fix this together? | 함께 어떻게 고칠까요? | together 한 단어가 상대를 같은 편으로 만들어요. | 함께 어떻게 비용을 줄일까요? | How can we cut costs together? | So how can we fix this together?
+M 행사 음식이 부족했습니다. 업체는 적게 만들었고, 우리는 늘어난 인원을 늦게 알렸습니다. 책임을 나누고 해결로 이끄세요. | 우리 책임을 인정했다;상대 책임을 사실로 말했다;함께 해결하자고 했다 | We told you about the extra guests too late, and I take responsibility for that. However, there wasn't enough food even for the first number. Let's not focus on whose fault it is. How can we fix this together?
+
+# 해결안 협상하기 | 세입자와 집주인이 수리비를 두고 이야기합니다.
+A The washing machine broke, and I had to use a laundry shop for a month. | 세탁기가 고장 나서 한 달 동안 세탁소를 이용했어요.
+B I can replace the machine this week. | 이번 주에 세탁기를 바꿔 드릴 수 있어요.
+A And the laundry? I'd like to be paid back. | 세탁비는요? 돌려받고 싶어요.
+B How much did it come to? | 얼마나 나왔어요?
+A Eighty dollars. I kept every receipt. | 80달러요. 영수증을 다 모아 뒀어요.
+B Would you be willing to take it off next month's rent? | 다음 달 집세에서 빼는 건 괜찮으시겠어요?
+Q 집주인이 세탁비를 처리하려는 방법은 무엇인가요? | 다음 달 집세에서 빼기 | 현금으로 바로 주기 | 세탁기로 대신하기
+P I'd like to be paid back. | 돌려받고 싶어요. | pay back은 쓴 돈을 '갚다, 돌려주다'예요. | 내용을 계속 전달받고 싶어요. | I'd like to be kept informed. | I would like to be paid back
+P How much did it come to? | 얼마나 나왔어요? | come to로 합계가 얼마인지 물어요. | 수리는 얼마나 나왔어요? | How much did the repair come to? | How much was it in total?
+P Would you be willing to take it off next month's rent? | 다음 달 집세에서 빼는 건 괜찮으시겠어요? | be willing to는 기꺼이 받아들일 뜻이 있는지를 물어요. | 일주일 더 기다리는 건 괜찮으시겠어요? | Would you be willing to wait another week? | Are you willing to take it off next month's rent?
+R 사건 기록 | Case 77. May 3: Guest reports broken heater. May 4: Staff bring a small heater. May 5: Guest asks for a new room; none free. May 6: Guest leaves 2 days early and asks for a refund of all 5 nights. Hotel offers to refund 2 nights. Open: May 3 and 4. | 아직 합의되지 않은 것은 무엇인가요? | 5월 3일과 4일 숙박비 | 일찍 떠난 이틀 치 숙박비 | 작은 난방기 비용
+M 읽은 사건의 호텔 담당자입니다. 사실을 확인하고, 아직 남은 문제에 대한 해결안을 손님에게 제안하세요. | 사실을 순서대로 확인했다;이미 제안한 것을 말했다;남은 문제의 안을 냈다 | According to our records, your heater broke on May third, and we only had a small one. I'm sorry about that. We'll refund the two nights you didn't stay. Would you be willing to accept half price for the third and the fourth?
+
+# 중간에서 돕기 | 두 동료 사이에서 이야기를 풀어 갑니다.
+B Can I stop you both for a second? | 두 분 잠깐 멈춰 볼까요?
+A He keeps interrupting me! | 저 사람이 자꾸 제 말을 끊어요!
+B I know. Let's hear one person at a time. | 알아요. 한 사람씩 들어 보죠.
+A All I'm asking for is a clear deadline. | 제가 요구하는 건 분명한 마감일뿐이에요.
+B Okay. So the real issue is the schedule, not the design. | 네. 그러니까 진짜 문제는 디자인이 아니라 일정이네요.
+A Yes. Finally, someone gets it. | 네. 드디어 알아주는 사람이 있네요.
+Q 남자가 짚어 낸 진짜 문제는 무엇인가요? | 일정 | 디자인 | 말투
+P Let's hear one person at a time. | 한 사람씩 들어 보죠. | 편들지 않고 순서를 정하는 말이에요. | 한 번에 한 문제씩 풀어 보죠. | Let's solve one problem at a time. | Let's listen to one person at a time
+P All I'm asking for is a clear deadline. | 제가 요구하는 건 분명한 마감일뿐이에요. | 요구를 하나로 좁히면 상대가 받아들이기 쉬워요. | 제가 요구하는 건 조금 더 많은 시간뿐이에요. | All I'm asking for is a little more time. | I'm only asking for a clear deadline
+P The real issue is the schedule, not the design. | 진짜 문제는 디자인이 아니라 일정이네요. | the real issue로 겉으로 드러난 다툼 밑의 문제를 짚어요. | 진짜 문제는 돈이 아니라 신뢰네요. | The real issue is trust, not money. | So the real issue is the schedule, not the design
+M 룸메이트 두 명이 냉장고 자리로 다투고 있습니다. 중간에서 순서를 정해 듣고, 진짜 문제를 짚어 말하세요. | 한 명씩 듣자고 했다;요구를 확인했다;진짜 문제를 짚었다 | Can I stop you both for a second? Let's hear one person at a time. So Mina needs space for her lunch boxes, and Joe shops only once a week. The real issue is the size of the fridge, not each other.
+
+# 남은 문제 구분하기 | 합의한 것과 아닌 것을 정리합니다.
+A Can we sum up where we are? | 어디까지 왔는지 정리해 볼까요?
+B We've agreed on the refund. | 환불에는 합의했습니다.
+A Yes, two hundred dollars by Friday. | 네, 금요일까지 200달러요.
+B What's still open is the question of the extra work. | 아직 남은 건 추가 작업 문제예요.
+A I'd like to settle that before we sign anything. | 뭔가에 서명하기 전에 그걸 정리하고 싶어요.
+B Agreed. Let's meet again on Thursday with the figures. | 동의해요. 목요일에 수치를 가지고 다시 만나죠.
+Q 목요일에 다시 만나 다룰 것은 무엇인가요? | 추가 작업 문제 | 환불 금액 | 환불 날짜
+P Can we sum up where we are? | 어디까지 왔는지 정리해 볼까요? | sum up은 긴 논의를 '요약하다'예요. | 우리가 배운 걸 정리해 볼까요? | Can we sum up what we've learned? | Could we sum up where we are?
+P What's still open is the question of the extra work. | 아직 남은 건 추가 작업 문제예요. | open은 '아직 결정되지 않은'이에요. | 아직 남은 건 시작일이에요. | What's still open is the start date. | The question of the extra work is still open
+P I'd like to settle that before we sign anything. | 뭔가에 서명하기 전에 그걸 정리하고 싶어요. | settle은 문제를 '매듭짓다'예요. | 떠나기 전에 계산을 정리하고 싶어요. | I'd like to settle the bill before we leave. | I would like to settle that before we sign anything
+M 업체와 배송 지연 문제를 논의했습니다. 배송비 면제는 합의했고, 다음 주문 할인은 미정입니다. 정리하고 다음 단계를 정하세요. | 합의한 것을 말했다;남은 것을 말했다;다음에 만날 때나 할 일을 정했다 | Can we sum up where we are? We've agreed that this delivery is free. What's still open is the discount on our next order. I'd like to settle that this week. Could you send me an offer by Wednesday?
+
+# 47주차 도전 | 공사 업체와 집주인의 통화입니다. 처음 듣는 대화예요.
+A Your workers painted my kitchen yellow. I ordered white. | 직원들이 부엌을 노란색으로 칠했어요. 저는 흰색을 주문했는데요.
+B I have the form here. It says "warm white," number twelve. | 여기 양식이 있는데 "웜 화이트" 12번이라고 되어 있어요.
+A Number twelve is not white. Come and see it. | 12번은 흰색이 아니에요. 와서 보세요.
+B Did anyone show you a sample on the wall? | 벽에 칠한 견본을 보여 드렸나요?
+A No, only a small card. | 아니요, 작은 카드만요.
+B Then that's on us. We'll repaint it for free, but could you pay for the new paint? | 그럼 저희 잘못이네요. 무료로 다시 칠해 드릴 텐데, 새 페인트 값은 내 주실 수 있나요?
+A Half of it. And I want to see a sample first. | 절반만요. 그리고 견본을 먼저 보고 싶어요.
+B That's fair. I'll bring three on Monday. | 좋습니다. 월요일에 세 가지를 가져갈게요.
+Q 두 사람이 페인트 값에 대해 합의한 것은 무엇인가요? | 집주인이 절반만 낸다 | 업체가 모두 낸다 | 집주인이 모두 낸다
+R 통화 기록 요약 | Ms. Bell says the course ended two weeks early. Teacher says two classes were canceled for snow and offered online; Ms. Bell did not join. Agreed: free access to the next course for 2 weeks. Not agreed: refund of $60. Next call: Friday, 3 p.m. | 양쪽의 말이 갈리는 지점은 무엇인가요? | 빠진 수업이 온라인으로 제공되었으므로 환불할지 | 눈이 왔는지 | 다음 강좌가 언제인지
+M 읽은 기록을 바탕으로 벨 씨에게 메일을 쓰세요. 두 입장, 합의한 것, 남은 것, 다음 통화를 정리하세요. | 양쪽 입장을 공정하게 썼다;합의한 것을 썼다;남은 문제와 다음 통화를 썼다 | Dear Ms. Bell, thank you for your time today. You said the course ended early, and the teacher said two classes were moved online. We've agreed that you can join the next course for two weeks for free. What's still open is the refund of sixty dollars. I'll call you on Friday at three.

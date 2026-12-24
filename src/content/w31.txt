@@ -1,0 +1,91 @@
+W 사과와 해명 | 관계 | 실수를 인정하고, 변명에 그치지 않고 바로잡을 행동을 약속합니다.
+
+# 바로 사과하기 | 친구와의 약속을 잊어버렸습니다.
+A I waited for you for an hour yesterday. | 어제 한 시간이나 기다렸어.
+B I'm so sorry. I completely forgot. | 정말 미안해. 완전히 잊어버렸어.
+A You could have at least called. | 적어도 전화는 할 수 있었잖아.
+B You're right. There's no excuse. | 맞아. 변명의 여지가 없어.
+A I was worried about you. | 걱정했단 말이야.
+B Let me make it up to you. Dinner is on me. | 내가 만회할게. 저녁은 내가 살게.
+Q 남자는 사과하면서 무엇을 약속했나요? | 저녁을 사기 | 매일 전화하기 | 약속 시간을 바꾸기
+P I completely forgot. | 완전히 잊어버렸어. | 핑계 대지 않고 잘못을 그대로 인정하는 말이에요. | 네 생일을 완전히 잊어버렸어. | I completely forgot your birthday. | I totally forgot
+P There's no excuse. | 변명의 여지가 없어. | excuse는 '변명, 핑계'예요. | 늦은 것에는 변명의 여지가 없어. | There's no excuse for being late. | There is no excuse; I have no excuse
+P Let me make it up to you. | 내가 만회할게. | make it up to는 잘못한 일을 '보상하다'예요. | 이번 주말에 만회할게. | Let me make it up to you this weekend. | I'll make it up to you
+M 친구의 전시회 첫날을 잊었습니다. 인정하고, 사과하고, 만회할 방법을 말하세요. | 잊었다고 인정했다;변명하지 않았다;만회할 방법을 말했다 | I'm so sorry. I completely forgot about your opening day. There's no excuse. Let me make it up to you. Can we go together on Saturday, and lunch is on me?
+
+# 이유 설명하기 | 마감을 넘긴 까닭을 상사에게 말합니다.
+A The report was due this morning. | 보고서 마감이 오늘 아침이었어요.
+B I know. I should have told you sooner. | 압니다. 더 일찍 말씀드렸어야 했어요.
+A What happened? | 무슨 일이 있었나요?
+B I underestimated how long it would take. | 얼마나 걸릴지 너무 짧게 잡았습니다.
+A When can I have it? | 언제 받을 수 있죠?
+B By three today. And I'll update you earlier next time. | 오늘 3시까지요. 다음에는 더 일찍 알려 드리겠습니다.
+Q 보고서가 늦어진 이유는 무엇인가요? | 걸리는 시간을 잘못 예상해서 | 컴퓨터가 고장 나서 | 자료를 받지 못해서
+P I should have told you sooner. | 더 일찍 말씀드렸어야 했어요. | 늦은 것보다 알리지 않은 것을 사과하는 말이에요. | 더 일찍 떠났어야 했어요. | I should have left sooner. | I should've told you sooner; I should have told you earlier
+P I underestimated how long it would take. | 얼마나 걸릴지 너무 짧게 잡았습니다. | underestimate는 실제보다 '적게 어림하다'예요. | 비용이 얼마나 들지 너무 적게 잡았습니다. | I underestimated how much it would cost. | I underestimated how long it was going to take
+P I'll update you earlier next time. | 다음에는 더 일찍 알려 드리겠습니다. | 사과는 앞으로 바꿀 행동으로 끝내는 것이 좋아요. | 다음에는 두 번 확인하겠습니다. | I'll check it twice next time. | Next time, I'll update you earlier
+M 동료에게 보내기로 한 자료를 하루 늦게 보냅니다. 이유, 지금 할 일, 다음에 바꿀 점을 말하세요. | 더 일찍 알렸어야 한다고 했다;이유를 말했다;앞으로의 행동을 말했다 | I'm sorry this is late. I should have told you sooner. I underestimated how long it would take. The file is attached now, and I'll update you earlier next time.
+
+# 오해 풀기 | 농담이 상대를 불쾌하게 했습니다.
+B I didn't mean to upset you earlier. | 아까 기분 상하게 하려던 게 아니었어.
+A Well, it did hurt a little. | 음, 조금 상처받긴 했어.
+B It was a bad joke. I wasn't thinking. | 나쁜 농담이었어. 생각이 짧았어.
+A People laughed, and I felt stupid. | 사람들이 웃어서 내가 바보 같았어.
+B I'm sorry. It won't happen again. | 미안해. 다시는 그런 일 없을 거야.
+A Okay. Thanks for coming to talk to me. | 알았어. 와서 이야기해 줘서 고마워.
+Q 여자가 상처받은 이유는 무엇인가요? | 농담 때문에 사람들 앞에서 웃음거리가 되어서 | 약속에 늦어서 | 비밀을 말해서
+P I didn't mean to upset you. | 기분 상하게 하려던 게 아니었어. | didn't mean to는 '그럴 뜻이 아니었다'예요. | 널 깨우려던 게 아니었어. | I didn't mean to wake you up. | I didn't mean to upset you earlier; I never meant to upset you
+P I wasn't thinking. | 생각이 짧았어. | 깊이 생각하지 않고 한 행동을 인정하는 말이에요. | 듣고 있지 않았어. | I wasn't listening. | I just wasn't thinking
+P It won't happen again. | 다시는 그런 일 없을 거야. | 짧지만 책임 있는 약속이에요. | 그건 다시 바뀌지 않을 거야. | It won't change again. | It will not happen again
+M 회의에서 동료의 말을 여러 번 끊었습니다. 찾아가서 사과하고 앞으로 어떻게 할지 말하세요. | 의도가 아니었다고 했다;잘못을 인정했다;약속을 했다 | I didn't mean to cut you off in the meeting. I wasn't thinking, and I'm sorry. It won't happen again. Next time, I'll wait until you finish.
+
+# 물건을 망가뜨렸을 때 | 빌린 물건에 문제가 생겼습니다.
+B I have something to tell you. I scratched your camera. | 할 말이 있어. 네 카메라를 긁었어.
+A Oh no. How bad is it? | 이런. 얼마나 심해?
+B It still works, but there's a mark on the lens. | 작동은 하는데 렌즈에 자국이 있어.
+A How did it happen? | 어쩌다 그랬어?
+B I dropped it on the stairs. I'll pay for the repair. | 계단에서 떨어뜨렸어. 수리비는 내가 낼게.
+A Thanks for being honest with me. | 솔직하게 말해 줘서 고마워.
+Q 카메라의 상태는 어떤가요? | 작동하지만 렌즈에 자국이 있다 | 전혀 작동하지 않는다 | 겉만 조금 더러워졌다
+P I have something to tell you. | 할 말이 있어. | 어려운 이야기를 꺼내기 전에 상대를 준비시켜요. | 보여 줄 게 있어. | I have something to show you. | There's something I need to tell you
+P I'll pay for the repair. | 수리비는 내가 낼게. | 책임질 내용을 먼저 제안하면 사과가 분명해져요. | 피해는 내가 물어낼게. | I'll pay for the damage. | I will pay for the repair; Let me pay for the repair
+P Thanks for being honest with me. | 솔직하게 말해 줘서 고마워. | being 뒤에 형용사를 넣어 태도에 감사해요. | 참을성 있게 대해 줘서 고마워. | Thanks for being patient with me. | Thank you for being honest with me
+R 이웃의 쪽지 | Hello, I'm Dan from 2B. I'm sorry about the noise last night. My son was having a birthday party and we lost track of time. I've asked him to finish by 10 next time. If it's ever too loud, please call me: 555-0134. | 댄이 앞으로 하겠다고 한 것은 무엇인가요? | 다음부터 10시까지 끝내기 | 파티를 하지 않기 | 이사 가기
+M 읽은 쪽지에 답장하세요. 사과를 받아들이고, 바라는 점을 부드럽게 한 가지 말하세요. | 쪽지에 감사했다;사과를 받아들였다;바라는 점을 말했다 | Hi Dan, thanks for your note and for being honest with me. Don't worry about it. Parties are fun! I get up early on weekdays, so finishing by ten would really help. Happy birthday to your son.
+
+# 사과 받아들이기 | 동료가 실수를 사과하러 왔습니다.
+A I'm sorry I blamed you in front of everyone. | 모두 앞에서 당신 탓을 해서 미안해요.
+B I appreciate you saying that. | 그렇게 말해 줘서 고마워요.
+A I didn't have all the facts. | 사실을 다 알지 못했어요.
+B It's okay. Let's just move on. | 괜찮아요. 이제 넘어가죠.
+A I'll tell the team it was my mistake. | 제 실수였다고 팀에 말할게요.
+B That would mean a lot to me. | 그러면 저에게 큰 의미가 있을 거예요.
+Q 여자는 팀에 무엇을 말하려고 하나요? | 자신의 실수였다는 것 | 남자가 그만둔다는 것 | 회의 날짜가 바뀐 것
+P I appreciate you saying that. | 그렇게 말해 줘서 고마워요. | appreciate 뒤에 사람과 -ing를 이어 행동에 감사해요. | 와 줘서 고마워요. | I appreciate you coming. | I appreciate your saying that
+P Let's just move on. | 이제 넘어가죠. | 지난 일을 붙잡지 말고 '다음으로 나아가자'는 뜻이에요. | 다음 주제로 넘어가죠. | Let's move on to the next topic. | Let's move on
+P That would mean a lot to me. | 그러면 저에게 큰 의미가 있을 거예요. | 상대의 행동이 소중하다고 알려 주는 말이에요. | 당신의 도움은 저에게 큰 의미가 있어요. | Your help means a lot to me. | It would mean a lot to me
+M 친구가 비밀을 말해 버린 일을 사과합니다. 사과를 받아들이고, 다시 믿기 위해 바라는 점을 말하세요. | 사과에 고맙다고 했다;넘어가자고 했다;바라는 점을 말했다 | I appreciate you saying that. It did hurt, but let's just move on. Next time, please ask me first. That would mean a lot to me.
+
+# 후속 행동 약속하기 | 잘못된 안내로 손님이 헛걸음을 했습니다.
+A I came all the way here, and you're closed. | 여기까지 왔는데 문을 닫았네요.
+B I'm terribly sorry. Our website was wrong. | 정말 죄송합니다. 홈페이지가 잘못되어 있었어요.
+A I took a day off for this. | 이것 때문에 하루 휴가를 냈어요.
+B I understand how frustrating that is. | 얼마나 답답하실지 이해합니다.
+B I'll fix the website today and open early for you tomorrow. | 오늘 홈페이지를 고치고 내일 일찍 열어 드리겠습니다.
+A Well, okay. Could you do eight o'clock? | 음, 알겠어요. 8시에 가능할까요?
+Q 남자가 오늘 하기로 한 일은 무엇인가요? | 홈페이지 고치기 | 가게를 일찍 열기 | 손님 집에 방문하기
+P I'm terribly sorry. | 정말 죄송합니다. | 큰 불편을 준 손님에게 쓰는 강한 사과예요. | 기다리게 해서 정말 죄송합니다. | I'm terribly sorry for the wait. | I am terribly sorry
+P I understand how frustrating that is. | 얼마나 답답하실지 이해합니다. | 해결책을 말하기 전에 감정을 먼저 인정해요. | 이것이 얼마나 중요한지 이해합니다. | I understand how important this is. | I understand how frustrating it is
+P I'll fix the website today. | 오늘 홈페이지를 고치겠습니다. | 무엇을 언제까지 할지 말해야 약속이 돼요. | 오늘 밤 직원들과 이야기하겠습니다. | I'll talk to the staff tonight. | I will fix the website today
+M 식당에서 예약을 빠뜨려 손님이 기다리고 있습니다. 직원으로서 사과하고, 지금 할 일과 앞으로의 조치를 말하세요. | 사과했다;감정을 인정했다;지금과 앞으로의 행동을 말했다 | I'm terribly sorry. We missed your reservation. I understand how frustrating that is. I'll have a table for you in ten minutes, and drinks are on us. I'll check our booking system tonight.
+
+# 31주차 도전 | 동업하는 두 사람이 통화합니다. 처음 듣는 대화예요.
+A You sent the client last year's prices. | 고객에게 작년 가격표를 보냈어요.
+B What? Oh no. I opened the wrong file. | 네? 이런. 다른 파일을 열었네요.
+A They've already said yes, so we could lose nine hundred dollars. | 이미 좋다고 해서 900달러를 손해 볼 수 있어요.
+B This is on me. I'll call them now and explain. | 이건 제 책임이에요. 지금 전화해서 설명할게요.
+A What if they want to keep the old price? | 예전 가격을 고집하면요?
+B I'll offer to split the difference. And I'll delete the old file today. | 차액을 반씩 부담하자고 할게요. 그리고 오늘 옛 파일을 지울게요.
+Q 같은 실수를 막기 위해 남자가 하려는 일은 무엇인가요? | 옛 가격표 파일을 지우기 | 고객에게 전화하기 | 가격을 올리기
+R 사과 메일 | Dear guests, Last night's concert started 50 minutes late because the sound system failed. We should have told you what was happening. We will refund 30% of every ticket this week, and from now on, staff will give updates every ten minutes. | 주최 측이 인정한 잘못은 무엇인가요? | 상황을 알리지 않은 것 | 표를 너무 비싸게 판 것 | 공연을 취소한 것
+M 내가 운영하는 요리 수업이 재료를 잘못 사서 30분 늦게 시작했습니다. 수강생에게 사과 메일을 쓰세요. | 잘못을 인정했다;이유를 짧게 썼다;보상이나 재발 방지를 썼다 | Dear students, I'm terribly sorry that today's class started thirty minutes late. I bought the wrong ingredients, and I should have checked them sooner. Next week's class will be thirty minutes longer. From now on, I'll check everything the day before.

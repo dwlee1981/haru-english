@@ -1,0 +1,90 @@
+W 변화 비교 | 경험 설명 | 예전과 지금을 견주고, 숫자의 변화를 말로 풀어냅니다.
+
+# 예전과 지금 | 옛 사진을 보며 이야기합니다.
+A Is this really our street? | 이게 정말 우리 동네 길이야?
+B Yes, thirty years ago. There used to be a farm here. | 응, 30년 전에. 여기 농장이 있었어.
+A It looks completely different now. | 지금은 완전히 달라 보이네.
+B The only thing that hasn't changed is the church. | 변하지 않은 건 교회뿐이야.
+A And that big tree next to it. | 그 옆에 있는 큰 나무도.
+B Oh, you're right. It's just taller now. | 아, 맞다. 키만 더 컸네.
+Q 예전과 지금 모두 있는 것은 무엇인가요? | 교회와 큰 나무 | 농장과 교회 | 농장과 큰 나무
+P There used to be a farm here. | 여기 농장이 있었어. | there used to be는 지금은 없어진 것을 말해요. | 여기 극장이 있었어. | There used to be a theater here. | A farm used to be here
+P It looks completely different now. | 지금은 완전히 달라 보이네. | completely로 변화의 크기를 강조해요. | 넌 지금 완전히 달라 보여. | You look completely different now. | It looks totally different now
+P The only thing that hasn't changed is the church. | 변하지 않은 건 교회뿐이야. | the only thing that으로 하나만 짚어 강조해요. | 작동하지 않는 건 문뿐이야. | The only thing that isn't working is the door. | The church is the only thing that hasn't changed
+M 어릴 때 살던 동네와 지금의 모습을 비교하세요. 없어진 것, 달라진 느낌, 그대로인 것을 넣으세요. | 없어진 것을 말했다;달라진 점을 말했다;그대로인 것을 말했다 | There used to be a small river behind my house. It looks completely different now, because they built a road. The only thing that hasn't changed is the old bakery.
+
+# 습관의 변화 | 오랜만에 만난 친구가 달라졌습니다.
+B You ordered tea? You used to live on coffee. | 차를 시켰어? 넌 커피로 살았잖아.
+A I know. I've cut down to one cup a day. | 그러게. 하루 한 잔으로 줄였어.
+B How come? | 어쩌다가?
+A I couldn't sleep. I feel much better these days. | 잠을 못 잤거든. 요즘은 훨씬 나아.
+B I'm the opposite. I drink more than ever. | 난 반대야. 그 어느 때보다 많이 마셔.
+A Then you should give tea a try. | 그럼 차를 한번 마셔 봐.
+Q 여자가 커피를 줄인 이유는 무엇인가요? | 잠을 잘 수 없어서 | 돈을 아끼려고 | 맛이 싫어져서
+P I've cut down to one cup a day. | 하루 한 잔으로 줄였어. | cut down to 뒤에 줄인 결과의 양을 넣어요. | 일주일에 이틀로 줄였어. | I've cut down to two days a week. | I cut down to one cup a day
+P I feel much better these days. | 요즘은 훨씬 나아. | these days는 예전과 대비되는 '요즘'이에요. | 요즘은 훨씬 덜 일해. | I work much less these days. | I feel a lot better these days
+P I drink more than ever. | 그 어느 때보다 많이 마셔. | than ever는 '지금까지의 어느 때보다'예요. | 그 어느 때보다 많이 읽어. | I read more than ever. | I drink more than ever before
+M 작년과 지금의 생활 습관을 비교하세요. 줄인 것과 늘린 것, 느낌을 말하세요. | 줄인 것을 말했다;늘린 것을 말했다;지금의 느낌을 말했다 | I used to watch TV every night, but I've cut down to weekends. I walk more than ever. I feel much better these days.
+
+# 숫자로 변화 말하기 | 가게의 손님 수를 살펴봅니다.
+A How were sales this spring? | 올봄 매출은 어땠어요?
+B They went up from two hundred to three hundred a day. | 하루 200에서 300으로 올랐어요.
+A That's a fifty percent increase! | 50퍼센트 증가네요!
+B Yes, but they dropped again in June. | 네, 하지만 6월에 다시 떨어졌어요.
+A Back to the old level? | 예전 수준으로요?
+B Not quite. They've stayed around two fifty since then. | 꼭 그렇진 않아요. 그 뒤로 250쯤을 유지하고 있어요.
+Q 지금 하루 매출은 어느 정도인가요? | 약 250 | 약 200 | 약 300
+P They went up from two hundred to three hundred a day. | 하루 200에서 300으로 올랐어요. | 처음 값은 from, 바뀐 값은 to로 나타내요. | 한 달에 20에서 40으로 올랐어요. | They went up from twenty to forty a month. | They rose from two hundred to three hundred a day
+P They dropped again in June. | 6월에 다시 떨어졌어요. | drop은 '떨어지다', go down보다 빠른 느낌이에요. | 가격이 어제 다시 떨어졌어요. | Prices dropped again yesterday. | They went down again in June
+P They've stayed around two fifty since then. | 그 뒤로 250쯤을 유지하고 있어요. | 변화가 없을 때 stay를 쓰고 since then으로 기간을 붙여요. | 그 뒤로 같은 수준을 유지하고 있어요. | They've stayed the same since then. | They have been around two fifty since then
+M 동호회 회원이 1월 30명, 3월 60명, 5월 이후 50명쯤입니다. 변화를 순서대로 설명하세요. | 오른 것을 from과 to로 말했다;떨어진 것을 말했다;유지되는 것을 말했다 | The number of members went up from thirty in January to sixty in March. It dropped a little in May. It has stayed around fifty since then.
+
+# 통계 요약 읽기 | 직원 설문 결과를 두고 이야기합니다.
+B Last year, a third of us worked from home. | 작년에는 우리 중 3분의 1이 재택근무를 했어요.
+A And now it's more than half. | 그런데 지금은 절반이 넘네요.
+B People also say they have fewer meetings. | 회의가 줄었다고도 해요.
+A But they feel less connected to the team. | 하지만 팀과의 유대는 덜 느낀대요.
+B So it's not all good news. | 그러니까 좋은 소식만은 아니네요.
+A No. It depends on what you compare. | 그렇죠. 무엇을 비교하느냐에 달렸어요.
+Q 재택근무가 늘면서 나빠진 점은 무엇인가요? | 팀과의 유대감 | 회의 횟수 | 일하는 시간
+P A third of us worked from home. | 우리 중 3분의 1이 재택근무를 했어요. | 분수는 a third, a quarter, half처럼 말해요. | 우리 중 4분의 1이 운전해서 출근했어요. | A quarter of us drove to work. | One third of us worked from home
+P They have fewer meetings. | 회의가 줄었다고 해요. | 셀 수 있는 것은 fewer, 셀 수 없는 것은 less를 써요. | 그들은 시간이 더 적어요. | They have less time. | They have fewer meetings now
+P It's not all good news. | 좋은 소식만은 아니네요. | not all은 '모두 그런 것은 아니다'예요. | 나쁜 소식만은 아니네요. | It's not all bad news. | So it's not all good news
+R 통계 요약 | Oakdale Library, 2015 and 2025. Books borrowed: 90,000 down to 61,000. E-books: 4,000 up to 38,000. Visitors per day: 420, almost the same as before. Study rooms: 2 then, 9 now, and still full most evenings. | 10년 동안 거의 변하지 않은 것은 무엇인가요? | 하루 방문자 수 | 빌린 종이책 수 | 공부방 수
+M 읽은 통계에서 변화 두 가지와 변하지 않은 것 한 가지를 설명하세요. | 줄어든 것을 말했다;늘어난 것을 말했다;그대로인 것을 말했다 | People borrow fewer paper books than ten years ago. But e-books went up from four thousand to thirty-eight thousand. The only thing that hasn't changed much is the number of visitors.
+
+# 좋아진 점과 나빠진 점 | 도시와 시골 생활을 비교합니다.
+A Do you miss the city? | 도시가 그리워?
+B Sometimes. The food isn't as good here. | 가끔. 여긴 음식이 그만큼 좋지 않거든.
+A But the air must be cleaner. | 그래도 공기는 더 깨끗하겠지.
+B Much cleaner. And the more I walk, the better I sleep. | 훨씬. 그리고 많이 걸을수록 잠을 더 잘 자.
+A Would you ever move back? | 다시 이사 갈 생각은 있어?
+B Not for now. Overall, I'm happier. | 지금은 없어. 전체적으로 더 행복해.
+Q 남자가 시골 생활에서 아쉬워하는 것은 무엇인가요? | 음식 | 공기 | 잠
+P The food isn't as good here. | 여긴 음식이 그만큼 좋지 않아. | 뒤에 as in the city가 생략된 비교예요. | 여긴 날씨가 그만큼 따뜻하지 않아. | The weather isn't as warm here. | The food here isn't as good
+P The more I walk, the better I sleep. | 많이 걸을수록 잠을 더 잘 자. | the 비교급, the 비교급으로 함께 변하는 일을 말해요. | 많이 연습할수록 말을 더 잘해. | The more I practice, the better I speak. | The more I walk the better I sleep
+P Overall, I'm happier. | 전체적으로 더 행복해. | 장단점을 말한 뒤 Overall로 결론을 내려요. | 전체적으로 더 싸. | Overall, it's cheaper. | Overall, I am happier
+M 예전 직장이나 학교와 지금을 비교하세요. 나빠진 점, 좋아진 점, 전체적인 결론을 말하세요. | 나빠진 점을 말했다;좋아진 점을 말했다;결론을 말했다 | The pay isn't as good here. But I have more free time, and my coworkers are kinder. Overall, I'm much happier.
+
+# 앞으로의 변화 예상하기 | 마을의 변화를 두고 생각을 나눕니다.
+B Do you think the town will keep growing? | 마을이 계속 커질 것 같아요?
+A Probably. More young families are moving in. | 아마도요. 젊은 가족이 더 많이 이사 오고 있어요.
+B Then the school will be too small soon. | 그럼 곧 학교가 너무 작아지겠네요.
+A It already is. They're using the gym as a classroom. | 이미 그래요. 체육관을 교실로 쓰고 있어요.
+B Compared to five years ago, that's a big change. | 5년 전과 비교하면 큰 변화네요.
+A Back then, they were talking about closing it. | 그때는 학교를 닫자는 이야기를 하고 있었죠.
+Q 5년 전 학교의 상황은 어땠나요? | 문을 닫자는 이야기가 있었다 | 학생이 너무 많았다 | 체육관을 새로 지었다
+P More young families are moving in. | 젊은 가족이 더 많이 이사 오고 있어요. | 지금 진행 중인 변화는 be -ing로 말해요. | 더 많은 사람이 자전거를 사고 있어요. | More people are buying bikes. | More and more young families are moving in
+P Compared to five years ago, that's a big change. | 5년 전과 비교하면 큰 변화네요. | compared to로 비교의 기준을 먼저 밝혀요. | 작년과 비교하면 작은 문제네요. | Compared to last year, that's a small problem. | That's a big change compared to five years ago
+P Back then, they were talking about closing it. | 그때는 닫자는 이야기를 하고 있었죠. | back then은 '그 당시에는'이에요. | 그때는 모두 여기서 일하고 있었죠. | Back then, everyone was working here. | At that time, they were talking about closing it
+M 내 일이나 취미가 5년 전과 비교해 어떻게 달라졌고, 앞으로 어떨 것 같은지 말하세요. | 비교 기준을 밝혔다;달라진 점을 말했다;앞으로의 예상을 말했다 | Compared to five years ago, more people are learning languages online. Back then, I went to a class twice a week. I think I'll probably keep studying at home.
+
+# 35주차 도전 | 시청 직원이 자전거 정책 결과를 설명합니다. 처음 듣는 말이에요.
+B Three years ago, only four percent of people rode a bike to work. | 3년 전에는 4퍼센트만 자전거로 출근했습니다.
+B After we built the new lanes, that number went up to eleven percent. | 새 도로를 만든 뒤 그 수치는 11퍼센트로 올랐습니다.
+B Car traffic downtown has fallen slightly, but not as much as we hoped. | 시내 자동차 통행량은 조금 줄었지만 바란 만큼은 아닙니다.
+B The biggest surprise is the buses. | 가장 놀라운 것은 버스입니다.
+B Fewer people take them now, because many of them ride bikes instead. | 이제 버스 이용자가 줄었는데, 많은 분이 대신 자전거를 타기 때문입니다.
+Q 정책의 뜻밖의 결과는 무엇인가요? | 버스 이용자가 줄었다 | 자동차 통행량이 크게 줄었다 | 자전거 이용자가 줄었다
+R 두 해의 설문 | Reading habits of 500 teenagers. 2010: 62% read for fun every day, mostly novels. 2024: 35% read for fun every day, but 71% read online stories at least once a week. Average time spent with friends in person fell from 14 to 8 hours a week. | 2024년 자료에 대한 설명으로 맞는 것은 무엇인가요? | 온라인 이야기를 매주 읽는 청소년이 절반을 넘는다 | 매일 재미로 읽는 청소년이 늘었다 | 친구를 직접 만나는 시간이 늘었다
+M 읽은 설문에서 변화 두 가지를 숫자와 함께 설명하고, 전체적인 느낌을 한 문장으로 말하세요. | 첫째 변화를 숫자로 말했다;둘째 변화를 말했다;전체적인 정리를 했다 | Daily reading for fun dropped from sixty-two to thirty-five percent. Teenagers also spend fewer hours with friends in person. But most of them read online every week. Overall, they haven't stopped reading. It just looks different now.

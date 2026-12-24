@@ -1,0 +1,91 @@
+W 감정과 공감 | 관계 | 상대의 감정을 확인하고, 서두르지 않고 공감하며 답합니다.
+
+# 기분 알아채기 | 평소와 달라 보이는 동료에게 말을 겁니다.
+B You seem a little quiet today. | 오늘 좀 조용해 보이네요.
+A Do I? I didn't sleep well. | 그래요? 잠을 잘 못 잤어요.
+B Is something on your mind? | 마음에 걸리는 일이 있어요?
+A My dad is having surgery tomorrow. | 아버지가 내일 수술을 받으세요.
+B Oh, that must be really stressful. | 아, 정말 마음이 힘들겠어요.
+A It is. Thanks for asking. | 그래요. 물어봐 줘서 고마워요.
+Q 여자가 잠을 잘 못 잔 이유는 무엇인가요? | 아버지의 수술이 걱정되어서 | 일이 너무 많아서 | 몸이 아파서
+P You seem a little quiet today. | 오늘 좀 조용해 보이네요. | seem은 단정하지 않고 '그렇게 보인다'고 말해요. | 오늘 좀 피곤해 보이네요. | You seem a little tired today. | You look a little quiet today
+P Is something on your mind? | 마음에 걸리는 일이 있어요? | on your mind는 자꾸 생각나는 걱정을 말해요. | 일이 마음에 걸려요? | Is work on your mind? | Do you have something on your mind?
+P That must be really stressful. | 정말 마음이 힘들겠어요. | must be로 상대의 기분을 헤아려 줘요. | 정말 신나겠어요. | That must be really exciting. | That must be so stressful
+M 친구가 요즘 말이 없습니다. 안부를 묻고, 친구가 이사 때문에 힘들다고 하면 공감해 주세요. | 달라 보인다고 말했다;무슨 일인지 물었다;공감했다 | You seem a little quiet these days. Is something on your mind? You're moving next week? That must be really stressful.
+
+# 끝까지 들어 주기 | 친구가 속상한 일을 털어놓습니다.
+A I didn't get the job. | 나 그 일자리 떨어졌어.
+B Oh, I'm so sorry. I know how much you wanted it. | 아, 정말 속상하겠다. 네가 얼마나 원했는지 알아.
+A I prepared for weeks. | 몇 주를 준비했는데.
+B Do you want to talk about it? | 이야기하고 싶어?
+A Maybe later. I just feel empty right now. | 나중에. 지금은 그냥 허탈해.
+B That's okay. I'm here if you need me. | 괜찮아. 필요하면 나 여기 있어.
+Q 남자는 친구에게 어떻게 대했나요? | 말하고 싶을 때까지 기다려 주었다 | 바로 해결책을 알려 주었다 | 다른 일자리를 소개했다
+P I know how much you wanted it. | 네가 얼마나 원했는지 알아. | how much 뒤에 주어와 동사를 이어 마음의 크기를 말해요. | 네가 얼마나 열심히 했는지 알아. | I know how hard you worked. | I know how much you wanted that
+P Do you want to talk about it? | 이야기하고 싶어? | 캐묻지 않고 선택권을 상대에게 주는 질문이에요. | 산책하고 싶어? | Do you want to go for a walk? | Would you like to talk about it?
+P I'm here if you need me. | 필요하면 나 여기 있어. | 짧지만 든든한 위로가 되는 말이에요. | 뭐라도 필요하면 나 여기 있어. | I'm here if you need anything. | I'm here for you if you need me
+M 친구가 시험에 떨어졌습니다. 조언하기 전에 먼저 위로하고, 이야기하고 싶은지 물어보세요. | 안타까운 마음을 전했다;노력을 알아주었다;곁에 있겠다고 했다 | Oh, I'm so sorry. I know how hard you studied. Do you want to talk about it? I'm here if you need me.
+
+# 기쁜 소식에 반응하기 | 동료가 승진했습니다.
+A Guess what? I got promoted! | 있잖아요, 저 승진했어요!
+B That's amazing! You totally deserve it. | 굉장해요! 정말 그럴 자격이 있어요.
+A Thank you! I still can't believe it. | 고마워요! 아직도 안 믿겨요.
+B How are you going to celebrate? | 어떻게 축하할 거예요?
+A Dinner with my family tonight. | 오늘 밤 가족과 저녁 먹어요.
+B Enjoy it. I'm so happy for you. | 즐거운 시간 보내요. 저도 정말 기뻐요.
+Q 여자에게 생긴 일은 무엇인가요? | 승진했다 | 새 회사에 합격했다 | 상을 받았다
+P You totally deserve it. | 정말 그럴 자격이 있어요. | 운이 아니라 노력의 결과라고 인정하는 축하예요. | 그 상을 받을 자격이 있어요. | You deserve that award. | You really deserve it
+P I still can't believe it. | 아직도 안 믿겨요. | 놀랍고 기쁜 일에 자연스럽게 쓰는 반응이에요. | 우리가 이겼다는 게 아직도 안 믿겨요. | I still can't believe we won. | I can't believe it yet
+P I'm so happy for you. | 저도 정말 기뻐요. | for you를 붙여 '네 일이라 기쁘다'는 뜻을 전해요. | 당신이 정말 자랑스러워요. | I'm so proud of you. | I'm really happy for you
+M 친구가 오래 준비한 가게를 열게 되었습니다. 소식에 반응하고, 노력을 인정하고, 질문을 하나 하세요. | 기뻐해 주었다;노력을 인정했다;질문을 했다 | That's amazing! You worked on this for two years, so you totally deserve it. I'm so happy for you. When is the opening day?
+
+# 채팅으로 위로하기 | 친구의 메시지에 뭐라고 답할지 고민합니다.
+B Lena's cat died. I don't know what to say. | 레나의 고양이가 죽었대. 뭐라고 해야 할지 모르겠어.
+A Keep it simple. "I'm sorry for your loss." | 간단하게 해. "상심이 크겠다."
+B Should I tell her to get a new one? | 새로 키우라고 할까?
+A No, not now. It might hurt her feelings. | 아니, 지금은 안 돼. 마음이 상할 수 있어.
+B You're right. I'll say I remember how sweet he was. | 맞아. 얼마나 다정한 고양이였는지 기억난다고 할게.
+A That's perfect. | 그게 딱 좋다.
+Q 여자가 하지 말라고 한 말은 무엇인가요? | 새 고양이를 키우라는 말 | 상심이 크겠다는 말 | 고양이를 기억한다는 말
+P I'm sorry for your loss. | 상심이 크겠다. | 누군가를 떠나보낸 사람에게 쓰는 정해진 위로예요. | 불편을 드려 죄송합니다. | I'm sorry for the trouble. | I'm so sorry for your loss
+P It might hurt her feelings. | 마음이 상할 수 있어. | hurt someone's feelings는 '마음을 상하게 하다'예요. | 그의 마음이 상할 수 있어. | It might hurt his feelings. | That might hurt her feelings
+P I remember how sweet he was. | 얼마나 다정했는지 기억나. | 함께한 기억을 나누는 것이 좋은 위로가 돼요. | 네가 얼마나 친절했는지 기억나. | I remember how kind you were. | I remember how sweet he used to be
+R 친구의 채팅 | Mia: I had another fight with my roommate. She says I'm too messy. Maybe I am, but she left a note on my door instead of talking to me. I'm not angry about the cleaning. I'm just hurt that she couldn't say it to my face. | 미아가 속상한 진짜 이유는 무엇인가요? | 직접 말하지 않고 쪽지를 남겨서 | 방이 지저분하다고 해서 | 청소를 혼자 해서
+M 읽은 미아의 메시지에 답장하세요. 미아의 감정을 확인하고 공감한 뒤 질문을 하나 하세요. | 속상한 이유를 짚었다;공감했다;조언보다 질문을 했다 | I'm sorry, Mia. That must be hard. It sounds like the note hurt you more than the words. Do you want to talk about it tonight?
+
+# 감정 확인하기 | 친구의 말을 제대로 이해했는지 되묻습니다.
+A My sister only calls when she needs money. | 언니는 돈이 필요할 때만 전화해.
+B It sounds like you feel used. | 이용당하는 기분인가 보네.
+A Exactly. I'm tired of it. | 바로 그거야. 이제 지쳤어.
+B Have you told her how you feel? | 네 기분을 언니에게 말해 봤어?
+A Not yet. I don't want to start a fight. | 아직. 싸움을 만들고 싶지 않아.
+B That makes sense. But she may not know. | 이해돼. 하지만 언니는 모를 수도 있어.
+Q 여자가 언니에게 말하지 않은 이유는 무엇인가요? | 싸우게 될까 봐 | 언니가 이미 알고 있어서 | 전화를 받지 않아서
+P It sounds like you feel used. | 이용당하는 기분인가 보네. | 들은 이야기를 감정으로 정리해 되묻는 표현이에요. | 외로운 기분인가 보네. | It sounds like you feel lonely. | Sounds like you feel used
+P I'm tired of it. | 이제 지쳤어. | tired of는 되풀이되는 일에 '질리다'예요. | 기다리는 데 지쳤어. | I'm tired of waiting. | I'm sick of it; I am tired of it
+P Have you told her how you feel? | 네 기분을 언니에게 말해 봤어? | 충고하지 않고 해 본 일을 묻는 질문이에요. | 네가 원하는 걸 그들에게 말해 봤어? | Have you told them what you want? | Did you tell her how you feel?
+M 친구가 룸메이트가 자기 음식을 자꾸 먹는다고 불평합니다. 감정을 확인하고, 말해 봤는지 물어보세요. | 감정을 정리해 되물었다;말해 봤는지 물었다;이해한다고 했다 | It sounds like you feel angry about it. That makes sense. Have you told him how you feel? He may not know it's your food.
+
+# 조심스럽게 조언하기 | 친구가 의견을 구합니다.
+B I can't decide whether to move back home. | 고향으로 돌아갈지 말지 못 정하겠어.
+A What worries you the most? | 뭐가 가장 걱정돼?
+B Leaving my friends here. | 여기 친구들을 떠나는 거.
+A I can see why. It's a big change. | 그럴 만해. 큰 변화잖아.
+B What would you do in my place? | 네가 내 입장이라면 어떻게 하겠어?
+A I'd go for a month first and see how it feels. | 나라면 먼저 한 달 가 있어 보고 어떤지 볼 거야.
+Q 여자의 조언은 무엇인가요? | 한 달 동안 먼저 지내 보기 | 고향으로 완전히 이사하기 | 친구들과 함께 가기
+P I can't decide whether to move back home. | 고향으로 돌아갈지 말지 못 정하겠어. | whether to는 '~할지 말지'예요. | 그 일을 받아들일지 말지 못 정하겠어. | I can't decide whether to take the job. | I can't decide if I should move back home
+P I can see why. | 그럴 만해. | 상대의 감정에 이유가 있다고 인정하는 말이에요. | 그녀가 왜 화났는지 알 만해. | I can see why she's angry. | I understand why
+P What would you do in my place? | 네가 내 입장이라면 어떻게 하겠어? | in my place는 '내 입장에서'예요. | 네가 그의 입장이라면 뭐라고 하겠어? | What would you say in his place? | What would you do if you were me?
+M 친구가 안정된 회사를 그만둘지 고민합니다. 걱정을 묻고, 공감하고, 네 의견을 조심스럽게 말하세요. | 걱정을 물었다;공감했다;내 입장에서 의견을 말했다 | What worries you the most? The money? I can see why. In your place, I'd save for six months first and see how it feels.
+
+# 30주차 도전 | 두 친구가 카페에서 이야기합니다. 처음 듣는 대화예요.
+A I said yes to leading the festival team, and now I regret it. | 축제팀을 이끌겠다고 했는데 이제 후회돼.
+B Why? You were so excited last week. | 왜? 지난주엔 무척 들떠 있었잖아.
+A Two people quit, and everyone keeps asking me questions I can't answer. | 두 명이 그만뒀고, 다들 내가 답할 수 없는 걸 자꾸 물어봐.
+B It sounds like you feel alone with it. | 혼자 떠안은 기분인가 보네.
+A Yes! I don't want to quit. I just want someone to share it with. | 맞아! 그만두고 싶은 게 아니야. 같이 나눌 사람이 필요할 뿐이야.
+B Then let me take the food and drinks. You keep the rest. | 그럼 음식과 음료는 내가 맡을게. 나머지는 네가 해.
+Q 여자가 정말로 원하는 것은 무엇인가요? | 일을 함께 나눌 사람 | 축제팀을 그만두기 | 새로운 팀장
+R 익명 고민 글 | I moved to a new city three months ago for work. My job is good, and my coworkers are nice. But every weekend I'm alone, and I tell my family that everything is fine. I don't need advice. I just wanted to say it somewhere. | 글쓴이의 상황으로 알맞은 것은 무엇인가요? | 외롭지만 가족에게 말하지 않았다 | 일이 힘들어 그만두고 싶다 | 동료들과 사이가 나쁘다
+M 읽은 글에 댓글을 쓰세요. 상황을 요약하고 공감을 표현하되, 바라지 않은 조언은 하지 마세요. | 상황을 짧게 요약했다;공감을 표현했다;조언을 하지 않았다 | Thank you for sharing this. It sounds like your job is going well, but the weekends feel lonely. That must be hard, especially when you tell your family you're fine. I'm glad you said it here.

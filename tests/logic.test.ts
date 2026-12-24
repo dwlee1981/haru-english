@@ -1,0 +1,77 @@
+import { describe, expect, test } from 'vitest'
+import { addDays, bump, dayTotal, dueCards, emptyDoc, learn, merge, review, stable, toDoc, today, type Doc } from '../src/doc'
+import { check, missing } from '../src/grade'
+import { lessons } from '../src/lessons'
+import { nextLesson } from '../src/steps'
+
+const T = Date.parse('2026-12-24T03:00:00Z') // 한국 시간 24일 정오
+describe('채점', () => {
+  test.each([
+    ["I'd like the soup", "I would like the soup."], ['can i get a latte', 'Can I get a latte?'], ['To go', 'To go, please.'],
+    ['Did you say 6:15?', 'Did you say six fifteen?'], ['I’ll call you in 10 minutes', "I'll call you in ten minutes."], ["I can't do weekends", 'I cannot do weekends.']
+  ])('%s = %s', (a, b) => expect(check(a, [b])).toBe('right'))
+  test('다른 뜻은 정답이 아니다', () => {
+    expect(check('Do you have a smaller size?', ['Do you have a larger size?'])).toBe('close')
+    expect(check('Hello', ['Can I get a latte?'])).toBe('wrong'); expect(check('  ', ['Yes'])).toBe('wrong')
+  })
+  test('빠진 단어 표시', () => expect(missing('Can I get latte', 'Can I get a latte?').filter(x => x.miss).map(x => x.text)).toEqual(['a']))
+})
+describe('복습 일정', () => {
+  test('첫 학습은 내일, 이후 3·7·14·30·60·60일', () => {
+    let c = learn(undefined, 'ok', T), now = T
+    expect(c.due).toBe('2026-12-25')
+    const gaps = []
+    for (let i = 0; i < 6; i++) { now = Date.parse(c.due + 'T03:00:00Z'); const n = review(c, 'ok', now); gaps.push((Date.parse(n.due) - Date.parse(c.due)) / 864e5); c = n }
+    expect(gaps).toEqual([3, 7, 14, 30, 60, 60])
+  })
+  test('힌트는 한 단계, 오답은 처음으로, 미리 연습은 그대로', () => {
+    const c = { due: '2026-12-20', streak: 3, miss: false, at: 1 }
+    expect(review(c, 'hint', T)).toMatchObject({ streak: 2, due: '2026-12-25', miss: false })
+    expect(review(c, 'miss', T)).toMatchObject({ streak: 0, due: '2026-12-25', miss: true })
+    const early = { ...c, due: '2026-12-30' }
+    expect(review(early, 'ok', T)).toBe(early)
+  })
+  test('오답 우선, 그다음 오래된 순', () => {
+    const d = emptyDoc(); const c = (due: string, miss = false) => ({ due, miss, streak: 0, at: 1 })
+    d.cards = { a: c('2026-12-23'), b: c('2026-12-20'), c: c('2026-12-24', true), d: c('2026-12-25') }
+    expect(dueCards(d, '2026-12-24')).toEqual(['c', 'b', 'a'])
+  })
+  test('한국 자정에 날짜가 바뀐다', () => { expect(today(Date.parse('2026-12-24T14:59:59Z'))).toBe('2026-12-24'); expect(today(Date.parse('2026-12-24T15:00:00Z'))).toBe('2026-12-25'); expect(addDays('2026-12-31', 1)).toBe('2027-01-01') })
+})
+describe('기기 간 병합', () => {
+  const make = (dev: string, sec: number, over: Partial<Doc> = {}) => ({ ...bump(emptyDoc(), dev, t => { t.s = sec; t.L = [1, 2] }, '2026-12-24'), ...over })
+  const a = make('phone', 480, { lessons: { w1d1: { step: 0, done: '2026-12-23', at: 5 }, w1d2: { step: 3, at: 9 } }, cards: { x: { due: '2026-12-25', streak: 0, miss: true, at: 7 } } })
+  const b = make('pc', 600, { lessons: { w1d1: { step: 4, at: 8 }, w1d3: { step: 1, at: 2 } }, cards: { x: { due: '2026-12-27', streak: 1, miss: false, at: 8 } } })
+  test('시간은 합산되고 완료와 최신 복습이 남는다', () => {
+    const m = merge(a, b)
+    expect(dayTotal(m, '2026-12-24')).toMatchObject({ s: 1080, L: [2, 4] })
+    expect(m.lessons.w1d1.done).toBe('2026-12-23'); expect(Object.keys(m.lessons)).toHaveLength(3); expect(m.cards.x.streak).toBe(1)
+  })
+  test('순서·반복과 무관하게 같은 결과', () => {
+    const c = make('tab', 60, { cards: { x: { due: '2026-12-26', streak: 0, miss: false, at: 8 } } })
+    const s = stable(merge(merge(a, b), c))
+    expect(stable(merge(a, merge(c, b)))).toBe(s); expect(stable(merge(merge(c, a), merge(b, a)))).toBe(s)
+  })
+  test('초기화한 뒤 다른 기기의 옛 기록이 되살아나지 않는다', () => expect(merge(a, emptyDoc(100))).toEqual(emptyDoc(100)))
+})
+describe('외부 데이터', () => {
+  const ids = { lessons: lessons.map(l => l.id), phrase: (en: string) => lessons.flatMap(l => l.phrases).find(p => p.en === en)?.id }
+  test('이전 버전 기록을 옮긴다', () => {
+    const d = toDoc({ day: 2, stage: 1, date: '2026-12-24', seconds: 300, minutes: 10, elapsed: 3, cards: { 'To go, please.': { due: '2026-12-25', streak: 1, missed: false }, 없는문장: { due: '2026-12-25', streak: 1, missed: false } } }, ids)!
+    expect(Object.keys(d.lessons)).toEqual(['w1d1', 'w1d2']); expect(d.cards).toEqual({ w1d1p2: { due: '2026-12-25', streak: 1, miss: false, at: 1 } }); expect(dayTotal(d, '2026-12-24').s).toBe(300)
+  })
+  test('망가진 값은 버린다', () => {
+    expect(toDoc(null)).toBeNull(); expect(toDoc({ v: 1 }, ids)).toBeNull()
+    const d = toDoc({ v: 2, epoch: 'x', settings: { goal: 99 }, cards: { a: { due: 'bad' } }, lessons: [], days: { nope: {}, '2026-01-01': { d: { s: -5, L: [9, 2] } } } })!
+    expect(d.settings.goal).toBe(20); expect(d.cards).toEqual({}); expect(d.days['2026-01-01'].d).toMatchObject({ s: 0, L: [2, 2] })
+  })
+  test('정상 문서는 왕복해도 같다', () => { const d = bump(emptyDoc(3), 'x', t => { t.s = 9; t.W = [1, 1] }); expect(toDoc(JSON.parse(JSON.stringify(d)))).toEqual(d) })
+})
+test('다음 수업: 하던 수업 → 시작 위치 이후', () => {
+  const d = emptyDoc()
+  expect(nextLesson(d, lessons)!.id).toBe('w1d1')
+  d.settings.start = 'w3d1'; expect(nextLesson(d, lessons)!.id).toBe('w3d1')
+  d.lessons.w2d2 = { step: 2, at: 1 }; expect(nextLesson(d, lessons)!.id).toBe('w2d2')
+  for (const l of lessons) d.lessons[l.id] = { step: 0, done: '2026-01-01', at: 1 }
+  expect(nextLesson(d, lessons)).toBeUndefined()
+})

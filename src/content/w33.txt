@@ -1,0 +1,92 @@
+W 과거 경험 | 경험 설명 | 지난 일을 시간 순서대로, 느낌을 담아 이야기합니다.
+
+# 이야기 시작하기 | 저녁 자리에서 여행 이야기를 꺼냅니다.
+B Have you ever been lost in a foreign country? | 외국에서 길을 잃어 본 적 있어요?
+A Once, in Italy. It was years ago. | 한 번이요, 이탈리아에서요. 몇 년 전이에요.
+B What happened? | 무슨 일이 있었는데요?
+A I was on my way to the station when my phone died. | 역에 가는 길에 휴대폰이 꺼졌어요.
+B Oh no. So what did you do? | 저런. 그래서 어떻게 했어요?
+A I drew a train on a napkin and showed it to people. | 냅킨에 기차를 그려서 사람들에게 보여 줬어요.
+Q 여자는 어떻게 도움을 받았나요? | 기차 그림을 보여 주었다 | 휴대폰을 빌렸다 | 이탈리아어로 물었다
+P Have you ever been lost in a foreign country? | 외국에서 길을 잃어 본 적 있어요? | Have you ever ~?로 경험을 물으며 이야기를 열어요. | 외국 음식을 요리해 본 적 있어요? | Have you ever cooked foreign food? | Have you ever gotten lost in a foreign country?
+P I was on my way to the station when my phone died. | 역에 가는 길에 휴대폰이 꺼졌어요. | 배경은 was, 갑자기 생긴 일은 when 뒤에 과거형으로 말해요. | 집에 가는 길에 비가 오기 시작했어요. | I was on my way home when it started to rain. | My phone died while I was on my way to the station
+P So what did you do? | 그래서 어떻게 했어요? | 이야기를 계속 듣고 싶다는 신호가 되는 질문이에요. | 그래서 뭐라고 했어요? | So what did you say? | What did you do then?
+M 길이나 물건을 잃어버린 경험을 이야기하세요. 언제, 무엇을 하던 중 무슨 일이 생겼는지, 어떻게 했는지 말하세요. | 언제 어디서인지 말했다;하던 일과 생긴 일을 when으로 이었다;어떻게 했는지 말했다 | It was three years ago in Spain. I was on my way to the hotel when I lost my wallet. I went back to the café, and the owner was holding it. I was so lucky.
+
+# 순서대로 말하기 | 첫 마라톤 경험을 인터뷰합니다.
+A Tell me about your first marathon. | 첫 마라톤 이야기를 해 주세요.
+B At first, I ran much too fast. | 처음에는 너무 빨리 달렸어요.
+A And then you got tired? | 그러고는 지쳤나요?
+B Yes. By the halfway point, I could hardly walk. | 네. 절반쯤에는 거의 걷지도 못했어요.
+A Did you think about giving up? | 포기할 생각도 했어요?
+B I did, but in the end I crossed the line with a man of seventy. | 했죠. 하지만 결국 일흔 살 어르신과 함께 결승선을 넘었어요.
+Q 절반 지점에서 남자의 상태는 어땠나요? | 거의 걷기도 힘들었다 | 가장 빨리 달렸다 | 이미 포기했다
+P At first, I ran much too fast. | 처음에는 너무 빨리 달렸어요. | At first는 나중에 상황이 바뀐다는 신호예요. | 처음에는 너무 많이 말했어요. | At first, I talked much too much. | At first, I ran far too fast
+P I could hardly walk. | 거의 걷지도 못했어요. | hardly는 이미 부정의 뜻이라 not을 쓰지 않아요. | 거의 들리지도 않았어요. | I could hardly hear. | I could barely walk
+P In the end I crossed the line. | 결국 결승선을 넘었어요. | in the end로 이야기의 결과를 알려요. | 결국 제시간에 끝냈어요. | In the end I finished on time. | In the end, I finished the race
+M 처음 도전한 일을 처음, 중간, 결과 순서로 이야기하세요. | At first로 시작했다;중간의 어려움을 말했다;In the end로 결과를 말했다 | At first, I thought baking bread was easy. By the third try, I could hardly look at flour. But in the end, I made a loaf my family finished in ten minutes.
+
+# 느낌 덧붙이기 | 무대에 섰던 순간을 이야기합니다.
+B What was it like to sing on stage? | 무대에서 노래하는 건 어땠어요?
+A I was terrified. My hands were shaking. | 너무 무서웠어요. 손이 떨렸어요.
+B But you kept going? | 그래도 계속했고요?
+A Yes. After the first song, people started clapping. | 네. 첫 곡이 끝나자 사람들이 박수를 치기 시작했어요.
+B That must have felt amazing. | 정말 굉장한 기분이었겠어요.
+A It did. I'll never forget that sound. | 그랬어요. 그 소리는 절대 못 잊을 거예요.
+Q 여자의 기분은 어떻게 달라졌나요? | 두려움에서 벅찬 기분으로 | 자신감에서 실망으로 | 지루함에서 즐거움으로
+P What was it like to sing on stage? | 무대에서 노래하는 건 어땠어요? | What was it like는 '어떤 느낌이었는지'를 물어요. | 혼자 사는 건 어땠어요? | What was it like to live alone? | How did it feel to sing on stage?
+P My hands were shaking. | 손이 떨렸어요. | 무서웠다고만 하지 말고 몸의 반응을 보여 주세요. | 심장이 빠르게 뛰었어요. | My heart was beating fast. | My hands shook
+P I'll never forget that sound. | 그 소리는 절대 못 잊을 거예요. | 이야기를 인상 깊게 끝맺는 문장이에요. | 그날은 절대 못 잊을 거예요. | I'll never forget that day. | I will never forget that sound
+M 아주 긴장했던 순간을 이야기하세요. 상황, 몸의 반응, 끝난 뒤의 느낌을 넣으세요. | 상황을 말했다;몸의 반응을 말했다;끝난 뒤의 느낌을 말했다 | Last year I gave a speech at my sister's wedding. My hands were shaking, and I could hardly read my notes. Then everyone laughed at my first joke. I'll never forget her smile.
+
+# 여행기 읽고 말하기 | 친구의 여행 글을 읽고 이야기합니다.
+A Did you read Theo's blog about Iceland? | 테오의 아이슬란드 글 읽었어?
+B Yes, the part about the storm was crazy. | 응, 폭풍 부분은 대단하더라.
+A They had been driving for hours before they saw a house. | 집을 발견하기 전까지 몇 시간이나 운전했대.
+B And it turned out to be a bakery! | 그런데 알고 보니 빵집이었지!
+A The owner let them sleep on the floor. | 주인이 바닥에서 자게 해 줬고.
+B It makes me want to travel again. | 다시 여행하고 싶어지더라.
+Q 폭풍 속에서 테오 일행이 발견한 집은 무엇이었나요? | 빵집 | 호텔 | 경찰서
+P They had been driving for hours before they saw a house. | 집을 발견하기 전까지 몇 시간이나 운전했대. | 과거보다 더 앞서 계속된 일은 had been -ing로 말해요. | 버스가 올 때까지 몇 시간이나 기다렸대. | They had been waiting for hours before the bus came. | They had driven for hours before they saw a house
+P It turned out to be a bakery. | 알고 보니 빵집이었어. | 뜻밖의 결과를 밝힐 때 turn out to be를 써요. | 알고 보니 실수였어. | It turned out to be a mistake. | It turned out it was a bakery; And it turned out to be a bakery
+P It makes me want to travel again. | 다시 여행하고 싶어지더라. | make + 사람 + 동사원형으로 생긴 마음을 말해요. | 집에 가고 싶어지더라. | It makes me want to go home. | That makes me want to travel again
+R 짧은 여행기 | We missed the last boat, so we knocked on the first door we saw. An old couple gave us soup and their son's room. The next morning, we helped them pick apples. When we finally left, they gave us a bag of fruit and asked us to write. | 글쓴이가 과일을 받기 바로 전에 한 일은 무엇인가요? | 사과 따는 일을 도왔다 | 수프를 먹었다 | 편지를 썼다
+M 읽은 여행기의 사건 세 가지를 순서대로 친구에게 전하세요. | 배를 놓친 일을 말했다;노부부의 도움을 말했다;다음 날의 일을 말했다 | They missed the last boat, so they knocked on a door. It turned out to be the home of a kind old couple, who gave them soup and a room. The next morning, they helped pick apples before they left.
+
+# 예상과 달랐던 일 | 첫 직장 이야기를 나눕니다.
+A Was your first job what you expected? | 첫 직장이 기대한 대로였어요?
+B Not at all. I thought I would be writing all day. | 전혀요. 하루 종일 글을 쓸 줄 알았어요.
+A And instead? | 그런데 대신에요?
+B I ended up making coffee and fixing the printer. | 결국 커피를 타고 프린터를 고쳤죠.
+A Did you regret it? | 후회했어요?
+B No. Looking back, I learned how an office really works. | 아니요. 돌이켜 보면 사무실이 실제로 어떻게 돌아가는지 배웠어요.
+Q 남자는 첫 직장을 지금 어떻게 생각하나요? | 배운 것이 있어 후회하지 않는다 | 시간 낭비였다고 생각한다 | 다시 돌아가고 싶어 한다
+P I thought I would be writing all day. | 하루 종일 글을 쓸 줄 알았어요. | 과거에 했던 예상은 would로 말해요. | 여행을 많이 할 줄 알았어요. | I thought I would be traveling a lot. | I thought I'd be writing all day
+P I ended up making coffee. | 결국 커피를 탔죠. | end up -ing는 뜻하지 않게 '결국 ~하게 되다'예요. | 결국 거기서 3년을 지냈죠. | I ended up staying there for three years. | In the end I was making coffee
+P Looking back, I learned how an office really works. | 돌이켜 보면 사무실이 실제로 어떻게 돌아가는지 배웠어요. | Looking back으로 지금의 평가를 시작해요. | 돌이켜 보면 운이 좋았어요. | Looking back, I was lucky. | Looking back, I learned how offices really work
+M 기대와 달랐던 경험을 이야기하세요. 예상, 실제로 일어난 일, 지금의 생각을 넣으세요. | 예상한 것을 말했다;실제 결과를 말했다;지금의 생각을 말했다 | I thought I would hate living in a small town. But I ended up staying for four years. Looking back, it was the best time of my life.
+
+# 듣고 반응하기 | 할머니의 어린 시절 이야기를 듣습니다.
+A We used to walk an hour to school. | 우리는 한 시간을 걸어 학교에 다니곤 했단다.
+B Every day? Even in the snow? | 매일요? 눈이 와도요?
+A Yes. One day the river had frozen, so we crossed it. | 그럼. 하루는 강이 얼어 있어서 그 위로 건넜지.
+B Weren't you scared? | 무섭지 않으셨어요?
+A We should have been, but we were laughing the whole way. | 무서워했어야 했는데, 가는 내내 웃었어.
+B I love hearing these stories. | 이런 이야기를 듣는 게 정말 좋아요.
+Q 강을 건넌 날 아이들의 기분은 어땠나요? | 내내 즐거웠다 | 몹시 무서웠다 | 추워서 화가 났다
+P We used to walk an hour to school. | 우리는 한 시간을 걸어 학교에 다니곤 했단다. | used to는 지금은 하지 않는 과거의 습관이에요. | 우리는 매년 여름 여기에 오곤 했어. | We used to come here every summer. | We used to walk to school for an hour
+P The river had frozen, so we crossed it. | 강이 얼어 있어서 그 위로 건넜지. | 먼저 일어난 일을 had + 과거분사로 나타내요. | 가게가 닫혀 있어서 집에 갔어. | The shop had closed, so we went home. | One day the river had frozen, so we crossed it
+P We were laughing the whole way. | 가는 내내 웃었어. | the whole way는 '가는 길 내내'예요. | 가는 내내 이야기했어. | We were talking the whole way. | We laughed the whole way
+M 어린 시절에 자주 하던 일과 그중 특별했던 하루를 이야기하세요. | used to로 습관을 말했다;특별한 날의 사건을 말했다;그때의 느낌을 말했다 | We used to play soccer behind the church. One day the gate had closed, so we climbed over the wall. We were laughing the whole way home.
+
+# 33주차 도전 | 라디오에서 한 사진가를 인터뷰합니다. 처음 듣는 대화예요.
+A How did you take your most famous photo? | 가장 유명한 사진은 어떻게 찍으셨나요?
+B By accident, actually. I had gone to the coast to photograph birds. | 사실 우연이었어요. 새를 찍으러 바닷가에 갔었죠.
+A But there are no birds in it. | 하지만 사진에 새는 없잖아요.
+B Right. It rained all morning, so I fell asleep in my car. | 맞아요. 아침 내내 비가 와서 차에서 잠들었어요.
+B When I woke up, the rain had stopped, and a boy was dancing in the water. | 깨어 보니 비가 그쳤고, 한 소년이 물속에서 춤추고 있었어요.
+A And you took just one picture? | 그리고 딱 한 장 찍으셨고요?
+B One. Then my battery died. | 한 장이요. 그러고는 배터리가 나갔죠.
+Q 사진을 찍기 직전에 일어난 일은 무엇인가요? | 비가 그쳤고 소년이 춤추고 있었다 | 새들이 날아올랐다 | 배터리가 나갔다
+R 회상 글 | My grandfather opened his shop in 1968 with money from selling his motorcycle. For the first two years, almost nobody came. Then a hotel was built next door, and guests started buying his bread. He never bought another motorcycle, but he kept its key on the wall. | 가게에 손님이 늘어난 계기는 무엇인가요? | 옆에 호텔이 생긴 것 | 오토바이를 다시 산 것 | 빵값을 내린 것
+M 읽은 할아버지 이야기를 사건 세 개 이상으로 나누어 순서대로 전하세요. | 가게를 연 방법을 말했다;처음 2년의 상황을 말했다;변화와 결말을 말했다 | He sold his motorcycle and opened a shop in nineteen sixty-eight. At first, almost nobody came. Then a hotel was built next door, and guests started buying his bread. He never bought another motorcycle, but he kept the key.
