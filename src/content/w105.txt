@@ -1,0 +1,91 @@
+W 뉘앙스 살리기 | 고급 | 반대와 거절, 강조와 가정을 상대의 체면을 지키며 전합니다.
+
+# 부드럽게 반대하기 | 디자인 회의에서 동료의 제안에 의견을 냅니다.
+A I think we should drop the search bar altogether. | 검색창은 아예 없애야 할 것 같아요.
+B I see where you're coming from, but I'm not so sure. | 어떤 뜻인지는 알겠지만, 저는 잘 모르겠어요.
+A Hardly anyone uses it. | 거의 아무도 안 쓰는데요.
+B That may be true, but the ones who do rely on it. | 그럴 수 있지만, 쓰는 사람들은 거기에 의지해요.
+A Hmm. So what would you suggest? | 음. 그럼 어떻게 했으면 해요?
+B Wouldn't it make more sense to test it first? | 먼저 시험해 보는 편이 더 낫지 않을까요?
+Q 남자가 검색창을 남기자는 까닭은 무엇인가요? | 의지하는 사용자가 있어서 | 만드는 비용이 커서 | 대부분이 자주 써서
+P I see where you're coming from, but I'm not so sure. | 어떤 뜻인지는 알겠지만, 저는 잘 모르겠어요. | 출신을 말하는 게 아니라 '왜 그렇게 생각하는지 이해한다'는 뜻이에요. I'm not so sure는 완곡한 반대로 들려요. | 어떤 뜻인지는 알겠지만, 동의하지는 않아요. | I see where you're coming from, but I don't agree. | I understand where you're coming from, but I'm not so sure; I see your point, but I'm not so sure
+P That may be true, but the ones who do rely on it. | 그럴 수 있지만, 쓰는 사람들은 거기에 의지해요. | may로 상대 말을 일단 받아들인 뒤 다른 사실을 내놓는 방식이에요. | 그럴 수 있지만, 비용이 여전히 너무 높아요. | That may be true, but the cost is still too high. | That might be true, but the ones who do rely on it
+P Wouldn't it make more sense to test it first? | 먼저 시험해 보는 편이 더 낫지 않을까요? | 부정 의문문으로 물으면 주장보다 제안처럼 들려요. | 일주일 기다리는 편이 더 낫지 않을까요? | Wouldn't it make more sense to wait a week? | Wouldn't it be better to test it first?; Wouldn't it make sense to test it first?
+M 상사가 회의를 매일 하자고 합니다. 의도를 인정하고, 우려를 말한 뒤 대안을 질문 형태로 제안하세요. | 의도를 인정했다;우려를 말했다;질문으로 대안을 냈다 | I see where you're coming from, and we do need to talk more. That said, daily meetings may slow people down. Wouldn't it make more sense to meet twice a week?
+
+# 돌려서 거절하기 | 지인이 곤란한 부탁을 합니다.
+B I was wondering if you could look over my novel. | 혹시 제 소설 좀 봐 주실 수 있나 해서요.
+A I'm flattered that you thought of me. | 저를 떠올려 주셨다니 영광이에요.
+B It's only four hundred pages. | 사백 쪽밖에 안 돼요.
+A I'd love to, but I wouldn't be able to do it justice right now. | 그러고 싶지만 지금은 제대로 봐 드리지 못할 것 같아요.
+B Even just the first chapter? | 첫 장만이라도요?
+A That I can manage, as long as there's no rush. | 그건 할 수 있어요, 급하지만 않다면요.
+Q 여자는 결국 무엇을 하기로 했나요? | 첫 장만 읽기 | 소설 전체 읽기 | 다른 사람 소개하기
+P I was wondering if you could look over my novel. | 혹시 제 소설 좀 봐 주실 수 있나 해서요. | 과거 진행형으로 말하면 현재의 부탁이 한층 조심스러워져요. | 혹시 이 자료 좀 번역해 주실 수 있나 해서요. | I was wondering if you could translate this document. | I was wondering if you could take a look at my novel; I was wondering whether you could look over my novel
+P I wouldn't be able to do it justice right now. | 지금은 제대로 봐 드리지 못할 것 같아요. | do it justice는 '그 가치에 걸맞게 하다'예요. 능력보다 형편을 이유로 삼아 상대를 높여 줘요. | 십 분 만에는 제대로 다루지 못할 것 같아요. | I wouldn't be able to do it justice in ten minutes. | I couldn't do it justice right now; I'd love to, but I wouldn't be able to do it justice right now
+P That I can manage, as long as there's no rush. | 그건 할 수 있어요, 급하지만 않다면요. | 목적어 that을 앞으로 빼서 '다른 건 몰라도 그것만은'이라는 느낌을 내요. | 그건 할 수 있어요, 이번 주만 아니라면요. | That I can manage, as long as it's not this week. | I can manage that, as long as there's no rush
+M 친하지 않은 동료가 주말 이사를 도와 달라고 합니다. 기분이 상하지 않게 거절하고, 작은 도움을 대신 제안하세요. | 고마움이나 공감을 보였다;완곡하게 거절했다;대신할 도움을 제안했다 | Thanks for thinking of me. I'd love to help, but I wouldn't be much use this weekend. I do have some boxes, though, if that would help.
+
+# 힘주어 말하기 | 영화를 보고 나와 감상을 나눕니다.
+A What did you think of the ending? | 결말 어땠어?
+B What struck me most was the silence. | 가장 인상적이었던 건 침묵이었어.
+A Really? It just felt slow to me. | 그래? 나는 그냥 느리던데.
+B Not once did they explain what happened. | 무슨 일이 있었는지 단 한 번도 설명하지 않잖아.
+A And you liked that? | 그게 좋았다고?
+B It was precisely that gap that made it work. | 바로 그 빈틈이 영화를 살린 거야.
+Q 남자가 결말을 좋게 본 까닭은 무엇인가요? | 설명하지 않고 비워 두어서 | 진행이 빨라서 | 모든 의문이 풀려서
+P What struck me most was the silence. | 가장 인상적이었던 건 침묵이었어. | What절을 주어로 세우면 뒤에 오는 말에 초점이 모여요. | 가장 놀라웠던 건 가격이었어. | What surprised me most was the price. | The thing that struck me most was the silence; What struck me the most was the silence
+P Not once did they explain what happened. | 무슨 일이 있었는지 단 한 번도 설명하지 않잖아. | 부정어를 앞에 두면 did they처럼 어순이 뒤집혀요. 글이나 힘준 말에 어울려요. | 그는 단 한 번도 사과하지 않았어. | Not once did he apologize. | They never once explained what happened; Not once did they explain what had happened
+P It was precisely that gap that made it work. | 바로 그 빈틈이 영화를 살린 거야. | It was ~ that으로 한 부분을 콕 집어 강조해요. | 바로 그녀의 정직함이 그것을 살린 거야. | It was precisely her honesty that made it work. | It was exactly that gap that made it work; It was that gap that made it work
+M 최근에 본 작품 하나를 평하세요. 가장 인상적인 점을 강조 구문으로 말하고 까닭을 설명하세요. | 인상적인 점을 말했다;강조 구문을 썼다;까닭을 설명했다 | What struck me most was how ordinary the hero was. Not once did he act brave. It was precisely that weakness that made me believe him.
+
+# 달랐더라면 | 실패한 프로젝트를 함께 돌아봅니다.
+B Looking back, where did it go wrong? | 돌아보면 어디서부터 잘못됐을까요?
+A Had we talked to users earlier, we would have caught it. | 사용자와 더 일찍 이야기했더라면 알아챘을 거예요.
+B We were so sure of ourselves. | 우리가 너무 자신만만했죠.
+A If I hadn't pushed for the deadline, we might still have a product. | 내가 마감을 밀어붙이지 않았다면 아직 제품이 있을지도 몰라요.
+B Don't take all the blame. We all signed off on it. | 혼자 탓하지 말아요. 모두가 승인했잖아요.
+A True. At any rate, it's a lesson I won't forget. | 그래요. 어쨌든 잊지 못할 교훈이에요.
+Q 여자가 자신의 책임으로 여기는 것은 무엇인가요? | 마감을 밀어붙인 것 | 사용자를 만난 것 | 승인을 늦춘 것
+P Had we talked to users earlier, we would have caught it. | 사용자와 더 일찍 이야기했더라면 알아챘을 거예요. | If we had에서 if를 빼고 had를 앞으로 보낸 말이에요. 격식 있게 들려요. | 알았더라면 갔을 거예요. | Had I known, I would have gone. | If we had talked to users earlier, we would have caught it; Had we talked to users sooner, we would have caught it
+P If I hadn't pushed for the deadline, we might still have a product. | 내가 마감을 밀어붙이지 않았다면 아직 제품이 있을지도 몰라요. | 앞은 과거의 가정, 뒤는 현재의 결과라 시제가 서로 달라요. | 내가 그만두지 않았다면 아직 거기서 일할지도 몰라요. | If I hadn't quit, I might still work there. | We might still have a product if I hadn't pushed for the deadline
+P We all signed off on it. | 모두가 승인했잖아요. | sign off on은 '최종 승인하다'예요. | 상사가 승인했잖아요. | The boss signed off on it. | We all approved it; All of us signed off on it
+R 회고 글 | We blamed the market for a year. The market, however, was fine. Had we been honest, we would have admitted that nobody had asked for our app. What looked like bad luck was, in fact, a question we had been afraid to ask. | 글쓴이가 말하는 실패의 진짜 원인은 무엇인가요? | 필요를 묻지 않은 것 | 시장 침체 | 나쁜 운
+M 내 인생의 갈림길 하나를 돌아보세요. 다르게 했다면 어땠을지와, 지금 어떻게 생각하는지 말하세요. | 실제 선택을 말했다;다른 가정을 했다;지금의 생각을 말했다 | I turned down a job abroad ten years ago. Had I taken it, I would have learned a lot. But if I had left, I might not know my best friend now, so I'm at peace with it.
+
+# 오해 풀기 | 어제 한 말 때문에 동료가 서운해합니다.
+A Can I be honest? Your comment stung a little. | 솔직히 말해도 돼요? 어제 그 말, 좀 아팠어요.
+B I'm sorry. That came out wrong. | 미안해요. 말이 잘못 나왔어요.
+A You said my report was simple. | 제 보고서가 단순하다고 했잖아요.
+B What I was trying to say was that it was easy to follow. | 제가 하려던 말은 이해하기 쉬웠다는 거였어요.
+A Oh. I took it the wrong way, then. | 아. 그럼 제가 잘못 받아들였네요.
+B No, I should choose my words more carefully. | 아니에요, 제가 말을 더 가려서 해야죠.
+Q 남자의 원래 뜻은 무엇이었나요? | 보고서가 이해하기 쉽다 | 보고서 내용이 부족하다 | 보고서가 너무 길다
+P That came out wrong. | 말이 잘못 나왔어요. | 뜻과 다르게 표현됐다고 바로잡을 때 써요. '말실수였다'에 가까워요. | 생각보다 심하게 말이 나왔어요. | That came out harsher than I meant. | It came out wrong; That didn't come out right
+P What I was trying to say was that it was easy to follow. | 제가 하려던 말은 이해하기 쉬웠다는 거였어요. | 말을 고쳐 다시 전할 때 쓰는 틀이에요. follow는 여기서 '이해하다'예요. | 제가 하려던 말은 우리에게 시간이 더 필요하다는 거였어요. | What I was trying to say was that we need more time. | What I meant to say was that it was easy to follow; What I meant was that it was easy to follow
+P I took it the wrong way. | 제가 잘못 받아들였네요. | take는 말을 '받아들이다'라는 뜻으로도 써요. | 저는 그걸 칭찬으로 받아들였네요. | I took it as a compliment. | I took it the wrong way, then; I got it wrong
+M 친구의 요리를 '특이하다'고 했더니 서운해합니다. 사과하고 원래 뜻을 다시 설명하세요. | 사과했다;원래 뜻을 설명했다;관계를 챙기는 말을 했다 | I'm sorry, that came out wrong. What I was trying to say was that I'd never tasted anything like it, in a good way. I'd love to have it again.
+
+# 조건을 달아 동의하기 | 두 부서가 협력 방안을 이야기합니다.
+B So, are you on board with the merger of our teams? | 그럼 팀을 합치는 데 찬성하시나요?
+A In principle, yes, provided that no one loses their job. | 원칙적으로는요, 아무도 일자리를 잃지 않는다면요.
+B I can put that in writing. | 그건 서면으로 드릴 수 있어요.
+A Then I'm all for it, with one reservation. | 그럼 전적으로 찬성이에요, 한 가지만 빼고요.
+B Which is? | 그게 뭐죠?
+A To what extent will we keep our own budget? | 저희 예산은 어느 정도까지 유지되나요?
+Q 여자가 마지막에 확인하려는 것은 무엇인가요? | 예산을 유지하는 범위 | 해고 인원 | 합치는 날짜
+P In principle, yes, provided that no one loses their job. | 원칙적으로는요, 아무도 일자리를 잃지 않는다면요. | in principle은 '큰 틀에서는', provided that은 if보다 또렷한 조건이에요. | 원칙적으로는요, 비용이 그대로라면요. | In principle, yes, provided that the cost stays the same. | In principle, yes, as long as no one loses their job; In principle, yes, provided no one loses their job
+P I'm all for it, with one reservation. | 전적으로 찬성이에요, 한 가지만 빼고요. | reservation은 여기서 예약이 아니라 '마음에 걸리는 점'이에요. | 전적으로 찬성이에요, 한 가지 조건으로요. | I'm all for it, on one condition. | I'm all for it with one reservation; Then I'm all for it, with one reservation
+P To what extent will we keep our own budget? | 저희 예산은 어느 정도까지 유지되나요? | to what extent는 예, 아니요가 아니라 정도를 묻는 말이에요. | 이것이 고객에게 어느 정도까지 영향을 주나요? | To what extent will this affect our customers?
+M 회사가 전면 재택근무를 제안했습니다. 큰 틀에서 찬성하되 조건 하나와 확인할 점 하나를 말하세요. | 큰 틀의 입장을 말했다;조건을 달았다;정도나 범위를 물었다 | In principle, I'm all for it, provided that new staff get proper support. My one reservation is about team spirit. To what extent will we still meet in person?
+
+# 고급 1단계 도전 | 오랜 친구 사이의 두 사람이 동업을 이야기합니다.
+A I was wondering if you'd consider opening a shop with me. | 혹시 나랑 가게 여는 거 생각해 볼래?
+B I'm flattered. What worries me is what happens if we disagree. | 영광인데. 걱정되는 건 의견이 갈릴 때야.
+A We've been friends for twenty years! | 우리 이십 년 친구잖아!
+B That's precisely why I'm hesitating. | 바로 그래서 망설이는 거야.
+A Had I asked a stranger, would you say the same? | 모르는 사람한테 물었어도 그렇게 말할 거야?
+B No. I'd say yes, provided that we put everything in writing. | 아니. 모든 걸 글로 남긴다면 좋다고 하겠어.
+Q 남자가 망설이는 까닭은 무엇인가요? | 우정을 잃을까 봐 | 돈이 부족해서 | 가게 일을 몰라서
+R 칼럼 | We tend to admire people who say exactly what they think. What we forget is that bluntness costs the speaker nothing. It is the listener who pays. Honesty is not weakened by tact; if anything, tact is what allows honesty to be heard. | 글쓴이의 생각에 가장 가까운 것은 무엇인가요? | 배려는 솔직함이 전해지게 돕는다 | 솔직한 말은 언제나 옳다 | 배려하면 솔직할 수 없다
+M 친한 친구가 돈을 빌려 달라고 합니다. 관계를 지키며 입장을 밝히세요. 공감, 걱정되는 점, 조건이나 대안을 넣으세요. | 공감을 보였다;걱정을 부드럽게 말했다;조건이나 대안을 제시했다 | I'm glad you felt you could ask me. What worries me is that money can change a friendship. I can lend you half, provided that we agree on a date. Would that help?

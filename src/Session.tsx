@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { unlock } from './audio'
-import type { Lesson } from './course'
+import { trackOf, weekName, type Lesson } from './course'
 import { dueCards, learn, review, today, type Result } from './doc'
 import { course, lang } from './lang'
 import { prefix } from './course'
 import { lessonById, lessons, phraseById, weeks } from './lessons'
 import { nextLesson, reviewCap, stepsOf, type Step } from './steps'
 import { Learn, Listen, Mission, Player, Read, Recall, Role, useTalk } from './steps-ui'
-import { getDoc, setSettings, tally, totalOf, update, useDoc } from './store'
+import { getDoc, setSettings, setTrack, tally, totalOf, trackLessons, update, useDoc } from './store'
 import { Choice, Face, Icon, minutes, Next, Say, Sound } from './ui'
 
 export const go = (path: string) => { location.hash = path }
@@ -92,7 +92,7 @@ function Run({ lesson }: { lesson: Lesson }) {
   }
   const recalled = (id: string) => (r: Result) => { update(d => ({ ...d, cards: { ...d.cards, [id]: learn(d.cards[id], r) } })); next() }
   return <Shell title={lesson.title} tone={tones[step.kind]} value={i} total={steps.length}>
-    <p className="crumb">{lesson.week}주 {lesson.day}일 · {lesson.title}</p>
+    <p className="crumb">{weekName(lesson.week)} {lesson.day}일 · {lesson.title}</p>
     {step.kind === 'listen' && <Listen lesson={lesson} onDone={next} />}
     {step.kind === 'learn' && <Learn phrase={step.phrase} onDone={next} />}
     {step.kind === 'recall' && <Recall phrase={step.phrase} swap title="단어를 바꿔 말해 보세요" onDone={recalled(step.phrase.id)} />}
@@ -104,7 +104,7 @@ function Run({ lesson }: { lesson: Lesson }) {
 
 function Finish({ lesson, before }: { lesson: Lesson; before: number }) {
   const doc = useDoc()
-  const t = totalOf(doc, today()), next = nextLesson(doc, lessons)
+  const t = totalOf(doc, today()), next = nextLesson(doc, trackLessons(trackOf(lesson.week)))
   const mine = Object.entries(doc.cards).filter(([id]) => phraseById.has(id)).map(([, c]) => c)
   const tomorrow = mine.filter(c => c.due > today()).sort((a, b) => a.due.localeCompare(b.due))[0]?.due
   const count = mine.filter(c => c.due === tomorrow).length
@@ -155,11 +155,14 @@ export function Placement() {
   useEffect(() => { scrollTo(0, 0) }, [i])
   if (level) {
     const start = weeks[level - 1], L = hits.filter((h, k) => h && probes[k].kind === 'listen').length, S = hits.filter((h, k) => h && probes[k].kind === 'say').length, n = Math.ceil(hits.length / 2)
+    const [fit, name] = level < 12 ? ['low', '초급'] as const : level < 34 ? ['mid', '중급'] as const : ['high', '고급'] as const
+    const begin = (id: string) => { setSettings({ [course.start]: id }); setTrack('year'); go('/') }
     return <Ground tone="sun"><main className="stage finish"><Cheer /><h2>{level}주차부터 시작해 보세요</h2>
       <p className="scene">듣기 {L}/{n}, 표현 고르기 {S}/{n}. 말하기와 쓰기는 수업을 하면서 확인합니다.</p>
       <div className="card"><b>{start.title}</b><p>{start.about}</p></div>
       <p className="note">가벼운 확인이라 정확한 등급은 아니에요. 어렵거나 쉬우면 ‘과정’에서 언제든 다른 수업을 고르세요.</p>
-      <div className="dock two"><button type="button" onClick={() => { setSettings({ [course.start]: course.first }); go('/') }}>1주차부터 할래요</button><button type="button" className="primary" onClick={() => { setSettings({ [course.start]: `${prefix[lang]}${level}d1` }); go('/') }}>{level}주차로 시작</button></div></main></Ground>
+      <p className="links"><button type="button" className="ghost" onClick={() => { setTrack(fit); go('/') }}>짧은 {name} 과정으로 시작</button></p>
+      <div className="dock two"><button type="button" onClick={() => begin(course.first)}>1주차부터 할래요</button><button type="button" className="primary" onClick={() => begin(`${prefix[lang]}${level}d1`)}>{level}주차로 시작</button></div></main></Ground>
   }
   if (!p) return <Ground tone="sky"><main className="stage"><Cheer /><h2>나에게 맞는 시작 위치 찾기</h2><p>짧은 대화를 듣고 상황에 맞는 말을 고릅니다. 점점 어려워지며, 막히면 거기서 끝나요. 길어도 7분쯤 걸립니다.</p>
     <Next onClick={() => { unlock(); setI(0) }}>시작하기</Next><p className="links"><button type="button" className="ghost" onClick={() => go('/')}>나중에 하기</button></p></main></Ground>

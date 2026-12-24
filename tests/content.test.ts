@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
-import { clipName, clipsOf, hanOf, type Lesson } from '../src/course'
+import { clipName, clipsOf, hanOf, tracks, weekName, type Lesson } from '../src/course'
 import en from '../src/content/en'
 import ja from '../src/content/ja/index'
 import { cells, sounds as jaSounds } from '../src/content/ja/sounds'
@@ -66,6 +66,17 @@ test.each(china.lessons)('$id $title', l => {
   const korean = [l.title, l.scene, ...l.lines.map(x => x.ko), l.quiz.q, ...l.phrases.flatMap(p => [p.ko, p.note, p.swapKo]), l.mission.ko, ...l.mission.checks]
   for (const t of korean) expect(t).toMatch(/[가-힣\d]/)
   expect(JSON.stringify(l)).not.toMatch(/\uFFFD|달러|undefined/)
+})
+test('초급·중급·고급은 언어마다 두 단계 14개 수업이고 52주 과정과 섞이지 않는다', () => {
+  for (const c of [build(en, 'en'), china, japan]) {
+    expect(c.weeks.every(w => w.week <= 52)).toBe(true)
+    for (const [t, name] of tracks.slice(1)) {
+      const list = c.inTrack(t)
+      expect(list.map(w => weekName(w.week))).toEqual([`${name} 1단계`, `${name} 2단계`])
+      for (const w of list) { expect(w.unit).toBe(name); expect(w.lessons).toHaveLength(7); expect(w.title && w.about).toBeTruthy() }
+    }
+    expect(c.lessons).toHaveLength(364 + 42)
+  }
 })
 test('병음이 모든 한자에 하나씩 붙는다', () => {
   const zhLines = zh.pinyin.trim().split('\n')

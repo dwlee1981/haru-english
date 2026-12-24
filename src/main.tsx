@@ -3,13 +3,13 @@ import { createRoot } from 'react-dom/client'
 import { prefetch, unlock } from './audio'
 import { addDays, dueCards, emptyTally, today, type Doc, type Skill } from './doc'
 import { brands, course, lang, switchTo } from './lang'
-import { lessonById, lessons, phraseById, plan, weeks } from './lessons'
+import { inTrack, lessonById, lessons, phraseById, plan, weekOf, weeks } from './lessons'
 import { go, LessonSession, Placement, ReviewSession } from './Session'
-import { Settings } from './Settings'
+import { Pick, Settings } from './Settings'
 import { Sounds } from './Sounds'
 import { nextLesson, reviewCap, stepsOf } from './steps'
-import type { Lesson } from './course'
-import { load, setSettings, totalOf, useDoc, useSaveError } from './store'
+import { tracks, weekName, type Lesson, type Track, type Week } from './course'
+import { load, setSettings, setTrack, totalOf, trackLessons, trackNow, useDoc, useSaveError } from './store'
 import { startSync, useSync } from './sync'
 import { Face, Icon, minutes, Say, Sound } from './ui'
 import './style.css'
@@ -45,15 +45,16 @@ function Art({ lesson }: { lesson?: Lesson }) {
 
 function Today() {
   const doc = useDoc()
-  const next = nextLesson(doc, lessons), due = dueCards(doc).filter(id => phraseById.has(id)).length
+  const track = trackNow(doc), at = tracks.findIndex(([t]) => t === track), next = nextLesson(doc, trackLessons(track)), due = dueCards(doc).filter(id => phraseById.has(id)).length
   const spent = totalOf(doc, today()).s, goal = doc.settings.goal * 60
-  const isNew = !lessons.some(l => doc.lessons[l.id]) && !doc.settings[course.start]
+  const isNew = !lessons.some(l => doc.lessons[l.id]) && !doc.settings[course.start] && track === 'year'
   useEffect(() => { if (next) { const t = setTimeout(() => void prefetch(next), 600); return () => clearTimeout(t) } }, [next?.id])
   if (isNew) return <div className="welcome"><Art />
     <h1>하루 20분,<br />바로 쓰는 {course.name}</h1>
     <p>듣고, 떠올리고, 직접 말해 봅니다. 배운 표현은 잊을 즈음 다시 물어볼게요.</p>
     <div className="choices"><button type="button" className="primary" onClick={() => { unlock(); setSettings({ [course.start]: course.first }); go('/learn/' + course.first) }}>처음부터 시작하기</button>
-      <button type="button" onClick={() => go('/placement')}>내 수준에 맞춰 시작하기 (1~7분)</button></div>
+      <button type="button" onClick={() => go('/placement')}>내 수준에 맞춰 시작하기 (1~7분)</button>
+      <button type="button" onClick={() => go('/course')}>초급·중급·고급에서 고르기</button></div>
     {lang !== 'en' && <p className="hint">{lang === 'zh' ? '성조와 병음이' : '히라가나가'} 처음이라면 <a href="#/sounds">{guide}</a>를 먼저 들어 보세요.</p>}
     <p className="hint">이미 계정이 있다면 <a href="#/settings">설정에서 로그인</a>하세요.</p>
   </div>
@@ -61,12 +62,13 @@ function Today() {
   const step = next ? doc.lessons[next.id]?.step ?? 0 : 0
   return <div className="today">
     <section className="hero"><Art lesson={next} /><div className="words">
-      {next ? <><p className="crumb">{next.week}주 {next.day}일 · {weeks[next.week - 1].title}</p><h1>{next.title}</h1><p>{next.scene}</p>
+      {next ? <><p className="crumb">{weekName(next.week)} {next.day}일 · {weekOf.get(next.week)!.title}</p><h1>{next.title}</h1><p>{next.scene}</p>
         {step > 0 && <p className="progress">{stepsOf(next, lessons).length}단계 중 {step}단계까지 했어요</p>}</>
-        : <><h1>준비된 {weeks.length}주 과정을 모두 마쳤어요</h1><p>복습으로 표현을 유지하고, 과정에서 다시 해 보고 싶은 수업을 골라 보세요.</p></>}
+        : <><h1>{track === 'year' ? `준비된 ${weeks.length}주` : tracks[at][1]} 과정을 모두 마쳤어요</h1><p>복습으로 표현을 유지하고, 과정에서 다시 해 보고 싶은 수업을 골라 보세요.</p></>}
       <div className="choices">
         {count > 0 && <button type="button" className="primary" onClick={() => { unlock(); go('/practice' + (next ? '/' + next.id : '')) }}>복습 {count}개로 몸풀기</button>}
         {next && <button type="button" className={count ? '' : 'primary'} onClick={() => { unlock(); go('/learn/' + next.id) }}>{step ? '이어서 하기' : count ? '바로 수업 하기' : '수업 시작하기'}</button>}
+        {!next && at > 0 && at < 3 && <button type="button" className={count ? '' : 'primary'} onClick={() => setTrack(tracks[at + 1][0])}>{tracks[at + 1][1]} 과정으로 넘어가기</button>}
         {!next && !count && <a className="button" href="#/course">과정 보기</a>}
       </div>
     </div></section>
@@ -86,16 +88,25 @@ function Days({ doc }: { doc: Doc }) {
   })}</ol><p className="hint">{n ? `${n}일 학습했어요. 쉰 날의 분량이 밀려 쌓이지는 않아요.` : '짧게라도 한 번 해 볼까요?'}</p></section>
 }
 
+const about: Record<Track, string> = {
+  year: '생활, 업무, 여행 같은 상황을 따라 일 년 동안 배웁니다.',
+  low: '처음 배우는 분께 맞아요. 기본 문장을 두 단계로 익힙니다.',
+  mid: '짧은 문장은 말할 수 있는 분께 맞아요. 경험, 조건, 이유를 이어 말합니다.',
+  high: '일상 대화가 편한 분께 맞아요. 뉘앙스와 논리를 다듬습니다.'
+}
 function Course() {
-  const doc = useDoc(), current = nextLesson(doc, lessons), here = useRef<HTMLDetailsElement>(null)
-  const units = [...new Set(weeks.map(w => w.unit))]
-  return <><h1>52주 과정</h1><p>{weeks.length < plan.length && `1~${weeks.length}주 수업을 바로 할 수 있어요. `}순서와 상관없이 골라도 됩니다.</p>
+  const doc = useDoc(), track = trackNow(doc), list = inTrack(track), current = nextLesson(doc, trackLessons(track)), here = useRef<HTMLDetailsElement>(null)
+  const units = [...new Set(list.map(w => w.unit))], name = tracks.find(([t]) => t === track)![1]
+  const count = (w: Week) => w.lessons.filter(l => doc.lessons[l.id]?.done).length
+  return <><h1>{name} 과정</h1><Pick label="배울 과정" value={track} options={tracks} onChange={setTrack} />
+    <p>{about[track]} {track === 'year' && weeks.length < plan.length && `1~${weeks.length}주 수업을 바로 할 수 있어요. `}순서와 상관없이 골라도 됩니다.</p>
+    <p className="hint">고른 과정이 오늘 화면에 나와요. 진도는 과정마다 따로 남고, 복습은 함께 모아 드려요.</p>
     {lang !== 'en' && <p><a className="button" href="#/sounds">{guide}</a></p>}
-    {current && current.week > 4 && <button type="button" onClick={() => { here.current?.scrollIntoView({ block: 'center' }); here.current?.querySelector('summary')?.focus({ preventScroll: true }) }}>지금 배우는 {current.week}주로 가기</button>}
+    {track === 'year' && current && current.week > 4 && <button type="button" onClick={() => { here.current?.scrollIntoView({ block: 'center' }); here.current?.querySelector('summary')?.focus({ preventScroll: true }) }}>지금 배우는 {current.week}주로 가기</button>}
     {units.map((unit, u) => <div key={unit}><h2 className="unit">{unit}</h2><div className="course">
-      {weeks.filter(w => w.unit === unit).map(w => <details key={w.week} ref={w.week === current?.week ? here : undefined} open={w.week === (current?.week ?? 1)} className="week" data-hue={u % 4}><summary><span><small>{w.week}주</small><b>{w.title}</b></span><em>{w.lessons.filter(l => doc.lessons[l.id]?.done).length}/7</em></summary>
+      {list.filter(w => w.unit === unit).map(w => <details key={w.week} ref={w.week === current?.week ? here : undefined} open={w.week === (current?.week ?? list[0].week)} className="week" data-hue={u % 4}><summary><span><small>{weekName(w.week)}</small><b>{w.title}</b></span><em>{count(w)}/7</em></summary>
         <p>{w.about}</p><ol>{w.lessons.map(l => <li key={l.id}><a href={'#/learn/' + l.id} onClick={unlock} aria-current={l.id === current?.id ? 'step' : undefined}><i>{doc.lessons[l.id]?.done ? <Icon name="check" /> : l.day}</i><span>{l.title}</span>{l.id === current?.id && <small>다음 수업</small>}{doc.lessons[l.id]?.done && <span className="sr">완료</span>}</a></li>)}</ol></details>)}</div></div>)}
-    {weeks.length < plan.length && <><h2>앞으로 배울 내용</h2><ul className="future">{plan.slice(weeks.length).map(p => <li key={p.week}><small>{p.week}주 · {p.unit}</small><b>{p.goal}</b><span>{p.output}</span></li>)}</ul></>}</>
+    {track === 'year' && weeks.length < plan.length && <><h2>앞으로 배울 내용</h2><ul className="future">{plan.slice(weeks.length).map(p => <li key={p.week}><small>{p.week}주 · {p.unit}</small><b>{p.goal}</b><span>{p.output}</span></li>)}</ul></>}</>
 }
 
 function Review() {

@@ -1,0 +1,91 @@
+W 이유와 감정 잇기 | 중급 | 계획과 어긋난 일, 변화, 후회를 감정까지 담아 설명합니다.
+
+# 그러려고 했는데 | 친구에게 답장을 못 한 까닭을 설명합니다.
+A You never answered my message. | 내 메시지에 답 안 했더라.
+B Sorry! I was going to call you, but I fell asleep. | 미안! 전화하려고 했는데 잠들었어.
+A At seven in the evening? | 저녁 일곱 시에?
+B I meant to rest for ten minutes. | 십 분만 쉴 생각이었어.
+A And you woke up at midnight? | 그러고 자정에 깼어?
+B Worse. I ended up sleeping until six! | 더해. 결국 여섯 시까지 자 버렸어!
+Q 남자는 언제 깼나요? | 다음 날 여섯 시 | 자정 | 저녁 일곱 시
+P I was going to call you, but I fell asleep. | 전화하려고 했는데 잠들었어. | was going to는 '하려고 했지만 못 했다'는 느낌을 줘요. | 요리하려고 했는데 시간이 없었어. | I was going to cook, but I ran out of time. | I was going to call you but fell asleep; I was about to call you, but I fell asleep
+P I meant to rest for ten minutes. | 십 분만 쉴 생각이었어. | meant to는 '그럴 생각이었다'예요. 의도와 결과가 달랐을 때 써요. | 어제 이걸 보낼 생각이었어. | I meant to send this yesterday. | I only meant to rest for ten minutes; I was planning to rest for ten minutes
+P I ended up sleeping until six! | 결국 여섯 시까지 자 버렸어! | end up 뒤에 -ing를 붙이면 '결국 ~하게 되다'예요. | 결국 택시를 타게 됐어! | I ended up taking a taxi! | I ended up sleeping till six
+M 지키지 못한 계획 하나를 이야기하세요. 원래 하려던 일과 실제로 벌어진 일을 말하세요. | 원래 계획을 말했다;방해된 일을 말했다;결과를 말했다 | I was going to study last night, but my cousin called. I meant to talk for five minutes. We ended up talking for two hours.
+
+# 그래도 했어요 | 등산을 다녀온 동료의 이야기를 듣습니다.
+B How was the hike? | 등산은 어땠어요?
+A Even though it was foggy, we made it to the top. | 안개가 꼈는데도 정상까지 갔어요.
+B Could you see anything? | 뭐가 보이던가요?
+A Nothing at all. I still had a great time, though. | 전혀요. 그래도 정말 즐거웠어요.
+B Weren't your legs sore? | 다리 안 아팠어요?
+A Yes, but in spite of the pain, I'd do it again. | 아팠죠. 그래도 그 고통에도 불구하고 또 갈래요.
+Q 정상에서 풍경은 어땠나요? | 안개로 보이지 않았다 | 바다가 보였다 | 사람이 많아 못 봤다
+P Even though it was foggy, we made it to the top. | 안개가 꼈는데도 정상까지 갔어요. | even though는 뜻밖의 결과를 이어요. 뒤에 but을 또 쓰지 않아요. | 늦었는데도 기차를 탔어요. | Even though we were late, we caught the train. | We made it to the top even though it was foggy; Although it was foggy, we made it to the top
+P I still had a great time, though. | 그래도 정말 즐거웠어요. | 문장 끝의 though는 '그렇긴 해도'라고 덧붙이는 말투예요. | 그래도 여전히 마음에 들어요. | I still like it, though. | I had a great time, though; But I still had a great time
+P In spite of the pain, I'd do it again. | 그 고통에도 불구하고 또 갈래요. | in spite of 뒤에는 문장이 아니라 명사가 와요. | 날씨에도 불구하고 또 갈래요. | In spite of the weather, I'd go again. | Despite the pain, I'd do it again; I'd do it again in spite of the pain
+M 어려움이 있었지만 좋았던 경험을 말하세요. 어려움과 결과, 다시 하고 싶은지를 넣으세요. | 어려움을 말했다;결과를 말했다;다시 하고 싶은지 말했다 | Even though I didn't know anyone, I joined a running club. The first day was hard. I still enjoyed it, though, and I'd do it again.
+
+# 점점 달라져요 | 오랜만에 고향에 온 친구와 걷습니다.
+A This street has changed a lot. | 이 거리 많이 변했다.
+B Yeah, it's getting more and more crowded. | 응, 점점 더 붐벼.
+A Didn't there used to be a bakery here? | 여기 예전에 빵집 있지 않았어?
+B It closed. The rent keeps going up. | 닫았어. 임대료가 계속 오르거든.
+A That's sad. I used to come here every day. | 아쉽다. 예전엔 매일 왔는데.
+B The new noodle shop is great, at least. | 그래도 새로 생긴 국숫집은 좋아.
+Q 빵집이 닫은 까닭으로 말한 것은 무엇인가요? | 임대료 상승 | 손님 감소 | 주인의 이사
+P It's getting more and more crowded. | 점점 더 붐벼. | 비교급을 두 번 이으면 '점점 더'가 돼요. 짧은 말은 colder and colder처럼 말해요. | 점점 더 비싸져. | It's getting more and more expensive. | It is getting more and more crowded; It's becoming more and more crowded
+P The rent keeps going up. | 임대료가 계속 오르거든. | keep -ing는 '자꾸, 계속 ~하다'예요. | 가격이 계속 떨어지거든. | The price keeps going down. | The rent keeps rising; Rent keeps going up
+P I used to come here every day. | 예전엔 매일 왔는데. | used to는 지금은 하지 않는 지난 습관이에요. | 예전엔 근처에 살았는데. | I used to live nearby.
+M 내가 사는 동네의 변화를 말하세요. 예전 모습, 지금 계속되는 변화, 내 느낌을 넣으세요. | 예전 모습을 말했다;계속되는 변화를 말했다;느낌을 말했다 | There used to be a small cinema near my house. Now the area is getting busier and busier. New cafés keep opening. I like it, but I miss the old days.
+
+# 일이 벌어졌을 때 | 자전거를 잃어버리고 경비실에 왔습니다.
+B Excuse me, my bike was stolen. | 실례합니다, 자전거를 도둑맞았어요.
+A I'm sorry. When did you last see it? | 저런. 마지막으로 본 게 언제죠?
+B Around noon. The lock was cut. | 정오쯤이요. 자물쇠가 잘려 있었어요.
+A Do you have a photo of it? | 사진 있으세요?
+B Yes. I just had it repaired last week! | 네. 지난주에 막 수리를 맡겼는데요!
+A That's awful. The cameras are being checked now. | 속상하시겠어요. 지금 카메라를 확인하고 있어요.
+Q 자전거에 대해 알 수 있는 것은 무엇인가요? | 지난주에 수리했다 | 자물쇠가 없었다 | 아침에 사라졌다
+P My bike was stolen. | 자전거를 도둑맞았어요. | 누가 했는지 모르거나 중요하지 않으면 be동사와 과거분사로 당한 일을 말해요. | 창문이 깨졌어요. | My window was broken. | My bicycle was stolen; Someone stole my bike
+P I just had it repaired last week! | 지난주에 막 수리를 맡겼는데요! | have 물건 과거분사는 '남에게 맡겨서 하다'예요. | 어제 막 청소를 맡겼는데요! | I just had it cleaned yesterday! | I just got it repaired last week; I just had it fixed last week
+P The cameras are being checked now. | 지금 카메라를 확인하고 있어요. | are being 뒤에 과거분사를 쓰면 '지금 ~되는 중'이에요. | 지금 방을 청소하고 있어요. | The rooms are being cleaned now. | The cameras are being checked right now; They're checking the cameras now
+R 관리실 공지 | Two bikes were stolen from the north gate this week. In both cases, thin cable locks were cut. New lights are being installed on Friday. Until then, please use the bike room, which is locked at night. | 자전거를 어디에 두라고 하나요? | 밤에 잠그는 보관실 | 북문 앞 | 새 조명 아래
+M 카페에 노트북을 두고 왔는데 사라졌습니다. 직원에게 상황과 마지막으로 본 때, 특징을 설명하세요. | 사라진 물건을 말했다;마지막으로 본 때를 말했다;특징을 말했다 | Excuse me, I think my laptop was stolen. I last saw it around two. It has a red sticker, and I just had the screen replaced.
+
+# 그럴걸 그랬어 | 시험이 끝난 뒤 친구와 이야기합니다.
+A How did the exam go? | 시험 어땠어?
+B Not great. I should have started earlier. | 별로야. 더 일찍 시작할걸 그랬어.
+A Was it harder than you expected? | 생각보다 어려웠어?
+B Yes. I wish I had read the last chapter. | 응. 마지막 장을 읽었더라면 좋았을 텐데.
+A Don't be too hard on yourself. | 너무 자책하지 마.
+B I shouldn't have stayed up all night, either. | 밤새우지도 말았어야 했어.
+Q 남자가 후회하지 않는 것은 무엇인가요? | 시험을 본 것 | 늦게 시작한 것 | 밤을 새운 것
+P I should have started earlier. | 더 일찍 시작할걸 그랬어. | should have 뒤에 과거분사를 쓰면 하지 않은 일을 후회하는 말이 돼요. 빨리 말하면 should've예요. | 너한테 먼저 물어볼걸 그랬어. | I should have asked you first. | I should've started earlier; I should have started sooner
+P I wish I had read the last chapter. | 마지막 장을 읽었더라면 좋았을 텐데. | 지난 일을 아쉬워할 때는 wish 뒤에 had와 과거분사를 써요. | 우산을 가져왔더라면 좋았을 텐데. | I wish I had brought an umbrella. | I wish I'd read the last chapter
+P Don't be too hard on yourself. | 너무 자책하지 마. | be hard on은 '~를 엄하게 대하다'예요. 위로할 때 자주 써요. | 그 사람을 너무 몰아세우지 마. | Don't be too hard on him. | Don't be so hard on yourself; You're too hard on yourself
+M 최근에 후회한 일을 말하세요. 해야 했던 일, 하지 말아야 했던 일, 다음에 할 일을 넣으세요. | 해야 했던 일을 말했다;하지 말아야 했던 일을 말했다;다음 계획을 말했다 | I missed my flight. I should have left earlier, and I shouldn't have taken a taxi. Next time, I'll take the train.
+
+# 조언하기 | 잠을 잘 못 자는 친구가 고민을 말합니다.
+B I haven't been sleeping well lately. | 요즘 잠을 잘 못 자.
+A Have you thought about cutting down on coffee? | 커피를 줄여 볼 생각은 해 봤어?
+B I only drink it in the morning. | 아침에만 마시는데.
+A Then you'd better put your phone away at night. | 그럼 밤에는 휴대폰을 치우는 게 좋겠어.
+B That's the hard part. | 그게 어려워.
+A If I were you, I'd charge it in the kitchen. | 내가 너라면 부엌에서 충전하겠어.
+Q 여자가 마지막에 권한 것은 무엇인가요? | 휴대폰을 부엌에 두기 | 커피 끊기 | 아침에 운동하기
+P Have you thought about cutting down on coffee? | 커피를 줄여 볼 생각은 해 봤어? | 바로 시키지 않고 생각해 봤는지 물어 조심스럽게 권하는 말이에요. | 의사와 상담해 볼 생각은 해 봤어? | Have you thought about talking to a doctor? | Have you thought of cutting down on coffee?; Have you considered cutting down on coffee?
+P You'd better put your phone away at night. | 밤에는 휴대폰을 치우는 게 좋겠어. | had better는 꽤 강한 조언이라 윗사람에게는 조심해서 써요. | 오늘 밤은 집에 있는 게 좋겠어. | You'd better stay home tonight. | You should put your phone away at night; You had better put your phone away at night
+P If I were you, I'd charge it in the kitchen. | 내가 너라면 부엌에서 충전하겠어. | 실제와 다른 가정이라 am 대신 were를 써요. | 내가 너라면 그에게 사실을 말하겠어. | If I were you, I'd tell him the truth. | If I were you, I would charge it in the kitchen; I'd charge it in the kitchen if I were you
+M 일이 많아 지친 친구에게 조언하세요. 부드러운 제안과 '내가 너라면' 조언을 하나씩 하세요. | 공감했다;부드럽게 제안했다;내가 너라면 하고 말했다 | That sounds exhausting. Have you thought about taking a day off? If I were you, I'd talk to your boss this week.
+
+# 중급 2단계 도전 | 이웃과 엘리베이터 앞에서 이야기합니다.
+B Don't tell me the elevator is broken again. | 설마 엘리베이터가 또 고장 난 건 아니죠.
+A It's being fixed now. It keeps breaking down. | 지금 고치는 중이에요. 자꾸 고장 나네요.
+B I was going to carry my groceries up. | 장 본 걸 들고 올라가려던 참인데요.
+A You should have come ten minutes earlier! It was working. | 십 분만 일찍 오시지! 그땐 됐거든요.
+B Well, I used to climb mountains. | 뭐, 예전엔 산도 탔으니까요.
+A If I were you, I'd leave the water downstairs. | 저라면 물은 아래에 두겠어요.
+Q 엘리베이터는 지금 어떤 상태인가요? | 수리하는 중 | 정상 작동 | 고칠 계획이 없음
+R 일기 | I was going to spend Sunday doing nothing. Then my sister called and asked me to help her move. Even though I was tired, I went. We ended up laughing all day, and she gave me her old guitar. I'm glad I didn't say no. | 글쓴이의 마음은 어떻게 바뀌었나요? | 피곤했지만 가길 잘했다고 느꼈다 | 기대했지만 실망했다 | 거절한 것을 후회했다
+M 계획과 다르게 흘러간 하루를 이야기하세요. 원래 계획, 벌어진 일, 그때의 감정과 지금의 생각을 넣으세요. | 원래 계획을 말했다;벌어진 일을 말했다;감정이나 생각을 말했다 | I was going to visit a famous garden, but it was closed. I should have checked the website. Even though I was upset, I walked around and ended up finding a lovely bookshop.

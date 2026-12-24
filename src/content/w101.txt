@@ -1,0 +1,91 @@
+W 첫 문장 만들기 | 초급 | 이름, 물건, 시간, 장소처럼 가장 기본이 되는 문장을 익힙니다.
+
+# 인사하고 이름 말하기 | 영어 수업 첫날, 옆자리 사람과 인사합니다.
+A Hello. My name is Anna. | 안녕하세요. 제 이름은 애나예요.
+B Hi, Anna. I'm Minho. | 안녕하세요, 애나. 저는 민호예요.
+A Are you a student? | 학생이세요?
+B No, I'm not. I'm a nurse. | 아니요. 저는 간호사예요.
+A Oh, really? I'm from Canada. | 아, 그래요? 저는 캐나다에서 왔어요.
+B I'm from Korea. | 저는 한국에서 왔어요.
+Q 민호의 직업은 무엇인가요? | 간호사 | 학생 | 선생님
+P My name is Anna. | 제 이름은 애나예요. | 이름을 말하는 가장 기본 문장이에요. 줄여서 I'm Anna라고도 해요. | 제 이름은 민호예요. | My name is Minho. | I'm Anna; I am Anna; My name's Anna
+P Are you a student? | 학생이세요? | You are를 Are you로 뒤집으면 묻는 말이 돼요. 직업 앞에는 a를 붙입니다. | 선생님이세요? | Are you a teacher?
+P I'm from Korea. | 저는 한국에서 왔어요. | from은 '~에서 온'이라는 뜻이에요. | 저는 캐나다에서 왔어요. | I'm from Canada. | I am from Korea; I come from Korea
+M 처음 만난 사람에게 이름과 직업, 나라를 말해 보세요. | 이름을 말했다;직업을 말했다;나라를 말했다 | Hi, my name is Jisu. I'm a teacher. I'm from Korea.
+
+# 이게 뭐예요? | 친구가 가방에서 물건을 꺼내 보여 줍니다.
+B What is this? | 이게 뭐예요?
+A It's a gift for you. | 당신에게 주는 선물이에요.
+B Thank you! Is it a book? | 고마워요! 책이에요?
+A No, it isn't. Open it. | 아니요. 열어 보세요.
+B Oh, it's a cup! I love it. | 와, 컵이네요! 정말 마음에 들어요.
+A That's my cup. They are the same. | 저게 제 컵이에요. 둘이 똑같아요.
+Q 선물은 무엇인가요? | 컵 | 책 | 가방
+P What is this? | 이게 뭐예요? | 가까이 있는 것은 this, 떨어져 있는 것은 that이에요. | 저게 뭐예요? | What is that? | What's this?
+P It's a gift for you. | 당신에게 주는 선물이에요. | 물건 하나를 말할 때는 It's a ~를 써요. for you는 '당신을 위한'이에요. | 당신에게 온 편지예요. | It's a letter for you. | It is a gift for you; This is a gift for you
+P That's my cup. | 저게 제 컵이에요. | my는 '나의', your는 '당신의'예요. my 뒤에는 a를 쓰지 않아요. | 저게 당신 의자예요. | That's your chair. | That is my cup
+M 친구에게 물건 하나를 건네며 무엇인지 말하고, 내 물건도 하나 소개하세요. | 무엇인지 말했다;친구 것이라고 했다;내 물건을 말했다 | This is a pen. It's a gift for you. That's my pen.
+
+# 있어요, 없어요 | 친구 집 부엌에서 요리를 시작하려고 합니다.
+A Do you have any eggs? | 달걀 있어요?
+B Yes, I have two eggs. | 네, 두 개 있어요.
+A Is there any milk? | 우유도 있어요?
+B No, there isn't. I don't have milk. | 아니요, 없어요. 우유는 없어요.
+A That's okay. There is some juice. | 괜찮아요. 주스가 있네요.
+B Great. Let's cook! | 좋아요. 요리해요!
+Q 집에 없는 것은 무엇인가요? | 우유 | 달걀 | 주스
+P Do you have any eggs? | 달걀 있어요? | 가지고 있는지 물을 때는 Do you have ~?를 써요. 묻는 말에는 any가 잘 어울려요. | 사과 있어요? | Do you have any apples? | Do you have eggs?; Have you got any eggs?
+P I don't have milk. | 우유는 없어요. | don't have는 '가지고 있지 않다'예요. | 시간이 없어요. | I don't have time. | I don't have any milk; I do not have milk
+P There is some juice. | 주스가 있네요. | 어떤 것이 '있다'고 알려 줄 때 There is로 시작해요. 여러 개면 There are를 써요. | 물이 좀 있네요. | There is some water. | There's some juice
+M 냉장고에 있는 것 하나와 없는 것 하나를 말하고, 상대에게 달걀이 있는지 물어보세요. | 있는 것을 말했다;없는 것을 말했다;상대에게 물었다 | There is some juice. I don't have milk. Do you have any eggs?
+
+# 몇 시예요? | 도서관 앞에서 문 여는 시간을 묻습니다.
+B Excuse me. What time is it? | 실례합니다. 지금 몇 시예요?
+A It's nine thirty. | 아홉 시 반이에요.
+B Is the library open? | 도서관 열었어요?
+A Not yet. It opens at ten. | 아직이요. 열 시에 열어요.
+B How much is a library card? | 도서관 카드는 얼마예요?
+A It's free. | 무료예요.
+Q 도서관은 몇 시에 여나요? | 열 시 | 아홉 시 | 아홉 시 반
+P What time is it? | 지금 몇 시예요? | 답할 때도 It's로 시작해요. 9시 30분은 숫자를 차례로 nine thirty라고 읽어요. | 무슨 요일이에요? | What day is it? | What time is it now?; What's the time?
+P It opens at ten. | 열 시에 열어요. | 시각 앞에는 at을 써요. 닫는 것은 closes예요. | 여섯 시에 닫아요. | It closes at six. | It opens at ten o'clock
+P How much is a library card? | 도서관 카드는 얼마예요? | 값을 물을 때는 How much is ~?를 써요. | 표 한 장은 얼마예요? | How much is a ticket? | How much is the library card?; How much does a library card cost?
+R 도서관 안내문 | The library is open from Monday to Saturday. It opens at ten and closes at six. It is closed on Sunday. Library cards are free. | 도서관이 쉬는 날은 언제인가요? | 일요일 | 월요일 | 토요일
+M 가게가 문을 여는 시각과 닫는 시각을 말하고, 표 한 장이 얼마인지 물어보세요. | 여는 시각을 말했다;닫는 시각을 말했다;값을 물었다 | It opens at eleven. It closes at eight. How much is a ticket?
+
+# 좋아하는 것 말하기 | 새로 만난 사람과 좋아하는 것을 이야기합니다.
+A Do you like music? | 음악 좋아하세요?
+B Yes, I like jazz. | 네, 재즈를 좋아해요.
+A Me too! Do you like sports? | 저도요! 운동도 좋아하세요?
+B No, I don't like sports. | 아니요, 운동은 안 좋아해요.
+A What do you do on weekends? | 주말에는 뭐 하세요?
+B I read books and I walk my dog. | 책도 읽고 개 산책도 시켜요.
+Q 남자가 좋아하지 않는 것은 무엇인가요? | 운동 | 재즈 | 책 읽기
+P Do you like music? | 음악 좋아하세요? | 평소에 좋아하는지는 Do you like ~?로 물어요. | 커피 좋아하세요? | Do you like coffee?
+P I don't like sports. | 운동은 안 좋아해요. | 동사 앞에 don't를 넣으면 '~하지 않아요'가 돼요. | 매운 음식은 안 좋아해요. | I don't like spicy food. | I do not like sports; I'm not into sports
+P What do you do on weekends? | 주말에는 뭐 하세요? | 앞의 do는 묻는 말을 만들고, 뒤의 do는 '하다'예요. | 저녁에는 뭐 하세요? | What do you do in the evening? | What do you do on the weekend?; What do you usually do on weekends?
+M 좋아하는 것과 좋아하지 않는 것을 하나씩 말하고, 상대에게 주말에 무엇을 하는지 물어보세요. | 좋아하는 것을 말했다;좋아하지 않는 것을 말했다;상대에게 물었다 | I like movies. I don't like sports. What do you do on weekends?
+
+# 어디에 있어요? | 집에서 열쇠를 찾고 있습니다.
+B Where are my keys? | 내 열쇠가 어디 있지?
+A Are they on the table? | 탁자 위에 있어?
+B No, they aren't here. | 아니, 여기 없어.
+A Look under the sofa. | 소파 밑을 봐.
+B They're not there. Oh! They're in my pocket. | 거기도 없어. 아! 주머니 안에 있네.
+A Of course they are! | 그럴 줄 알았어!
+Q 열쇠는 어디에 있었나요? | 주머니 안 | 소파 밑 | 탁자 위
+P Where are my keys? | 내 열쇠가 어디 있지? | 열쇠처럼 여러 개면 are, 하나면 is를 써요. | 내 전화기가 어디 있지? | Where is my phone?
+P Look under the sofa. | 소파 밑을 봐. | on은 '위에', under는 '밑에', in은 '안에'예요. | 침대 밑을 봐. | Look under the bed. | Check under the sofa
+P They're in my pocket. | 주머니 안에 있네. | 앞에 나온 여러 개의 물건은 they로 받아요. | 내 가방 안에 있네. | They're in my bag. | They are in my pocket
+M 안경(glasses)을 찾고 있습니다. 어디 있는지 묻고, 찾은 곳을 말해 보세요. | 어디 있는지 물었다;장소를 말했다;in, on, under 중 하나를 썼다 | Where are my glasses? They aren't on the table. Oh, they're in my bag.
+
+# 초급 1단계 도전 | 여행지의 작은 카페에서 옆자리 사람과 이야기합니다.
+A Hi! Are you from Japan? | 안녕하세요! 일본에서 오셨어요?
+B No, I'm from Korea. My name is Junho. | 아니요, 한국에서 왔어요. 준호예요.
+A Nice to meet you. What do you do? | 반가워요. 무슨 일 하세요?
+B I'm a cook. I like this café. | 요리사예요. 이 카페 좋네요.
+A Me too. It closes at five today. | 저도요. 오늘은 다섯 시에 닫아요.
+B Oh, it's four thirty now! | 아, 지금 네 시 반이네요!
+Q 카페가 닫을 때까지 얼마나 남았나요? | 삼십 분 | 한 시간 | 다섯 시간
+R 숙소 메모 | Welcome! Your room is on the second floor. The keys are on the desk. There is some fruit in the kitchen. Breakfast is at eight. | 과일은 어디에 있나요? | 부엌 | 책상 위 | 이 층 방
+M 여행지에서 만난 사람에게 자신을 소개하세요. 이름, 나라, 하는 일, 좋아하는 것을 말하고 질문도 하나 하세요. | 이름과 나라를 말했다;하는 일이나 좋아하는 것을 말했다;질문을 했다 | Hi, my name is Yuna. I'm from Korea. I'm a student and I like music. Do you like music?

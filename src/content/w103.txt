@@ -1,0 +1,91 @@
+W 경험과 조건 말하기 | 중급 | 해 본 일, 만약의 경우, 의무와 추측을 넣어 문장을 넓힙니다.
+
+# 해 본 적 있어요? | 새 동료와 점심을 먹으며 이야기합니다.
+A Have you ever tried Ethiopian food? | 에티오피아 음식 먹어 본 적 있어요?
+B No, never. Is it spicy? | 아니요, 한 번도요. 매운가요?
+A Some of it is. I've been to that place on the corner twice. | 일부는요. 저 모퉁이 가게에 두 번 가 봤어요.
+B And you'd go again? | 또 갈 만해요?
+A Definitely. You eat everything with your hands. | 그럼요. 전부 손으로 먹어요.
+B I've never done that before. Let's go! | 그런 건 해 본 적 없어요. 가요!
+Q 여자는 그 식당에 몇 번 가 봤나요? | 두 번 | 한 번 | 한 번도 안 가 봤다
+P Have you ever tried Ethiopian food? | 에티오피아 음식 먹어 본 적 있어요? | Have you ever 뒤에 과거분사를 붙이면 경험을 물어요. 때를 못 박지 않는 점이 did you와 달라요. | 멕시코 음식 먹어 본 적 있어요? | Have you ever tried Mexican food? | Have you ever had Ethiopian food?; Have you ever eaten Ethiopian food?
+P I've been to that place on the corner twice. | 저 모퉁이 가게에 두 번 가 봤어요. | '가 본 적이 있다'는 have been to예요. have gone to는 '가고 지금 없다'는 뜻이 돼요. | 그 도시에 세 번 가 봤어요. | I've been to that city three times. | I have been to that place on the corner twice; I've been to the place on the corner twice
+P I've never done that before. | 그런 건 해 본 적 없어요. | never가 이미 부정이라 not을 또 쓰지 않아요. | 이건 본 적 없어요. | I've never seen this before. | I have never done that before; I've never done that
+M 가 본 곳 하나와 해 본 적 없는 일 하나를 말하고, 상대의 경험을 물어보세요. | 가 본 곳을 말했다;해 본 적 없는 일을 말했다;상대의 경험을 물었다 | I've been to Jeju three times, but I've never gone diving. Have you ever tried it?
+
+# 만약 그렇다면 | 주말 캠핑 계획을 확인합니다.
+B What if it rains on Saturday? | 토요일에 비 오면 어쩌지?
+A If it rains, we'll stay in a cabin. | 비가 오면 오두막에서 묵자.
+B Are there any left? | 남은 데가 있어?
+A Two, I think. I'll book one unless you have a better idea. | 두 개쯤. 더 좋은 생각이 없으면 하나 예약할게.
+B Can we cancel for free? | 무료로 취소할 수 있어?
+A If we cancel by Thursday, yes. | 목요일까지 취소하면 돼.
+Q 비가 오면 어떻게 하기로 했나요? | 오두막에서 묵는다 | 캠핑을 취소한다 | 목요일로 미룬다
+P What if it rains on Saturday? | 토요일에 비 오면 어쩌지? | What if ~?는 '~하면 어쩌지?' 하고 걱정이나 가능성을 꺼내는 말이에요. | 기차가 늦으면 어쩌지? | What if the train is late?
+P If it rains, we'll stay in a cabin. | 비가 오면 오두막에서 묵자. | 앞일이라도 if 쪽에는 will을 쓰지 않아요. | 눈이 오면 집에 있자. | If it snows, we'll stay home. | We'll stay in a cabin if it rains; If it rains, we will stay in a cabin
+P I'll book one unless you have a better idea. | 더 좋은 생각이 없으면 하나 예약할게. | unless는 '~하지 않는 한'이라서 뒤에 not을 쓰지 않아요. | 네가 바쁘지 않으면 저녁에 전화할게. | I'll call you tonight unless you're busy. | Unless you have a better idea, I'll book one; I will book one unless you have a better idea
+M 소풍 계획을 말하세요. 비가 올 때의 대안을 말하고, 상대의 의견이 없으면 하려는 일도 말하세요. | 비가 올 때를 말했다;대안을 말했다;unless나 if를 썼다 | If it's sunny, we'll eat in the park. If it rains, we'll go to my place. I'll buy sandwiches unless you want to cook.
+
+# 꼭 해야 하나요? | 새 회사의 복장과 출근 규칙을 묻습니다.
+B Do I have to wear a suit? | 정장을 입어야 하나요?
+A No, you don't have to. Jeans are fine. | 아니요, 안 그래도 돼요. 청바지도 괜찮아요.
+B Good. What about working hours? | 다행이네요. 근무 시간은요?
+A You're supposed to be here by ten. | 열 시까지는 오기로 되어 있어요.
+B And if I'm late? | 늦으면요?
+A Just send a message. But you must wear your ID badge. | 메시지만 보내세요. 하지만 사원증은 꼭 차야 해요.
+Q 꼭 지켜야 하는 것은 무엇인가요? | 사원증 차기 | 정장 입기 | 아홉 시 출근
+P Do I have to wear a suit? | 정장을 입어야 하나요? | have to는 규칙이나 사정 때문에 해야 하는 일을 말해요. | 지금 돈을 내야 하나요? | Do I have to pay now? | Do I need to wear a suit?; Must I wear a suit?
+P You're supposed to be here by ten. | 열 시까지는 오기로 되어 있어요. | be supposed to는 '그러기로 되어 있다'예요. have to보다 덜 강해요. | 여기에 서명하기로 되어 있어요. | You're supposed to sign here. | You are supposed to be here by ten
+P You must wear your ID badge. | 사원증은 꼭 차야 해요. | must는 강한 의무예요. mustn't는 '하면 안 된다', don't have to는 '안 해도 된다'로 서로 달라요. | 안전모를 꼭 써야 해요. | You must wear a helmet. | You have to wear your ID badge; But you must wear your ID badge
+M 우리 집에 묵을 손님에게 꼭 해야 할 일, 안 해도 되는 일을 하나씩 알려 주세요. | 해야 할 일을 말했다;안 해도 되는 일을 말했다;두 표현을 구분했다 | You have to take off your shoes at the door. You don't have to wash the dishes. And you're supposed to lock the door at night.
+
+# 아마 그럴 거예요 | 회의 시간이 지났는데 동료가 오지 않습니다.
+A Where's David? He's never late. | 데이비드는 어디 있죠? 늦는 법이 없는데.
+B He might be stuck in traffic. | 길이 막히는 걸지도 몰라요.
+A But he takes the subway. | 하지만 지하철을 타잖아요.
+B Then he must be on another call. | 그럼 다른 통화 중인 게 틀림없어요.
+A His bag is here, so he can't be far. | 가방이 여기 있으니 멀리 있을 리 없어요.
+B Oh, look. He's asleep in the lounge! | 아, 봐요. 휴게실에서 자고 있네요!
+Q 데이비드는 실제로 어디에 있었나요? | 휴게실 | 지하철 | 다른 회의실
+P He might be stuck in traffic. | 길이 막히는 걸지도 몰라요. | might는 자신 없는 추측이에요. | 집에 있을지도 몰라요. | He might be at home. | He may be stuck in traffic; Maybe he's stuck in traffic; He could be stuck in traffic
+P He must be on another call. | 다른 통화 중인 게 틀림없어요. | must는 거의 확신하는 추측에도 써요. | 분명 피곤할 거예요. | He must be tired. | Then he must be on another call
+P He can't be far. | 멀리 있을 리 없어요. | '~일 리 없다'는 must not보다 can't를 많이 써요. | 진심일 리 없어요. | He can't be serious. | He couldn't be far; He can't be far away
+R 분실물 안내 | A black umbrella was left in Room 4 this morning. It has a wooden handle and the letter K on it. It might belong to someone from the design team. If it's yours, please ask at the front desk by Friday. | 이 글로 확실히 알 수 있는 것은 무엇인가요? | 우산 손잡이가 나무다 | 주인이 디자인팀 사람이다 | 금요일에 우산을 버린다
+M 이웃집에 며칠째 불이 꺼져 있습니다. 가능성이 낮은 추측과 확신하는 추측을 하나씩 말하고 근거를 대세요. | 약한 추측을 했다;강한 추측을 했다;근거를 말했다 | They might be sick, but I don't think so. Their car isn't here, so they must be on vacation. They can't be home.
+
+# 들은 말 전하기 | 회의에 빠진 동료에게 내용을 전합니다.
+B What did Laura say in the meeting? | 로라가 회의에서 뭐라고 했어요?
+A She said the launch was delayed. | 출시가 미뤄졌다고 했어요.
+B Again? Did she say why? | 또요? 이유도 말했어요?
+A She told me the testing wasn't finished. | 시험이 안 끝났다고 하더라고요.
+B What do we need to do? | 우리는 뭘 해야 하죠?
+A She asked us to update the schedule. | 일정을 고쳐 달라고 했어요.
+Q 로라가 부탁한 일은 무엇인가요? | 일정 고치기 | 시험 끝내기 | 출시일 앞당기기
+P She said the launch was delayed. | 출시가 미뤄졌다고 했어요. | 들은 말을 전할 때는 현재를 과거로 한 걸음 물려요(is → was). | 가게가 문을 닫았다고 했어요. | She said the store was closed. | She said that the launch was delayed; She said the launch had been delayed
+P She told me the testing wasn't finished. | 시험이 안 끝났다고 하더라고요. | tell은 듣는 사람을 바로 뒤에 써요. said me라고 하지 않아요. | 방이 준비되지 않았다고 하더라고요. | She told me the room wasn't ready. | She told me that the testing wasn't finished; She said the testing wasn't finished
+P She asked us to update the schedule. | 일정을 고쳐 달라고 했어요. | 부탁을 전할 때는 ask 사람 to ~를 써요. | 밖에서 기다려 달라고 했어요. | She asked us to wait outside.
+M 친구가 파티에 늦는다고, 케이크를 사 달라고 말했습니다. 이 말을 다른 친구에게 전하세요. | 늦는다는 말을 전했다;부탁을 전했다;said나 asked를 썼다 | Jun said he was going to be late. He told me his train was delayed. He asked us to buy a cake.
+
+# 하는 동안, 하기 전에 | 룸메이트와 이사 준비를 나눕니다.
+A Can you pack the books while I clean the kitchen? | 내가 부엌 치우는 동안 책 좀 싸 줄래?
+B Sure. Should I throw these magazines away? | 그래. 이 잡지들은 버릴까?
+A Let me check them before you throw them out. | 버리기 전에 내가 좀 볼게.
+B Okay. When are the movers coming? | 알았어. 이삿짐 센터는 언제 와?
+A They'll call as soon as they leave the office. | 사무실에서 출발하자마자 전화할 거야.
+B Then let's hurry! | 그럼 서두르자!
+Q 잡지는 어떻게 하기로 했나요? | 여자가 먼저 본다 | 바로 버린다 | 책과 함께 싼다
+P Can you pack the books while I clean the kitchen? | 내가 부엌 치우는 동안 책 좀 싸 줄래? | while은 두 일이 함께 진행될 때 써요. | 내가 요리하는 동안 상 좀 차려 줄래? | Can you set the table while I cook? | Could you pack the books while I clean the kitchen?; While I clean the kitchen, can you pack the books?
+P Let me check them before you throw them out. | 버리기 전에 내가 좀 볼게. | before 뒤에도 '누가 무엇을 하다'를 그대로 이어요. | 보내기 전에 내가 읽어 볼게. | Let me read it before you send it. | Let me check them before you throw them away; Let me look at them before you throw them out
+P They'll call as soon as they leave the office. | 사무실에서 출발하자마자 전화할 거야. | as soon as 뒤에서는 앞일도 현재형으로 말해요. | 도착하자마자 전화할 거야. | They'll call as soon as they arrive. | They will call as soon as they leave the office; As soon as they leave the office, they'll call
+M 손님맞이 준비를 나누세요. 동시에 할 일과, 손님이 오기 전에 끝낼 일을 말하세요. | 동시에 할 일을 말했다;먼저 끝낼 일을 말했다;while이나 before를 썼다 | Can you cut the vegetables while I vacuum? Let's finish before they arrive. I'll text you as soon as I see their car.
+
+# 중급 1단계 도전 | 공항에서 친구를 기다리며 통화합니다.
+A I've been waiting for an hour. Have you landed? | 한 시간째 기다리고 있어. 내렸어?
+B Yes, but my bag hasn't come out yet. | 응, 그런데 가방이 아직 안 나왔어.
+A It might be on a different belt. | 다른 벨트에 있을지도 몰라.
+B The staff said it was still on the plane. | 직원 말로는 아직 비행기에 있대.
+A If it doesn't come soon, fill out a form. | 금방 안 나오면 신고서를 써.
+B You don't have to wait. I'll take the train. | 안 기다려도 돼. 기차 탈게.
+Q 남자의 가방은 어디에 있다고 하나요? | 비행기 안 | 다른 벨트 | 기차 안
+R 자원봉사 안내 | Have you ever wanted to help at a film festival? We need forty volunteers in May. You don't have to speak English, but you must be free on both weekends. If you've volunteered before, tell us on the form. We'll contact you as soon as we read it. | 지원자가 반드시 갖춰야 할 조건은 무엇인가요? | 두 주말 모두 참여 가능 | 영어 실력 | 봉사 경험
+M 봉사 활동 담당자에게 자신을 소개하세요. 관련 경험, 가능한 시간, 일정이 겹칠 경우의 대안을 말하세요. | 경험을 말했다;가능한 시간을 말했다;만약의 경우를 말했다 | I've worked at two music festivals before. I'm free on both weekends. If I have to work on a Friday, I'll let you know as soon as I can.

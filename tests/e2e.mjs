@@ -2,18 +2,18 @@
 // Supabase는 메모리 모의 서버로 대신한다. 실제 프로젝트에는 접속하지 않는다.
 import { createServer } from 'node:http'
 import { execFileSync } from 'node:child_process'
-import { existsSync, mkdirSync, readFileSync, statSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { extname, join } from 'node:path'
 import { tmpdir } from 'node:os'
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright-core'
-import { clipsOf, parseWeek, tileOf } from '../src/course.ts'
+import { clipsOf, parseWeek, tileOf, weekFiles } from '../src/course.ts'
 
 const out = process.env.E2E_OUT ?? join(tmpdir(), 'haru-e2e'), dist = join(out, 'dist'), shots = join(out, 'shots')
 mkdirSync(shots, { recursive: true })
-const lessons = Array.from({ length: 52 }, (_, i) => i + 1).flatMap(w => parseWeek(readFileSync(`src/content/w${w}.txt`, 'utf8'), w).lessons)
-const china = Array.from({ length: 52 }, (_, i) => i + 1).flatMap(w => parseWeek(readFileSync(`src/content/zh/w${w}.txt`, 'utf8'), w, 'zh').lessons)
-const japan = Array.from({ length: 52 }, (_, i) => i + 1).flatMap(w => parseWeek(readFileSync(`src/content/ja/w${w}.txt`, 'utf8'), w, 'ja').lessons)
+const lessons = weekFiles(readdirSync('src/content')).flatMap(w => parseWeek(readFileSync(`src/content/w${w}.txt`, 'utf8'), w).lessons)
+const china = weekFiles(readdirSync('src/content/zh')).flatMap(w => parseWeek(readFileSync(`src/content/zh/w${w}.txt`, 'utf8'), w, 'zh').lessons)
+const japan = weekFiles(readdirSync('src/content/ja')).flatMap(w => parseWeek(readFileSync(`src/content/ja/w${w}.txt`, 'utf8'), w, 'ja').lessons)
 /** 병음이나 후리가나를 뺀 글자만 읽는다 */
 const plain = loc => loc.evaluate(e => { const c = e.cloneNode(true); c.querySelectorAll('rt').forEach(x => x.remove()); return c.textContent })
 
@@ -289,6 +289,42 @@ const scenarios = {
     await page.goto(base + '#/'); await page.waitForTimeout(60); assert.ok(await page.evaluate(() => document.querySelector('.switch').lastElementChild.getBoundingClientRect().right <= document.querySelector('.switch').getBoundingClientRect().right + 1)); await shot(page, 'ja-200')
     await page.goto(base + '#/settings'); await click(page, '후리가나'); await page.goto(base + '#/learn/j1d3'); await click(page, '소리 없이 대본으로 보기'); await page.waitForTimeout(60); await page.reload(); await click(page, '소리 없이 대본으로 보기'); await page.locator('rt').first().waitFor(); await shot(page, 'ja-script-dark'); await page.emulateMedia({ colorScheme: 'light' }); await shot(page, 'ja-script')
     const small = await page.evaluate(() => [...document.querySelectorAll('button')].filter(b => b.offsetHeight < 48).map(b => b.textContent)); assert.deepEqual(small, [])
+    await ctx.close()
+  },
+  async 레벨과정() {
+    const { page, ctx } = await open({ viewport: { width: 320, height: 640 } })
+    // 처음 온 사람이 초급을 고르면 오늘 화면이 초급 수업으로 바뀐다
+    await click(page, '초급·중급·고급에서 고르기'); await page.getByRole('heading', { name: '52주 과정' }).waitFor(); await fits(page, '과정 고르기')
+    await click(page, '초급', true); await page.getByRole('heading', { name: '초급 과정' }).waitFor(); await fits(page, '초급 과정'); await shot(page, 'level-course')
+    assert.equal(await page.locator('.week').count(), 2)
+    const low = lessons.filter(l => l.week === 101 || l.week === 102)
+    await page.goto(base + '#/'); await page.getByRole('heading', { name: low[0].title }).waitFor(); await page.getByText('초급 1단계 1일').waitFor(); await shot(page, 'level-today')
+    await click(page, '수업 시작하기'); await finishLesson(page, low[0], { snap: 'level' })
+    await click(page, '다음 수업 하기'); await page.getByText('초급 1단계 2일').waitFor()
+    // 52주로 돌아가면 52주의 첫 수업이 나오고, 초급의 진도는 남는다
+    await page.goto(base + '#/course'); await click(page, '52주', true); await page.goto(base + '#/'); await page.getByRole('heading', { name: lessons[0].title }).waitFor()
+    let d = await stored(page); assert.ok(d.lessons.w101d1.done); assert.equal(d.settings.tracks, undefined)
+    // 레벨을 다 마치면 다음 레벨로 넘어간다
+    await page.goto(base + '#/course'); await click(page, '초급', true)
+    await page.evaluate(ids => { const d = JSON.parse(localStorage.getItem('haru-doc')); for (const id of ids) d.lessons[id] = { step: 0, done: '2026-12-24', at: 1 }; localStorage.setItem('haru-doc', JSON.stringify(d)) }, low.map(l => l.id))
+    await page.goto(base + '#/'); await page.reload(); await page.getByRole('heading', { name: '초급 과정을 모두 마쳤어요' }).waitFor(); await fits(page, '초급 완료'); await shot(page, 'level-done')
+    await click(page, '중급 과정으로 넘어가기'); await page.getByText('중급 1단계 1일').waitFor()
+    await page.goto(base + '#/settings'); await click(page, '중급 과정 음원 받기'); await page.getByText('중급 과정을 받았습니다').waitFor({ timeout: 30000 })
+    // 언어마다 고른 과정이 따로 남고, 고급 수업도 끝까지 된다
+    await page.goto(base + '#/'); await click(page, '하루 중국어'); await page.getByRole('heading', { name: '바로 쓰는 중국어' }).waitFor()
+    for (const id of ['z101d1', 'z103d4', 'z106d6', 'z106d7']) { await page.goto(base + '#/learn/' + id); await finishLesson(page, china.find(l => l.id === id), { snap: id }) }
+    await page.goto(base + '#/learn/j101d1'); await page.waitForFunction(() => document.title === '하루 일본어')
+    for (const id of ['j101d1', 'j104d4', 'j105d2', 'j106d7']) { await page.goto(base + '#/learn/' + id); await finishLesson(page, japan.find(l => l.id === id), { snap: id }) }
+    await page.goto(base + '#/course'); await click(page, '고급', true); await page.reload(); await page.getByRole('heading', { name: '고급 과정' }).waitFor()
+    d = await stored(page); assert.deepEqual(d.settings.tracks, { en: 'mid', ja: 'high' })
+    // 수준 찾기 결과에서 레벨 과정을 고를 수 있다
+    await page.goto(base + '#/placement'); await click(page, '시작하기'); for (let i = 0; i < 2; i++) { await click(page, '모르겠어요'); await page.waitForTimeout(50) }
+    await fits(page, '진단 결과'); await shot(page, 'level-placement'); await click(page, '짧은 초급 과정으로 시작'); await page.getByText('초급 1단계 2일').waitFor()
+    for (const width of [375, 768, 860, 1920]) { await page.setViewportSize({ width, height: 800 }); for (const p of ['', 'course']) { await page.goto(base + '#/' + p); await page.waitForTimeout(60); await fits(page, `레벨 ${p} ${width}`) } }
+    await shot(page, 'level-pc')
+    await page.setViewportSize({ width: 375, height: 740 }); await page.addStyleTag({ content: 'html{font-size:200%}' })
+    for (const p of ['', 'course']) { await page.goto(base + '#/' + p); await page.waitForTimeout(60); await fits(page, `레벨 ${p} 글자 200%`); await shot(page, 'level-200' + p) }
+    assert.ok(await page.evaluate(() => { const s = document.querySelector('.pick .segment'), r = s.getBoundingClientRect(); return [...s.children].every(b => { const x = b.getBoundingClientRect(); return x.left >= r.left - 1 && x.right <= r.right + 1 && b.scrollWidth <= b.clientWidth + 1 }) }), '과정 고르기 버튼이 넘침')
     await ctx.close()
   },
   async 이전버전과진단과화면() {

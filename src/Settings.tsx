@@ -1,16 +1,16 @@
 import { useRef, useState } from 'react'
 import { fetchClip } from './audio'
-import { clipsOf } from './course'
+import { clipsOf, tracks } from './course'
 import { today, type Yomi } from './doc'
 import { lang } from './lang'
 import { lessons } from './lessons'
 import { nextLesson } from './steps'
-import { absorb, getDoc, readDoc, resetAll, setSettings, useDoc } from './store'
+import { absorb, getDoc, readDoc, resetAll, setSettings, trackLessons, trackNow, useDoc } from './store'
 import { sendReset, setPassword, signIn, signOut, signUp, sync, useSync } from './sync'
 import { go } from './Session'
 
 export function Settings() {
-  const { settings } = useDoc()
+  const doc = useDoc(), { settings } = doc, track = trackNow(doc), level = track === 'year' ? '' : tracks.find(([t]) => t === track)![1] + ' 과정'
   const [note, setNote] = useState(''), [down, setDown] = useState(''), file = useRef<HTMLInputElement>(null)
   function save() {
     const url = URL.createObjectURL(new Blob([JSON.stringify(getDoc(), null, 2)], { type: 'application/json' }))
@@ -27,14 +27,14 @@ export function Settings() {
     } catch { setNote('이 앱에서 내보낸 기록 파일이 아닙니다.') }
   }
   async function download(near: boolean) {
-    const from = Math.max(0, lessons.indexOf(nextLesson(getDoc(), lessons)!)), part = near ? lessons.slice(from, from + 28) : lessons
+    const mine = trackLessons(track), from = level ? 0 : Math.max(0, mine.indexOf(nextLesson(getDoc(), mine)!)), part = near ? mine.slice(from, from + 28) : lessons
     const all = new Map(part.flatMap(clipsOf).map(c => [c.join('|'), c]))
     let n = 0, bad = 0
     const list = [...all.values()]
     await Promise.all(Array.from({ length: 6 }, async () => {
       for (let c = list.pop(); c; c = list.pop()) { await fetchClip(...c).catch(() => { bad++ }); setDown(`${Math.round(100 * ++n / all.size)}%`) }
     }))
-    setDown(bad ? `${bad}개를 받지 못했습니다. 연결을 확인하고 다시 눌러 주세요.` : near ? '다음 4주치를 받았습니다. 인터넷 없이도 학습할 수 있어요.' : '모두 받았습니다. 인터넷 없이도 학습할 수 있어요.')
+    setDown(bad ? `${bad}개를 받지 못했습니다. 연결을 확인하고 다시 눌러 주세요.` : near ? `${level ? level + '을' : '다음 4주치를'} 받았습니다. 인터넷 없이도 학습할 수 있어요.` : '모두 받았습니다. 인터넷 없이도 학습할 수 있어요.')
   }
   return <>
     <h1>설정</h1>
@@ -47,7 +47,7 @@ export function Settings() {
       {lang === 'ja' && <Pick label="읽기 표시" value={settings.yomi} options={[[undefined, '후리가나'], ['romaji', '로마자'], ['none', '숨기기']] as [Yomi | undefined, string][]} onChange={yomi => setSettings({ yomi })} />}
       <button type="button" onClick={() => go('/placement')}>시작 위치 다시 찾기</button></section>
     <section><h2>기록과 저장</h2>
-      <div className="row"><button type="button" onClick={() => download(true)}>다음 4주 음원 받기</button><button type="button" onClick={() => download(false)}>전체 받기 (약 {{ en: 70, zh: 83, ja: 85 }[lang]}MB)</button></div>
+      <div className="row"><button type="button" onClick={() => download(true)}>{level || '다음 4주'} 음원 받기</button><button type="button" onClick={() => download(false)}>전체 받기 (약 {{ en: 76, zh: 97, ja: 94 }[lang]}MB)</button></div>
       <p className="hint" role="status">{down || '미리 받아 두면 인터넷 없이도 듣고 데이터를 아낄 수 있어요. 한 번 들은 소리는 저절로 저장됩니다.'}</p>
       <div className="row"><button type="button" onClick={save}>기록 내보내기</button><button type="button" onClick={() => file.current?.click()}>기록 불러오기</button>
         <input ref={file} type="file" accept="application/json,.json" hidden onChange={e => { void restore(e.target.files?.[0]); e.target.value = '' }} /></div>
@@ -57,7 +57,7 @@ export function Settings() {
     {lang === 'ja' && <p className="hint">일본어 음성: VOICEVOX Nemo</p>}
   </>
 }
-function Pick<T>({ label, value, options, onChange }: { label: string; value: T; options: [T, string][]; onChange: (v: T) => void }) {
+export function Pick<T>({ label, value, options, onChange }: { label: string; value: T; options: [T, string][]; onChange: (v: T) => void }) {
   return <div className="pick"><span>{label}</span><div className="segment" role="group" aria-label={label}>{options.map(([v, t]) => <button type="button" key={t} aria-pressed={v === value} onClick={() => onChange(v)}>{t}</button>)}</div></div>
 }
 

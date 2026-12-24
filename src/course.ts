@@ -18,6 +18,11 @@ export type Week = { week: number; title: string; unit: string; about: string; l
 
 /** 수업 번호 앞 글자. 과정끼리 기록이 한 문서에서 섞이지 않게 한다. */
 export const prefix: Record<Lang, string> = { en: 'w', zh: 'z', ja: 'j' }
+/** 52주 과정(year)과 레벨 과정. 레벨 수업은 w101.txt~w106.txt에 두 단계씩 들어 있다. */
+export type Track = 'year' | 'low' | 'mid' | 'high'
+export const tracks: [Track, string][] = [['year', '52주'], ['low', '초급'], ['mid', '중급'], ['high', '고급']]
+export const trackOf = (week: number): Track => week < 101 ? 'year' : tracks[1 + Math.floor((week - 101) / 2)][0]
+export const weekName = (week: number) => week < 101 ? `${week}주` : `${tracks[1 + Math.floor((week - 101) / 2)][1]} ${(week - 101) % 2 + 1}단계`
 /** 단어 조각에 보일 글자. 양 끝의 부호를 떼고, 짝이 맞는 낫표는 남긴다. */
 export const tileOf = (w: string) => {
   const t = w.replace(/^[.,!?，。？！：“”、]+|[.,!?，。？！：“”、]+$/g, '')
@@ -67,6 +72,9 @@ export function parseWeek(source: string, week: number, lang: Lang = 'en'): Week
   }
   return out
 }
+
+/** 폴더의 수업 파일 번호를 작은 것부터. 읽기 파일의 줄 순서가 이 순서를 따른다. */
+export const weekFiles = (names: string[]) => names.flatMap(n => /^w(\d+)\.txt$/.exec(n)?.[1] ?? []).map(Number).sort((a, b) => a - b)
 
 export const voiceOf = (who: 'A' | 'B'): Voice => who === 'A' ? 'f' : 'm'
 const spoken = (sample: string) => sample.replace(/\s\/\s/g, ' ')

@@ -4,6 +4,9 @@ import { check, missing } from '../src/grade'
 import { missing as missingJa } from '../src/grade-ja'
 import { missing as missingZh } from '../src/grade-zh'
 import { romaji } from '../src/kana'
+import en from '../src/content/en'
+import ja from '../src/content/ja/index'
+import type { Track } from '../src/course'
 import zh from '../src/content/zh/index'
 import { build, lessons } from '../src/lessons'
 import { nextLesson } from '../src/steps'
@@ -65,8 +68,23 @@ test('두 과정의 학습 시간과 시작 위치는 따로 센다', () => {
   d = bump(d, tallyKey('pc', 'ja'), t => { t.s = 30 }, '2026-12-24')
   expect([dayTotal(d, '2026-12-24').s, dayTotal(d, '2026-12-24', 'zh').s, dayTotal(d, '2026-12-24', 'ja').s]).toEqual([60, 90, 30])
   const china = build(zh, 'zh').lessons
-  d.settings.start = 'w3d1'; d.settings.startZh = 'z5d1'; d = toDoc(JSON.parse(JSON.stringify(d)))!
-  expect([nextLesson(d, lessons)!.id, nextLesson(d, china)!.id]).toEqual(['w3d1', 'z5d1'])
+  const japan = build(ja, 'ja').lessons
+  d.settings.start = 'w3d1'; d.settings.startZh = 'z5d1'; d.settings.startJa = 'j4d1'; d = toDoc(JSON.parse(JSON.stringify(d)))!
+  expect([nextLesson(d, lessons)!.id, nextLesson(d, china)!.id, nextLesson(d, japan)!.id]).toEqual(['w3d1', 'z5d1', 'j4d1'])
+})
+test('레벨 과정은 52주 과정과 진도를 따로 센다', () => {
+  const c = build(en, 'en'), of = (t: Track) => c.inTrack(t).flatMap(w => w.lessons), year = of('year')
+  const d = emptyDoc()
+  d.settings.start = 'w3d1'; d.lessons.w3d1 = { step: 2, at: 9 }; d.lessons.w101d1 = { step: 0, done: '2026-12-24', at: 5 }
+  expect([nextLesson(d, year)!.id, nextLesson(d, of('low'))!.id, nextLesson(d, of('mid'))!.id, nextLesson(d, of('high'))!.id]).toEqual(['w3d1', 'w101d2', 'w103d1', 'w105d1'])
+  for (const l of of('low')) d.lessons[l.id] = { step: 0, done: '2026-12-24', at: 5 }
+  expect(nextLesson(d, of('low'))).toBeUndefined(); expect(nextLesson(d, year)!.id).toBe('w3d1')
+})
+test('고른 과정은 저장되고 모르는 값은 버린다', () => {
+  const d = emptyDoc(); d.settings.tracks = { zh: 'mid' }
+  expect(toDoc(JSON.parse(JSON.stringify(d)))).toEqual(d)
+  expect(toDoc({ v: 2, settings: { tracks: { en: 'expert', ko: 'low', ja: 'high' } } })!.settings.tracks).toEqual({ ja: 'high' })
+  expect(toDoc({ v: 2, settings: { tracks: { en: 'year' } } })!.settings).not.toHaveProperty('tracks')
 })
 describe('복습 일정', () => {
   test('첫 학습은 내일, 이후 3·7·14·30·60·60일', () => {

@@ -1,7 +1,8 @@
 import { useSyncExternalStore } from 'react'
 import { bump, dayTotal, emptyDoc, merge, stable, tallyKey, toDoc, type Doc, type Tally } from './doc'
+import type { Track } from './course'
 import { lang, switchTo } from './lang'
-import { lessons, phraseById } from './lessons'
+import { inTrack, lessons, phraseById } from './lessons'
 
 const legacyIds = {
   lessons: lessons.map(l => l.id),
@@ -104,6 +105,14 @@ export const tally = (change: (t: Tally) => void) => update(d => bump(d, tallyKe
 /** 지금 과정의 하루 누계 */
 export const totalOf = (d: Doc, date: string) => dayTotal(d, date, lang)
 export const setSettings = (s: Partial<Doc['settings']>) => update(d => ({ ...d, settings: { ...d.settings, ...s, at: Date.now() } }))
+/** 지금 언어에서 고른 과정. 고르지 않았으면 52주 과정 */
+export const trackNow = (d: Doc): Track => d.settings.tracks?.[lang] ?? 'year'
+export function setTrack(t: Track) {
+  const { [lang]: _, ...rest } = getDoc().settings.tracks ?? {}
+  const tracks = t === 'year' ? rest : { ...rest, [lang]: t }
+  setSettings({ tracks: Object.keys(tracks).length ? tracks : undefined })
+}
+export const trackLessons = (t: Track) => inTrack(t).flatMap(w => w.lessons)
 /** 서버나 파일에서 온 기록을 합친다 */
 export function absorb(other: Doc) {
   const next = merge(doc, other)
@@ -112,7 +121,7 @@ export function absorb(other: Doc) {
 /** 이 기기에서만 지운다(로그아웃·계정 전환). 서버 기록에는 영향이 없다. */
 export const clearLocal = () => { doc = emptyDoc(); persist(); channel?.postMessage('cleared'); emit() }
 /** 모든 기기에서 지운다. 새 epoch가 이전 기록을 이긴다. */
-export const resetAll = () => update(d => ({ ...emptyDoc(Date.now()), settings: { ...d.settings, start: '', startZh: undefined, at: Date.now() } }))
+export const resetAll = () => update(d => ({ ...emptyDoc(Date.now()), settings: { ...d.settings, start: '', startZh: undefined, startJa: undefined, tracks: undefined, at: Date.now() } }))
 
 const subscribe = (f: () => void) => { listeners.add(f); return () => { listeners.delete(f) } }
 export const useDoc = () => useSyncExternalStore(subscribe, getDoc)

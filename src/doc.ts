@@ -1,4 +1,4 @@
-import type { Lang } from './course'
+import type { Lang, Track } from './course'
 
 // 학습 기록 문서. 세 과정의 기록을 함께 담고, 수업 번호 앞 글자(w·z·j)로 구분한다. 기기마다 따로 학습해도 merge 한 번으로 손실 없이 합쳐지도록 설계했다.
 export type Card = { due: string; streak: number; miss: boolean; at: number }
@@ -6,7 +6,7 @@ export type Skill = 'L' | 'R' | 'S' | 'W'
 /** 기기별 하루 누계. 값이 늘기만 하므로 병합할 때 큰 값을 택하면 된다. */
 export type Tally = { s: number; done: number; rev: number } & Record<Skill, [ok: number, total: number]>
 export type LessonState = { step: number; done?: string; at: number }
-export type Settings = { goal: 10 | 20 | 30; input: Input; slow: boolean; speech: boolean; start: string; startZh?: string; startJa?: string; noPinyin?: boolean; yomi?: Yomi; at: number }
+export type Settings = { goal: 10 | 20 | 30; input: Input; slow: boolean; speech: boolean; start: string; startZh?: string; startJa?: string; noPinyin?: boolean; yomi?: Yomi; tracks?: Partial<Record<Lang, Track>>; at: number }
 /** 일본어 읽기 표시. 정하지 않으면 후리가나 */
 export type Yomi = 'romaji' | 'none'
 export type Input = 'type' | 'speak' | 'think'
@@ -132,6 +132,8 @@ export function toDoc(raw: unknown, legacyIds?: { lessons: string[]; phrase: (en
     slow: s.slow === true, speech: s.speech === true, start: typeof s.start === 'string' ? s.start.slice(0, 12) : '', at: num(s.at),
     ...(typeof s.startZh === 'string' && s.startZh ? { startZh: s.startZh.slice(0, 12) } : {}), ...(typeof s.startJa === 'string' && s.startJa ? { startJa: s.startJa.slice(0, 12) } : {}), ...(s.yomi === 'romaji' || s.yomi === 'none' ? { yomi: s.yomi } : {}), ...(s.noPinyin === true ? { noPinyin: true } : {})
   }
+  const chosen = Object.entries(obj(s.tracks)).filter(([l, t]) => ['en', 'zh', 'ja'].includes(l) && ['low', 'mid', 'high'].includes(t as string))
+  if (chosen.length) out.settings.tracks = Object.fromEntries(chosen)
   for (const [id, v] of Object.entries(obj(r.lessons))) {
     const l = obj(v)
     out.lessons[id] = { step: num(l.step, 99), at: num(l.at), ...(isDate(l.done) ? { done: l.done } : {}) }

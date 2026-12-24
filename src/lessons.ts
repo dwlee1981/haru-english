@@ -1,15 +1,20 @@
-import { parseWeek, textsOf, type Lang, type Lesson, type Phrase } from './course'
+import { parseWeek, textsOf, trackOf, type Lang, type Lesson, type Phrase, type Track } from './course'
 import { lang } from './lang'
 
 type Source = { files: Record<string, string>; outline?: string[][]; pinyin: string }
 export function build({ files, outline, pinyin }: Source, lang: Lang) {
-  const weeks = Object.entries(files)
+  const all = Object.entries(files)
     .map(([path, text]) => { const week = Number(/w(\d+)\.txt$/.exec(path)![1]); return parseWeek(text, week, lang) })
     .sort((a, b) => a.week - b.week)
-  const lessons: Lesson[] = weeks.flatMap(w => w.lessons)
+  const lessons: Lesson[] = all.flatMap(w => w.lessons), weeks = all.filter(w => trackOf(w.week) === 'year')
   const lines = pinyin.trim().split(/\r?\n/)
   return {
-    weeks, lessons,
+    /** 52주 과정의 주 */
+    weeks,
+    /** 52주 과정과 레벨 과정의 모든 수업 */
+    lessons,
+    weekOf: new Map(all.map(w => [w.week, w])),
+    inTrack: (t: Track) => all.filter(w => trackOf(w.week) === t),
     lessonById: new Map(lessons.map(l => [l.id, l])),
     phraseById: new Map<string, Phrase>(lessons.flatMap(l => l.phrases.map(p => [p.id, p] as const))),
     plan: outline ? outline.map((r, i) => ({ week: i + 1, unit: r[1], goal: r[2], output: r[4] })) : weeks.map(w => ({ week: w.week, unit: w.unit, goal: w.title, output: w.about })),
@@ -19,4 +24,4 @@ export function build({ files, outline, pinyin }: Source, lang: Lang) {
 }
 // 배우는 과정의 본문만 내려받는다
 const source: Source = lang === 'zh' ? (await import('./content/zh/index')).default : lang === 'ja' ? (await import('./content/ja/index')).default : (await import('./content/en')).default
-export const { weeks, lessons, lessonById, phraseById, plan, pinyin } = build(source, lang)
+export const { weeks, weekOf, inTrack, lessons, lessonById, phraseById, plan, pinyin } = build(source, lang)
