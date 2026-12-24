@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { play, stop } from './audio'
-import type { Quiz, Voice } from './course'
+import { hanOf, type Quiz, type Voice } from './course'
+import { course, lang } from './lang'
+import { pinyin } from './lessons'
 import { useDoc } from './store'
 
 const paths = {
@@ -19,6 +21,26 @@ export const Face = ({ who, talk = false, on = false }: { who: 'A' | 'B'; talk?:
   <circle className="ink" cx={who === 'A' ? 40 : 32} cy="47" r="5" /><circle className="ink" cx={who === 'A' ? 68 : 60} cy="47" r="5" />
   {talk ? <ellipse className="ink" cx={who === 'A' ? 54 : 46} cy="68" rx="9" ry="10" /> : <path className="smile" d={who === 'A' ? 'M42 64q12 12 24 0' : 'M34 64q12 12 24 0'} />}
 </svg>
+
+/** 배우는 언어의 문장. 중국어는 글자마다 병음을 얹고, 문장부호는 앞 글자와 떨어지지 않게 묶는다. from~to로 일부만 보일 수 있다. */
+export function Say({ text, from = 0, to = text.length }: { text: string; from?: number; to?: number }) {
+  const py = pinyin.get(text)
+  if (!py) return <>{text.slice(from, to)}</>
+  const out: { c: string; tail: string; py?: string }[] = []
+  let k = 0;
+  [...text].forEach((c, i) => {
+    const sound = hanOf(c).length ? py[k++] : undefined
+    if (i < from || i >= to) return
+    const last = out.at(-1)
+    if (last && /[。？！，、：；”’）…]/.test(c)) last.tail += c
+    else if (!sound && last && !last.py && !last.tail) last.c += c
+    else out.push({ c, tail: '', py: sound })
+  })
+  return <>{out.map((x, i) => x.py ? <span key={i} className="han"><ruby>{x.c}<rt aria-hidden="true">{x.py}</rt></ruby>{x.tail}</span> : <span key={i}>{x.c + x.tail}</span>)}</>
+}
+/** 한국어 설명 속의 한자를 중국어 글꼴로 보인다 */
+export const Note = ({ text }: { text: string }) => lang === 'en' ? <>{text}</>
+  : <>{text.split(/([\u4e00-\u9fff]+)/).map((s, i) => i % 2 ? <span key={i} lang="zh-CN">{s}</span> : s)}</>
 
 export function Sound({ voice, text, label = '듣기', auto = false, big = false }: { voice: Voice; text: string; label?: string; auto?: boolean; big?: boolean }) {
   const { settings } = useDoc()
@@ -51,13 +73,13 @@ export function Choice({ quiz, onPick, onNext, nextLabel = '계속', lang }: { q
   }, [quiz])
   const [picked, setPicked] = useState<number | null>(null)
   return <div className="quiz">
-    <p className="ask">{quiz.q}</p>
+    <p className="ask"><Note text={quiz.q} /></p>
     <div className="options">{order.map(i => {
       const state = picked === null ? '' : i === 0 ? 'right' : i === picked ? 'wrong' : 'dim'
       return <button key={i} type="button" lang={lang} className={'option ' + state} aria-disabled={picked !== null} onClick={() => {
         if (picked !== null) return
         setPicked(i); onPick(i === 0)
-      }}>{quiz.options[i]}{state === 'right' && <b> 정답</b>}{state === 'wrong' && <b> 내 선택</b>}</button>
+      }}>{lang ? <Say text={quiz.options[i]} /> : <Note text={quiz.options[i]} />}{state === 'right' && <b> 정답</b>}{state === 'wrong' && <b> 내 선택</b>}</button>
     })}</div>
     {picked !== null && <p role="status" className={picked === 0 ? 'good' : 'bad'}>{picked === 0 ? '맞았어요.' : '아쉬워요. 정답을 확인하세요.'}</p>}
     {picked !== null && onNext && <Next onClick={onNext}>{nextLabel}</Next>}

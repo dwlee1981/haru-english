@@ -1,12 +1,14 @@
 import { useSyncExternalStore } from 'react'
-import { bump, emptyDoc, merge, stable, toDoc, type Doc, type Tally } from './doc'
+import { bump, dayTotal, emptyDoc, merge, stable, tallyKey, toDoc, type Doc, type Tally } from './doc'
+import { lang, switchTo } from './lang'
 import { lessons, phraseById } from './lessons'
 
 const legacyIds = {
   lessons: lessons.map(l => l.id),
   phrase: (en: string) => [...phraseById.values()].find(p => p.en.toLowerCase() === en.toLowerCase())?.id
 }
-export const readDoc = (raw: unknown) => toDoc(raw, legacyIds)
+// 아주 예전 기록은 영어 문장으로 저장되어 있어 영어 과정에서만 옮길 수 있다
+export const readDoc = (raw: unknown) => toDoc(raw, lang === 'en' ? legacyIds : undefined)
 
 export const device = (() => {
   try {
@@ -70,8 +72,9 @@ export async function load() {
     else if (!fast) {
       // 같은 주소에서 쓰던 이전 버전의 기록이 있으면 이어받는다
       const old = await open('english-practice', 'learning')
-      const before = readDoc(await get(old, 'learning', 'progress'))
+      const raw = await get(old, 'learning', 'progress'), before = readDoc(raw)
       old.close()
+      if (raw && !before) switchTo('en')
       if (before) { doc = before; persist() }
     }
   } catch {
@@ -97,7 +100,9 @@ export function update(fn: (d: Doc) => Doc) {
   commit(next)
   changed.forEach(f => f())
 }
-export const tally = (change: (t: Tally) => void) => update(d => bump(d, device, change))
+export const tally = (change: (t: Tally) => void) => update(d => bump(d, tallyKey(device, lang), change))
+/** 지금 과정의 하루 누계 */
+export const totalOf = (d: Doc, date: string) => dayTotal(d, date, lang)
 export const setSettings = (s: Partial<Doc['settings']>) => update(d => ({ ...d, settings: { ...d.settings, ...s, at: Date.now() } }))
 /** 서버나 파일에서 온 기록을 합친다 */
 export function absorb(other: Doc) {
@@ -107,7 +112,7 @@ export function absorb(other: Doc) {
 /** 이 기기에서만 지운다(로그아웃·계정 전환). 서버 기록에는 영향이 없다. */
 export const clearLocal = () => { doc = emptyDoc(); persist(); channel?.postMessage('cleared'); emit() }
 /** 모든 기기에서 지운다. 새 epoch가 이전 기록을 이긴다. */
-export const resetAll = () => update(d => ({ ...emptyDoc(Date.now()), settings: { ...d.settings, start: '', at: Date.now() } }))
+export const resetAll = () => update(d => ({ ...emptyDoc(Date.now()), settings: { ...d.settings, start: '', startZh: undefined, at: Date.now() } }))
 
 const subscribe = (f: () => void) => { listeners.add(f); return () => { listeners.delete(f) } }
 export const useDoc = () => useSyncExternalStore(subscribe, getDoc)

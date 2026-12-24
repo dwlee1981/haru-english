@@ -1,7 +1,9 @@
 import { describe, expect, test } from 'vitest'
-import { addDays, bump, dayTotal, dueCards, emptyDoc, learn, merge, review, stable, toDoc, today, type Doc } from '../src/doc'
+import { addDays, bump, dayTotal, dueCards, emptyDoc, learn, merge, review, stable, tallyKey, toDoc, today, type Doc } from '../src/doc'
 import { check, missing } from '../src/grade'
-import { lessons } from '../src/lessons'
+import { missing as missingZh } from '../src/grade-zh'
+import zh from '../src/content/zh/index'
+import { build, lessons } from '../src/lessons'
 import { nextLesson } from '../src/steps'
 
 const T = Date.parse('2026-12-24T03:00:00Z') // 한국 시간 24일 정오
@@ -15,6 +17,27 @@ describe('채점', () => {
     expect(check('Hello', ['Can I get a latte?'])).toBe('wrong'); expect(check('  ', ['Yes'])).toBe('wrong')
   })
   test('빠진 단어 표시', () => expect(missing('Can I get latte', 'Can I get a latte?').filter(x => x.miss).map(x => x.text)).toEqual(['a']))
+})
+describe('중국어 채점', () => {
+  const py = new Map([['我要一杯拿铁', 'wǒ yào yì bēi ná tiě'.split(' ')], ['我去旅行。', 'wǒ qù lǚ xíng'.split(' ')]])
+  const grade = (a: string, b: string, spoken = false) => check(a, [b], spoken, 'zh', py)
+  test.each([
+    ['我要一杯拿铁。', '我要一杯拿铁'], ['请给我菜单', '给我菜单。'], ['你要点什么', '您要点什么？'], ['车站在哪里？', '车站在哪儿？'], ['三点30分', '三点三十分'], ['一共45元', '一共四十五块。'],
+    ['11点见', '十一点见。'], ['两个人', '2个人'], ['三百五十块', '三百五块'], ['wo yao yi bei na tie', '我要一杯拿铁'], ['Wǒ yào yìbēi nátiě', '我要一杯拿铁'], ['wo qu lvxing', '我去旅行。'], ['减少了8%', '减少了百分之八']
+  ])('%s = %s', (a, b) => expect(grade(a, b)).toBe('right'))
+  test('다른 뜻은 정답이 아니다', () => {
+    expect(grade('我要一杯美式', '我要一杯拿铁')).toBe('close'); expect(grade('你好', '我要一杯拿铁')).toBe('wrong')
+    expect(grade('wo yao yi bei cha', '我要一杯拿铁')).not.toBe('right'); expect(grade('。', '我要一杯拿铁')).toBe('wrong'); expect(grade('十二点', '十点')).not.toBe('right')
+  })
+  test('빠진 글자 표시', () => expect(missingZh('我要一杯茶', '我要一杯拿铁。')).toEqual([{ text: '我要一杯', miss: false }, { text: '拿铁', miss: true }, { text: '。', miss: false }]))
+})
+test('두 과정의 학습 시간과 시작 위치는 따로 센다', () => {
+  let d = bump(emptyDoc(), tallyKey('pc', 'en'), t => { t.s = 60 }, '2026-12-24')
+  d = bump(d, tallyKey('pc', 'zh'), t => { t.s = 90 }, '2026-12-24')
+  expect([dayTotal(d, '2026-12-24').s, dayTotal(d, '2026-12-24', 'zh').s]).toEqual([60, 90])
+  const china = build(zh, 'zh').lessons
+  d.settings.start = 'w3d1'; d.settings.startZh = 'z5d1'; d = toDoc(JSON.parse(JSON.stringify(d)))!
+  expect([nextLesson(d, lessons)!.id, nextLesson(d, china)!.id]).toEqual(['w3d1', 'z5d1'])
 })
 describe('복습 일정', () => {
   test('첫 학습은 내일, 이후 3·7·14·30·60·60일', () => {

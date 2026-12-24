@@ -1,12 +1,16 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { canListen, listen, play, stop } from './audio'
 import { missionClip, voiceOf, type Lesson, type Line, type Phrase } from './course'
 import type { Input, Result } from './doc'
+import { course, lang } from './lang'
 import { check, missing, words, type Verdict } from './grade'
 import { setSettings, tally, useDoc } from './store'
-import { Choice, Face, Icon, Next, Sound } from './ui'
+import { Choice, Face, Icon, Next, Note, Say, Sound } from './ui'
 
 const score = (skill: 'L' | 'R' | 'S' | 'W', ok: boolean) => tally(t => { t[skill][1]++; if (ok) t[skill][0]++ })
+
+/** 표현 끝의 문장부호를 뺀다 */
+const bare = (s: string) => s.replace(/[.!?。？！]$/, '')
 
 /** 대화를 첫 줄부터 이어서 재생한다 */
 export function useTalk(lesson: Lesson) {
@@ -62,13 +66,13 @@ function Script({ lesson, at, ko }: { lesson: Lesson; at: number; ko: boolean })
   return <ol className="talk">{lesson.lines.map((l, i) => <Bubble key={i} line={l} on={i === at} ko={ko} phrases={lesson.phrases} />)}</ol>
 }
 function Bubble({ line, on, ko, phrases }: { line: Line; on?: boolean; ko: boolean; phrases: Phrase[] }) {
-  const key = phrases.map(p => p.en.replace(/[.!?]$/, '')).find(e => line.en.toLowerCase().includes(e.toLowerCase()))
+  const key = phrases.map(p => bare(p.en)).find(e => line.en.toLowerCase().includes(e.toLowerCase()))
   const from = key ? line.en.toLowerCase().indexOf(key.toLowerCase()) : -1
   return <li className={line.who === 'A' ? 'them' : 'me'} data-on={on || undefined}>
     <Face who={line.who} talk={on} />
     <button type="button" onClick={() => play(voiceOf(line.who), line.en)} aria-label={'문장 듣기: ' + line.en}>
-      <span lang="en">{key ? <>{line.en.slice(0, from)}<mark>{line.en.slice(from, from + key.length)}</mark>{line.en.slice(from + key.length)}</> : line.en}</span>
-      {ko && <small>{line.ko}</small>}
+      <span lang={course.html}>{key ? <><Say text={line.en} to={from} /><mark><Say text={line.en} from={from} to={from + key.length} /></mark><Say text={line.en} from={from + key.length} /></> : <Say text={line.en} />}</span>
+      {ko && <small><Note text={line.ko} /></small>}
     </button>
   </li>
 }
@@ -79,11 +83,11 @@ export function Learn({ phrase, onDone }: { phrase: Phrase; onDone: () => void }
   if (!build) return <>
     <h2>새 표현</h2>
     <div className="card speech">
-      <p className="phrase" lang="en">{phrase.en}</p>
+      <p className="phrase" lang={course.html}><Say text={phrase.en} /></p>
       <p className="meaning">{phrase.ko}</p>
       <Sound big auto voice="m" text={phrase.en} />
     </div>
-    <div className="tip"><Face who="B" talk /><p>{phrase.note}</p></div>
+    <div className="tip"><Face who="B" talk /><p><Note text={phrase.note} /></p></div>
     <p className="hint">소리 내어 두 번 따라 해 보세요.</p>
     <Next onClick={() => setBuild(true)}>문장 만들어 보기</Next>
   </>
@@ -91,41 +95,45 @@ export function Learn({ phrase, onDone }: { phrase: Phrase; onDone: () => void }
 }
 function Tiles({ phrase, onDone }: { phrase: Phrase; onDone: () => void }) {
   const pieces = useMemo(() => {
-    const all = phrase.en.replace(/[.,!?]/g, '').split(' ')
+    // 중국어는 글자가 아니라 단어 단위로 놓는다. at은 문장 안의 위치로, 병음을 찾는 데 쓴다.
+    let end = 0
+    const parts = phrase.words.map(w => { const at = phrase.en.indexOf(w, end); end = at + w.length; return { text: w.replace(/[.,!?，。？！：“”]/g, ''), at } }).filter(w => w.text)
+    const all = parts.map(w => w.text)
     const order = all.map((text, i) => ({ text, i }))
     for (let n = 0; n < 8; n++) {
       for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[order[i], order[j]] = [order[j], order[i]] }
       if (order.some((o, k) => o.text !== all[k])) break
     }
-    return { all, order }
+    return { all, order, parts }
   }, [phrase])
   const [used, setUsed] = useState<number[]>([]), [wrong, setWrong] = useState(false)
+  const Piece = ({ i }: { i: number }) => { const { text, at } = pieces.parts[i]; return lang === 'zh' ? <Say text={phrase.en} from={at} to={at + text.length} /> : <>{text}</> }
   const full = used.length === pieces.all.length
   const right = full && used.every((u, k) => pieces.all[u] === pieces.all[k])
   useEffect(() => { if (full) { setWrong(!right); if (right) void play('m', phrase.en) } }, [full, right])
   return <>
     <h2>단어를 순서대로 눌러 보세요</h2>
-    <p className="cue">{phrase.ko}</p>
+    <p className="cue"><Note text={phrase.ko} /></p>
     <div className={'slots ' + (right ? 'right' : wrong ? 'wrong' : '')} aria-label="만든 문장">
-      {used.map((u, k) => <button key={u} type="button" className="tile" disabled={right} aria-label={pieces.all[u] + ' 빼기'} onClick={() => { setUsed(used.filter((_, x) => x !== k)); setWrong(false) }} lang="en">{pieces.all[u]}</button>)}
+      {used.map((u, k) => <button key={u} type="button" className="tile" disabled={right} aria-label={pieces.all[u] + ' 빼기'} onClick={() => { setUsed(used.filter((_, x) => x !== k)); setWrong(false) }} lang={course.html}><Piece i={u} /></button>)}
     </div>
-    <div className="tiles">{pieces.order.map(o => <button key={o.i} type="button" className="tile" lang="en" disabled={used.includes(o.i)} onClick={() => setUsed([...used, o.i])}>{o.text}</button>)}</div>
-    {wrong && <div role="status"><p className="bad">순서가 조금 달라요. 단어를 눌러 빼고 다시 놓아 보세요.</p><p className="answer" lang="en">{phrase.en}</p></div>}
-    {right && <><p role="status" className="good">좋아요! <span lang="en">{phrase.en}</span></p><Next onClick={onDone}>계속</Next></>}
+    <div className="tiles">{pieces.order.map(o => <button key={o.i} type="button" className="tile" lang={course.html} disabled={used.includes(o.i)} onClick={() => setUsed([...used, o.i])}><Piece i={o.i} /></button>)}</div>
+    {wrong && <div role="status"><p className="bad">순서가 조금 달라요. 단어를 눌러 빼고 다시 놓아 보세요.</p><p className="answer" lang={course.html}><Say text={phrase.en} /></p></div>}
+    {right && <><p role="status" className="good">좋아요! <span lang={course.html}><Say text={phrase.en} /></span></p><Next onClick={onDone}>계속</Next></>}
   </>
 }
 
-// ── 떠올리기: 한국어 상황만 보고 영어로 답한다 ─────────────
+// ── 떠올리기: 한국어 상황만 보고 배우는 말로 답한다 ─────────────
 const modes: [Input, string][] = [['type', '쓰기'], ['speak', '말하기'], ['think', '혼자 말하기']]
 export function Recall({ phrase, swap, title, onDone }: { phrase: Phrase; swap: boolean; title: string; onDone: (r: Result) => void }) {
   const cue = swap ? phrase.swapKo : phrase.ko, target = swap ? phrase.swapEn : phrase.en
   const [hint, setHint] = useState(false)
   return <>
     <h2>{title}</h2>
-    <p className="cue">{cue}</p>
-    {hint && <p className="hint">첫머리: <b lang="en">{target.split(' ').slice(0, 2).join(' ')} …</b></p>}
+    <p className="cue"><Note text={cue} /></p>
+    {hint && <p className="hint">첫머리: <b lang={course.html}>{lang === 'zh' ? <Say text={target} to={2} /> : target.split(' ').slice(0, 2).join(' ')} …</b></p>}
     <Answer targets={swap ? [target] : [target, ...phrase.alts]} voice={swap ? 'f' : 'm'} hint={hint} onHint={() => setHint(true)}
-      note={swap ? `바탕 표현: ${phrase.en}` : phrase.note}
+      note={swap ? <>바탕 표현: <span lang={course.html}><Say text={phrase.en} /></span></> : <Note text={phrase.note} />}
       onDone={(v, input) => {
         const ok = v === 'right'
         score(input === 'type' ? 'W' : 'S', ok && !hint)
@@ -135,7 +143,7 @@ export function Recall({ phrase, swap, title, onDone }: { phrase: Phrase; swap: 
 }
 
 function Answer({ targets, voice, hint, onHint, note, onDone }: {
-  targets: string[]; voice: 'f' | 'm'; hint: boolean; onHint: () => void; note: string; onDone: (v: Verdict, input: Input) => void
+  targets: string[]; voice: 'f' | 'm'; hint: boolean; onHint: () => void; note: ReactNode; onDone: (v: Verdict, input: Input) => void
 }) {
   const { settings } = useDoc()
   const [mode, setMode] = useState<Input>(settings.input === 'speak' && !canListen ? 'think' : settings.input)
@@ -145,10 +153,10 @@ function Answer({ targets, voice, hint, onHint, note, onDone }: {
   if (verdict) {
     const self = verdict === 'self' || verdict === 'close'
     return <>
-      {text && <p className="mine"><small>내 답</small><span lang="en">{text}</span></p>}
+      {text && <p className="mine"><small>내 답</small><span lang={course.html}>{text}</span></p>}
       <div className={'card result ' + verdict}>
         <p role="status">{verdict === 'right' ? '맞았어요!' : verdict === 'wrong' ? '이렇게 말해요' : verdict === 'close' ? '거의 비슷해요. 표시한 부분을 비교해 보세요' : '예시와 비교해 보세요'}</p>
-        <p className="phrase" lang="en">{(text && verdict !== 'right' ? missing(text, target) : [{ text: target, miss: false }]).map((w, i) => <span key={i}>{w.miss ? <u>{w.text}</u> : w.text} </span>)}</p>
+        <p className="phrase" lang={course.html}>{lang === 'zh' ? <Marked target={target} answer={text && verdict !== 'right' ? text : ''} /> : (text && verdict !== 'right' ? missing(text, target) : [{ text: target, miss: false }]).map((w, i) => <span key={i}>{w.miss ? <u>{w.text}</u> : w.text} </span>)}</p>
         <Sound voice={voice} text={target} auto label="정답 듣기" />
       </div>
       <p className="note">{note}</p>
@@ -162,7 +170,7 @@ function Answer({ targets, voice, hint, onHint, note, onDone }: {
     <div className="segment" role="group" aria-label="답하는 방법">{modes.filter(([m]) => m !== 'speak' || canListen).map(([m, label]) =>
       <button key={m} type="button" aria-pressed={mode === m} onClick={() => choose(m)}>{label}</button>)}</div>
     {mode === 'type' && <form onSubmit={e => { e.preventDefault(); if (words(text).length) setVerdict(check(text, targets)) }}>
-      <input className="field" lang="en" autoFocus aria-label="영어로 쓰기" placeholder="영어로 써 보세요" value={text} onChange={e => setText(e.target.value)} autoCapitalize="sentences" autoComplete="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" />
+      <input className="field" lang={course.html} autoFocus aria-label={course.name + '로 쓰기'} placeholder={lang === 'zh' ? '한자나 병음으로 써 보세요' : '영어로 써 보세요'} value={text} onChange={e => setText(e.target.value)} autoCapitalize="sentences" autoComplete="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" />
       <div className="dock"><button className="primary" disabled={!words(text).length}>확인</button></div>
     </form>}
     {mode === 'speak' && <Speak text={text} setText={setText} onDone={() => setVerdict(check(text, targets, true))} />}
@@ -170,6 +178,16 @@ function Answer({ targets, voice, hint, onHint, note, onDone }: {
     <p className="links">{!hint && <button type="button" className="ghost" onClick={onHint}>힌트 보기</button>}
       <button type="button" className="ghost" onClick={() => setVerdict('wrong')}>모르겠어요</button></p>
   </>
+}
+
+/** 중국어 정답. 답안과 다른 글자에 밑줄을 긋는다. */
+function Marked({ target, answer }: { target: string; answer: string }) {
+  let at = 0
+  return <>{(answer ? missing(answer, target) : [{ text: target, miss: false }]).map((w, i) => {
+    const from = at; at += w.text.length
+    const part = <Say text={target} from={from} to={at} />
+    return w.miss ? <u key={i}>{part}</u> : <span key={i}>{part}</span>
+  })}</>
 }
 
 const speechErrors: Record<string, string> = {
@@ -191,7 +209,7 @@ export function Speak({ text, setText, onDone }: { text: string; setText: (t: st
       setError(''); setText(''); setOn(true)
       session.current = listen(setText, e => { setOn(false); if (e && e !== 'aborted') setError(speechErrors[e] ?? '인식하지 못했어요. 다시 시도해 주세요.') })
     }}><Icon name={on ? 'stop' : 'mic'} /></button>
-    <p role="status" lang={text ? 'en' : undefined}>{text || error || (on ? '듣고 있어요…' : '버튼을 누르고 영어로 말하세요.')}</p>
+    <p role="status" lang={text ? course.html : undefined}>{text || error || (on ? '듣고 있어요…' : `버튼을 누르고 ${course.name}로 말하세요.`)}</p>
     {onDone && text && !on && <Next onClick={onDone}>확인</Next>}
   </div>
 }
@@ -199,7 +217,7 @@ export function Speak({ text, setText, onDone }: { text: string; setText: (t: st
 // ── 역할극 ────────────────────────────────────────────────
 export function Role({ lesson, onDone }: { lesson: Lesson; onDone: () => void }) {
   const mine = useMemo(() => {
-    const has = (l: Line) => lesson.phrases.some(p => l.en.toLowerCase().includes(p.en.toLowerCase().replace(/[.!?]$/, '')))
+    const has = (l: Line) => lesson.phrases.some(p => l.en.toLowerCase().includes(bare(p.en).toLowerCase()))
     const count = (w: 'A' | 'B') => lesson.lines.filter(l => l.who === w && has(l)).length
     return count('B') >= count('A') ? 'B' : 'A'
   }, [lesson])
@@ -214,13 +232,13 @@ export function Role({ lesson, onDone }: { lesson: Lesson; onDone: () => void })
   const next = (ok: boolean) => { score('S', ok); setShown(false); setI(i + 1) }
   const end = useRef<HTMLDivElement>(null)
   useEffect(() => { void end.current?.scrollIntoView({ block: 'nearest' }) }, [i, shown])
-  if (!ready) return <><h2>역할극</h2><p className="scene">{lesson.scene}</p><p>상대가 먼저 말하면 듣고, 내 차례에는 한국어 단서를 보고 영어로 말하세요. 뜻이 통하면 예시와 달라도 괜찮아요.</p>
+  if (!ready) return <><h2>역할극</h2><p className="scene">{lesson.scene}</p><p>상대가 먼저 말하면 듣고, 내 차례에는 한국어 단서를 보고 {course.name}로 말하세요. 뜻이 통하면 예시와 달라도 괜찮아요.</p>
     <Next onClick={() => setReady(true)}>역할극 시작</Next></>
   return <>
     <h2>역할극</h2>
-    <ol className="talk">{lesson.lines.slice(0, i).map((l, k) => <li key={k} className={l.who === mine ? 'me' : 'them'}><Face who={l.who} /><span className="bubble" lang="en">{l.en}</span></li>)}
-      {line && !myTurn && <li className="them" data-on><Face who={line.who} talk /><span className="bubble" lang="en">{line.en}</span></li>}
-      {myTurn && <li className="me"><Face who={line.who} talk={shown} /><span className="bubble turn">{shown ? <span lang="en">{line.en}</span> : line.ko}</span></li>}
+    <ol className="talk">{lesson.lines.slice(0, i).map((l, k) => <li key={k} className={l.who === mine ? 'me' : 'them'}><Face who={l.who} /><span className="bubble" lang={course.html}><Say text={l.en} /></span></li>)}
+      {line && !myTurn && <li className="them" data-on><Face who={line.who} talk /><span className="bubble" lang={course.html}><Say text={line.en} /></span></li>}
+      {myTurn && <li className="me"><Face who={line.who} talk={shown} /><span className="bubble turn">{shown ? <span lang={course.html}><Say text={line.en} /></span> : <Note text={line.ko} />}</span></li>}
     </ol>
     <div ref={end} />
     {line && !myTurn && <p className="links"><button type="button" className="ghost" onClick={() => { stop(); setI(i + 1) }}>넘어가기</button></p>}
@@ -233,7 +251,7 @@ export function Role({ lesson, onDone }: { lesson: Lesson; onDone: () => void })
 // ── 읽기 ──────────────────────────────────────────────────
 export function Read({ lesson, onDone }: { lesson: Lesson; onDone: () => void }) {
   const r = lesson.read!
-  return <><h2>읽고 찾기</h2><div className="split"><article className="paper"><h3>{r.title}</h3><p lang="en">{r.text}</p></article>
+  return <><h2>읽고 찾기</h2><div className="split"><article className="paper"><h3>{r.title}</h3><p lang={course.html}><Say text={r.text} /></p></article>
     <Choice quiz={r.quiz} onPick={ok => score('R', ok)} onNext={onDone} /></div></>
 }
 
@@ -251,18 +269,18 @@ export function Mission({ lesson, onDone }: { lesson: Lesson; onDone: () => void
   }
   return <>
     <h2>실전 과제</h2>
-    <p className="cue">{m.ko}</p>
+    <p className="cue"><Note text={m.ko} /></p>
     {!open ? <>
-      {mic ? <Speak text={text} setText={setText} /> : <textarea className="field" lang="en" aria-label="영어 답변" rows={4} placeholder="영어로 쓰거나, 소리 내어 말한 뒤 아래에서 비교하세요" value={text} onChange={e => setText(e.target.value)} spellCheck={false} />}
+      {mic ? <Speak text={text} setText={setText} /> : <textarea className="field" lang={course.html} aria-label={course.name + ' 답변'} rows={4} placeholder={course.name + '로 쓰거나, 소리 내어 말한 뒤 아래에서 비교하세요'} value={text} onChange={e => setText(e.target.value)} spellCheck={false} />}
       {canListen && <p className="links"><button type="button" className="ghost" onClick={() => setMic(!mic)}>{mic ? '글로 쓰기' : '마이크로 말하기'}</button></p>}
       <Next focus={false} onClick={() => { if (!words(text).length) setSpokenOnly(true); setOpen(true) }}>{words(text).length ? '예시와 비교하기' : '말했어요. 예시와 비교하기'}</Next>
     </> : <div className="split">
       <div>
-        {words(text).length > 0 && <label className="mine"><small>내 답 (고쳐 써도 됩니다)</small><textarea className="field" lang="en" rows={3} value={text} onChange={e => setText(e.target.value)} spellCheck={false} /></label>}
-        <div className="card"><small>예시 답안</small><p className="phrase small" lang="en">{m.sample}</p><Sound voice="f" text={missionClip(lesson)} label="예시 듣기" /></div>
+        {words(text).length > 0 && <label className="mine"><small>내 답 (고쳐 써도 됩니다)</small><textarea className="field" lang={course.html} rows={3} value={text} onChange={e => setText(e.target.value)} spellCheck={false} /></label>}
+        <div className="card"><small>예시 답안</small><p className="phrase small" lang={course.html}><Say text={m.sample} /></p><Sound voice="f" text={missionClip(lesson)} label="예시 듣기" /></div>
       </div>
       <fieldset className="checks"><legend>처음 답에 들어 있던 것을 표시하세요</legend>
-        {m.checks.map((c, i) => <label key={c}><input type="checkbox" checked={ticks[i]} onChange={() => setTicks(ticks.map((t, k) => k === i ? !t : t))} /><span>{c}</span></label>)}</fieldset>
+        {m.checks.map((c, i) => <label key={c}><input type="checkbox" checked={ticks[i]} onChange={() => setTicks(ticks.map((t, k) => k === i ? !t : t))} /><span><Note text={c} /></span></label>)}</fieldset>
       <Next focus={false} onClick={finish}>수업 마치기</Next>
     </div>}
   </>

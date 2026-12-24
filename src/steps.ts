@@ -19,12 +19,12 @@ export function stepsOf(l: Lesson, all: Lesson[]): Step[] {
   return steps
 }
 
-/** 오늘 이어서 할 수업: 하다 만 수업 → 시작 위치 이후 첫 미완료 → 처음부터 첫 미완료 */
+/** 오늘 이어서 할 수업(all은 한 과정의 수업): 하다 만 수업 → 시작 위치 이후 첫 미완료 → 처음부터 첫 미완료 */
 export function nextLesson(doc: Doc, all: Lesson[]): Lesson | undefined {
   const open = all.filter(l => !doc.lessons[l.id]?.done)
   const half = open.filter(l => (doc.lessons[l.id]?.step ?? 0) > 0).sort((a, b) => doc.lessons[b.id].at - doc.lessons[a.id].at)[0]
   if (half) return half
-  const start = Math.max(0, all.findIndex(l => l.id === doc.settings.start))
+  const start = Math.max(0, all.findIndex(l => l.id === doc.settings.start || l.id === doc.settings.startZh))
   return open.find(l => all.indexOf(l) >= start) ?? open[0]
 }
 export const reviewCap = (goal: number) => goal === 10 ? 4 : goal === 20 ? 8 : 12

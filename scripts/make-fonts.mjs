@@ -4,16 +4,17 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import subsetFont from 'subset-font'
 
-const files = ['index.html', 'src/content/year.json', ...readdirSync('src').filter(f => /\.tsx?$/.test(f)).map(f => 'src/' + f), ...readdirSync('src/content').filter(f => f.endsWith('.txt')).map(f => 'src/content/' + f)]
+const files = ['index.html', 'src/content/year.json', ...readdirSync('src').filter(f => /\.tsx?$/.test(f)).map(f => 'src/' + f), ...['src/content', 'src/content/zh'].flatMap(d => readdirSync(d).filter(f => /\.(txt|ts)$/.test(f)).map(f => d + '/' + f))]
 const ascii = Array.from({ length: 95 }, (_, i) => String.fromCharCode(32 + i)).join('')
-const chars = [...new Set(files.map(f => readFileSync(f, 'utf8')).join('') + ascii + '·…‘’“”–—~×')].filter(c => c >= ' ').sort().join('')
+const chars = [...new Set(files.map(f => readFileSync(f, 'utf8')).join('') + ascii + '·…‘’“”–—~×')].filter(c => c >= ' ' && !/[\u3007\u4e00-\u9fff]/.test(c)).sort().join('') // 한자는 기기의 중국어 글꼴로 보인다
 const cache = join(tmpdir(), 'haru-fonts'); mkdirSync(cache, { recursive: true })
-for (const [name, path, options] of [
-  ['jua', 'jua/Jua-Regular.ttf', {}], ['gowundodum', 'gowundodum/GowunDodum-Regular.ttf', {}], ['nunito', 'nunito/Nunito%5Bwght%5D.ttf', { variationAxes: { wght: { min: 500, max: 900 } } }]
+for (const [name, path, { only = chars, ...options }] of [
+  ['jua', 'jua/Jua-Regular.ttf', {}], ['gowundodum', 'gowundodum/GowunDodum-Regular.ttf', {}], ['nunito', 'nunito/Nunito%5Bwght%5D.ttf', { variationAxes: { wght: { min: 500, max: 900 } } }],
+  ['pinyin', 'mplusrounded1c/MPLUSRounded1c-Medium.ttf', { only: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ '·-āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüĀÁǍÀĒÉĚÈŌÓǑÒ" }] // 병음 전용
 ]) {
   const local = join(cache, name + '.ttf')
   if (!existsSync(local)) { const r = await fetch('https://raw.githubusercontent.com/google/fonts/main/ofl/' + path); if (!r.ok) throw Error(name + ' ' + r.status); writeFileSync(local, Buffer.from(await r.arrayBuffer())) }
-  const out = await subsetFont(readFileSync(local), chars, { targetFormat: 'woff2', ...options })
+  const out = await subsetFont(readFileSync(local), only, { targetFormat: 'woff2', ...options })
   writeFileSync(`src/fonts/${name}.woff2`, out); console.log(name, Math.round(out.length / 1024) + 'KB')
 }
 writeFileSync('src/fonts/chars.txt', chars)

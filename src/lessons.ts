@@ -1,11 +1,22 @@
-import { parseWeek, type Lesson, type Phrase } from './course'
-import outline from './content/year.json'
+import { parseWeek, textsOf, type Lang, type Lesson, type Phrase } from './course'
+import { lang } from './lang'
 
-const files = import.meta.glob<string>('./content/w*.txt', { eager: true, query: '?raw', import: 'default' })
-export const weeks = Object.entries(files)
-  .map(([path, text]) => parseWeek(text, Number(/w(\d+)\.txt$/.exec(path)![1])))
-  .sort((a, b) => a.week - b.week)
-export const lessons: Lesson[] = weeks.flatMap(w => w.lessons)
-export const lessonById = new Map(lessons.map(l => [l.id, l]))
-export const phraseById = new Map<string, Phrase>(lessons.flatMap(l => l.phrases.map(p => [p.id, p] as const)))
-export const plan = (outline as string[][]).map((r, i) => ({ week: i + 1, unit: r[1], goal: r[2], input: r[3], output: r[4], check: r[5] }))
+type Source = { files: Record<string, string>; outline?: string[][]; pinyin: string }
+export function build({ files, outline, pinyin }: Source, lang: Lang) {
+  const weeks = Object.entries(files)
+    .map(([path, text]) => { const week = Number(/w(\d+)\.txt$/.exec(path)![1]); return parseWeek(text, week, lang) })
+    .sort((a, b) => a.week - b.week)
+  const lessons: Lesson[] = weeks.flatMap(w => w.lessons)
+  const lines = pinyin.trim().split(/\r?\n/)
+  return {
+    weeks, lessons,
+    lessonById: new Map(lessons.map(l => [l.id, l])),
+    phraseById: new Map<string, Phrase>(lessons.flatMap(l => l.phrases.map(p => [p.id, p] as const))),
+    plan: outline ? outline.map((r, i) => ({ week: i + 1, unit: r[1], goal: r[2], output: r[4] })) : weeks.map(w => ({ week: w.week, unit: w.unit, goal: w.title, output: w.about })),
+    /** 문장 → 한자마다의 병음. 영어 과정에서는 비어 있다. */
+    pinyin: new Map(pinyin ? textsOf(lessons).map((t, i) => [t, (lines[i] ?? '').split(' ')] as const) : [])
+  }
+}
+// 배우는 과정의 본문만 내려받는다
+const source: Source = lang === 'zh' ? (await import('./content/zh/index')).default : (await import('./content/en')).default
+export const { weeks, lessons, lessonById, phraseById, plan, pinyin } = build(source, lang)

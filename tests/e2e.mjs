@@ -12,6 +12,9 @@ import { clipsOf, parseWeek } from '../src/course.ts'
 const out = process.env.E2E_OUT ?? join(tmpdir(), 'haru-e2e'), dist = join(out, 'dist'), shots = join(out, 'shots')
 mkdirSync(shots, { recursive: true })
 const lessons = Array.from({ length: 52 }, (_, i) => i + 1).flatMap(w => parseWeek(readFileSync(`src/content/w${w}.txt`, 'utf8'), w).lessons)
+const china = Array.from({ length: 52 }, (_, i) => i + 1).flatMap(w => parseWeek(readFileSync(`src/content/zh/w${w}.txt`, 'utf8'), w, 'zh').lessons)
+/** 병음을 뺀 글자만 읽는다 */
+const plain = loc => loc.evaluate(e => { const c = e.cloneNode(true); c.querySelectorAll('rt').forEach(x => x.remove()); return c.textContent })
 
 // ── 모의 Supabase: 로그인, 본인 행만 조회, 버전이 맞을 때만 갱신 ──
 const rows = new Map()
@@ -73,13 +76,17 @@ async function finishLesson(page, lesson, { miss = [], snap = '', until = 99 } =
     if (h === '대화 듣기') {
       await click(page, '소리 없이 대본으로 보기'); await page.locator('.option', { hasText: lesson.quiz.options[0] }).click(); await click(page, '계속', true)
     } else if (h === '새 표현') {
-      const en = await page.locator('.stage .phrase').textContent()
+      const en = await plain(page.locator('.stage .phrase')), p = lesson.phrases.find(p => p.en === en)
       await click(page, '문장 만들어 보기')
-      for (const w of en.replace(/[.,!?]/g, '').split(' ')) await page.locator('.tiles .tile:not([disabled])').getByText(w, { exact: true }).first().click()
+      if (snap) { await fits(page, '단어 놓기'); await shot(page, `${snap}-${String(n).padStart(2, '0')}-tiles`) }
+      for (const w of p.words.map(w => w.replace(/[.,!?，。？！：“”]/g, '')).filter(Boolean)) {
+        const tiles = await page.locator('.tiles .tile:not([disabled])').all()
+        for (const x of tiles) if (await plain(x) === w) { await x.click(); break }
+      }
       await click(page, '계속', true)
-    } else if (/바꿔 말해|영어로 말해 보세요|한 번 더/.test(h)) {
+    } else if (/바꿔 말해|로 말해 보세요|한 번 더/.test(h)) {
       const cue = await page.locator('.cue').textContent()
-      const p = lessons.flatMap(l => l.phrases).find(p => p.swapKo === cue || p.ko === cue)
+      const p = (lesson.id[0] === 'z' ? china : lessons).flatMap(l => l.phrases).find(p => p.swapKo === cue || p.ko === cue)
       await page.locator('input.field').fill(miss.includes(p.id) ? 'banana' : p.swapKo === cue ? p.swapEn : p.en); await page.keyboard.press('Enter')
       await page.locator('.result').waitFor(); await click(page, '계속', true)
     } else if (h === '역할극') {
@@ -216,6 +223,37 @@ const scenarios = {
     await click(pc.page, '로그아웃'); await pc.page.getByLabel('이메일').waitFor(); assert.deepEqual((await stored(pc.page)).lessons, {})
     await login(pc.page, 'b@test'); await saved(pc.page); assert.deepEqual(rows.get('b@test').progress.lessons, {}); assert.equal(rows.get('a@test').progress.lessons.w1d1.step, 1)
     await phone.ctx.close(); await pc.ctx.close()
+  },
+  async 중국어과정() {
+    const { page, ctx } = await open({ viewport: { width: 320, height: 640 } })
+    // 영어를 조금 배운 뒤 중국어로 바꿔도 서로의 기록이 섞이지 않는다
+    await page.goto(base + '#/learn/w1d1'); await finishLesson(page, lessons[0], { until: 2 }); await page.goto(base + '#/')
+    await shot(page, 'switch-en'); await click(page, '하루 중국어'); await page.getByRole('heading', { name: '바로 쓰는 중국어' }).waitFor()
+    assert.equal(await page.title(), '하루 중국어'); await fits(page, '중국어 첫 화면'); await shot(page, 'zh-welcome')
+    await click(page, '처음부터 시작하기'); await finishLesson(page, china[0], { snap: 'zh1' })
+    let d = await stored(page)
+    assert.ok(d.lessons.z1d1.done); assert.equal(d.lessons.w1d1.step, 2); assert.equal(d.settings.startZh, 'z1d1'); assert.deepEqual(Object.keys(d.cards), ['z1d1p1', 'z1d1p2', 'z1d1p3'])
+    // 병음으로 답해도 맞고, 틀린 글자에는 밑줄이 그어진다
+    await page.goto(base + '#/learn/z1d2'); await finishLesson(page, china[1], { until: 4 })
+    await page.locator('input.field').fill('wo yao zhe ge sha la'); await page.keyboard.press('Enter'); await page.getByText('맞았어요!').waitFor(); await click(page, '계속', true)
+    await page.locator('input.field').fill('可以给我一点水吗'); await page.keyboard.press('Enter'); await page.locator('.result u').first().waitFor(); assert.equal(await plain(page.locator('.result u').first()), '面包'); await shot(page, 'zh-marked')
+    for (const id of ['z3d4', 'z21d7', 'z44d4', 'z52d7']) { await page.goto(base + '#/learn/' + id); await finishLesson(page, china.find(l => l.id === id), { snap: id }) }
+    for (const p of ['', 'course', 'sounds', 'review', 'growth', 'settings', 'placement']) { await page.goto(base + '#/' + p); await page.waitForTimeout(80); await fits(page, 'zh ' + p); await shot(page, 'zh-page-' + p) }
+    await page.goto(base + '#/settings'); await click(page, '숨기기'); await page.goto(base + '#/review'); assert.equal(await page.locator('rt').first().isVisible(), false)
+    // 새로고침해도 과정이 유지되고, 다른 과정의 주소를 열면 그 과정으로 바뀐다
+    await page.reload(); assert.equal(await page.title(), '하루 중국어')
+    await page.goto(base + '#/learn/w1d1'); await page.waitForFunction(() => document.title === '하루 영어'); await page.getByRole('heading', { name: '새 표현' }).waitFor()
+    d = await stored(page); assert.equal(d.lessons.w1d1.step, 2); assert.ok(d.lessons.z1d1.done)
+    // 화면 크기와 글자 확대
+    await page.goto(base + '#/'); await click(page, '하루 중국어'); await page.waitForFunction(() => document.title === '하루 중국어'); await page.locator('h1').waitFor()
+    for (const width of [375, 768, 860, 1024, 1920]) { await page.setViewportSize({ width, height: 800 }); for (const p of ['', 'course', 'sounds', 'learn/z1d4']) { await page.goto(base + '#/' + p); await page.waitForTimeout(60); await fits(page, `zh ${p} ${width}`) } }
+    await page.goto(base + '#/'); await page.waitForTimeout(80); await shot(page, 'zh-pc')
+    await page.setViewportSize({ width: 375, height: 740 }); await page.emulateMedia({ colorScheme: 'dark' }); await page.goto(base + '#/learn/z1d5'); await page.waitForTimeout(80); await shot(page, 'zh-dark')
+    await page.addStyleTag({ content: 'html{font-size:200%}' })
+    for (const p of ['', 'course', 'sounds', 'learn/z1d4']) { await page.goto(base + '#/' + p); await page.waitForTimeout(60); await fits(page, `zh ${p} 글자 200%`) }
+    await page.goto(base + '#/'); await page.waitForTimeout(60); await shot(page, 'zh-200')
+    const small = await page.evaluate(() => [...document.querySelectorAll('button')].filter(b => b.offsetHeight < 48).map(b => b.textContent)); assert.deepEqual(small, [])
+    await ctx.close()
   },
   async 이전버전과진단과화면() {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } }), page = await ctx.newPage(); page.setDefaultTimeout(8000)

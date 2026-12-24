@@ -1,10 +1,12 @@
-// 수업 텍스트(src/content/w*.txt)를 구조화한다. 앱, 음원 생성, 검수 테스트가 같은 파서를 쓴다.
+// 수업 텍스트(영어 src/content/w*.txt, 중국어 src/content/zh/w*.txt)를 구조화한다. 앱, 음원 생성, 검수 테스트가 같은 파서를 쓴다.
+// en, swapEn에는 배우는 언어의 문장이 들어간다. 중국어 표현은 원본에서 단어마다 띄어 쓰고 words에 나눠 담는다.
+export type Lang = 'en' | 'zh'
 export type Voice = 'f' | 'm'
 export type Line = { who: 'A' | 'B'; en: string; ko: string }
 export type Quiz = { q: string; options: string[] } // options[0]이 정답이며 화면에서 섞는다
 export type Phrase = {
   id: string; en: string; ko: string; note: string
-  swapKo: string; swapEn: string; alts: string[]
+  swapKo: string; swapEn: string; alts: string[]; words: string[]
 }
 export type Lesson = {
   id: string; week: number; day: number; title: string; scene: string
@@ -14,7 +16,13 @@ export type Lesson = {
 }
 export type Week = { week: number; title: string; unit: string; about: string; lessons: Lesson[] }
 
-export function parseWeek(source: string, week: number): Week {
+/** 수업 번호 앞 글자. 두 과정의 기록이 한 문서에서 섞이지 않게 한다. */
+export const prefix: Record<Lang, string> = { en: 'w', zh: 'z' }
+const joinZh = (s: string) => s.replace(/ (?=[^A-Za-z0-9])|(?<=[^A-Za-z0-9]) /g, '')
+/** 병음을 붙일 한자 목록 */
+export const hanOf = (s: string) => s.match(/[\u4e00-\u9fff〇]/g) ?? []
+
+export function parseWeek(source: string, week: number, lang: Lang = 'en'): Week {
   const out: Week = { week, title: '', unit: '', about: '', lessons: [] }
   let lesson: Lesson | undefined
   source.split(/\r?\n/).forEach((raw, i) => {
@@ -28,7 +36,7 @@ export function parseWeek(source: string, week: number): Week {
     if (tag === '#') {
       need(2)
       const day = out.lessons.length + 1
-      lesson = { id: `w${week}d${day}`, week, day, title: f[0], scene: f[1], lines: [], quiz: { q: '', options: [] }, phrases: [], mission: { ko: '', checks: [], sample: '' } }
+      lesson = { id: `${prefix[lang]}${week}d${day}`, week, day, title: f[0], scene: f[1], lines: [], quiz: { q: '', options: [] }, phrases: [], mission: { ko: '', checks: [], sample: '' } }
       out.lessons.push(lesson)
       return
     }
@@ -38,7 +46,7 @@ export function parseWeek(source: string, week: number): Week {
     else if (tag === 'P') {
       need(5)
       lesson.phrases.push({
-        id: `${lesson.id}p${lesson.phrases.length + 1}`, en: f[0], ko: f[1], note: f[2], swapKo: f[3], swapEn: f[4],
+        id: `${lesson.id}p${lesson.phrases.length + 1}`, en: lang === 'zh' ? joinZh(f[0]) : f[0], words: f[0].split(' '), ko: f[1], note: f[2], swapKo: f[3], swapEn: f[4],
         alts: (f[5] ?? '').split(';').map(s => s.trim()).filter(Boolean)
       })
     }
@@ -61,6 +69,11 @@ export function clipsOf(l: Lesson): [Voice, string][] {
   ]
 }
 export const missionClip = (l: Lesson) => spoken(l.mission.sample)
+
+/** 병음이 필요한 중국어 문장. 이 순서대로 pinyin.txt에 한 줄씩 저장한다. */
+export const textsOf = (lessons: Lesson[]) => [...new Set(lessons.flatMap(l => [
+  ...l.lines.map(x => x.en), ...l.phrases.flatMap(p => [p.en, p.swapEn, ...p.alts]), ...(l.read ? [l.read.text] : []), l.mission.sample
+]))]
 
 /** 문장이 바뀌면 파일 이름도 바뀌어 예전 음원이 재생되지 않는다. (cyrb53) */
 export function clipName(voice: Voice, text: string) {

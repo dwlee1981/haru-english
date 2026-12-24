@@ -1,3 +1,4 @@
+import { course, lang } from './lang'
 import { clipName, clipsOf, type Lesson, type Voice } from './course'
 
 const blobs = new Map<string, string>() // 이름 → blob URL
@@ -59,14 +60,15 @@ export async function play(voice: Voice, text: string, slow = false): Promise<Pl
     player.play().catch(e => done((e as Error).name === 'NotAllowedError' || (e as Error).name === 'AbortError' ? 'stopped' : 'error'))
   })
 }
-// 음원을 받을 수 없을 때는 기기에 내장된 영어 음성을 쓴다
+// 음원을 받을 수 없을 때는 기기에 내장된 음성을 쓴다
 function speak(text: string, slow: boolean): Promise<Played> {
-  if (!('speechSynthesis' in window) || !speechSynthesis.getVoices().some(v => v.lang.startsWith('en'))) return Promise.resolve('error')
+  const native = lang === 'zh' ? /^(zh|cmn)/ : /^en/
+  if (!('speechSynthesis' in window) || !speechSynthesis.getVoices().some(v => native.test(v.lang))) return Promise.resolve('error')
   return new Promise(resolve => {
     finish = resolve
     const done = (r: Played) => { if (finish === resolve) { finish = null; resolve(r) } }
     const u = new SpeechSynthesisUtterance(text)
-    u.lang = 'en-US'; u.rate = slow ? 0.65 : 0.9
+    u.lang = course.tag; u.rate = slow ? 0.65 : 0.9
     u.onend = () => done('end'); u.onerror = () => done('error')
     speechSynthesis.speak(u)
   })
@@ -86,7 +88,7 @@ export const canListen = !!Recognition
 export function listen(onText: (t: string) => void, onDone: (error?: string) => void) {
   stop()
   const r = new Recognition!()
-  r.lang = 'en-US'; r.interimResults = true; r.maxAlternatives = 1
+  r.lang = course.tag; r.interimResults = true; r.maxAlternatives = 1
   let error: string | undefined
   r.onresult = e => onText(Array.from(e.results).map(x => x[0].transcript).join(' ').trim())
   r.onerror = e => { error = e.error }

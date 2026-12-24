@@ -1,12 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { unlock } from './audio'
 import type { Lesson } from './course'
-import { dayTotal, dueCards, learn, review, today, type Result } from './doc'
+import { dueCards, learn, review, today, type Result } from './doc'
+import { course, lang } from './lang'
+import { prefix } from './course'
 import { lessonById, lessons, phraseById, weeks } from './lessons'
 import { nextLesson, reviewCap, stepsOf, type Step } from './steps'
 import { Learn, Listen, Mission, Player, Read, Recall, Role, useTalk } from './steps-ui'
-import { getDoc, setSettings, tally, update, useDoc } from './store'
-import { Choice, Face, Icon, minutes, Next, Sound } from './ui'
+import { getDoc, setSettings, tally, totalOf, update, useDoc } from './store'
+import { Choice, Face, Icon, minutes, Next, Say, Sound } from './ui'
 
 export const go = (path: string) => { location.hash = path }
 
@@ -52,7 +54,7 @@ const Cheer = () => <div className="cheer"><Face who="A" talk /><Face who="B" ta
 function Shell({ title, tone, value, total, children }: { title: string; tone: Tone; value: number; total: number; children: React.ReactNode }) {
   useClock()
   const doc = useDoc()
-  const goal = doc.settings.goal * 60, spent = dayTotal(doc, today()).s
+  const goal = doc.settings.goal * 60, spent = totalOf(doc, today()).s
   const reached = useRef(spent >= goal), [toast, setToast] = useState(false)
   useEffect(() => { if (!reached.current && spent >= goal) { reached.current = true; setToast(true) } }, [spent, goal])
   useEffect(() => { scrollTo(0, 0) }, [value])
@@ -76,7 +78,7 @@ function Run({ lesson }: { lesson: Lesson }) {
   const steps = stepsOf(lesson, lessons)
   const [i, setI] = useState(() => { const s = getDoc().lessons[lesson.id]; return Math.min(s?.step ?? 0, steps.length - 1) })
   const [over, setOver] = useState(false)
-  const base = useRef(dayTotal(getDoc(), today()))
+  const base = useRef(totalOf(getDoc(), today()))
   if (over) return <Finish lesson={lesson} before={base.current.s} />
   const step = steps[i]
   function next() {
@@ -102,13 +104,14 @@ function Run({ lesson }: { lesson: Lesson }) {
 
 function Finish({ lesson, before }: { lesson: Lesson; before: number }) {
   const doc = useDoc()
-  const t = dayTotal(doc, today()), next = nextLesson(doc, lessons)
-  const tomorrow = Object.values(doc.cards).filter(c => c.due > today()).sort((a, b) => a.due.localeCompare(b.due))[0]?.due
-  const count = Object.values(doc.cards).filter(c => c.due === tomorrow).length
+  const t = totalOf(doc, today()), next = nextLesson(doc, lessons)
+  const mine = Object.entries(doc.cards).filter(([id]) => phraseById.has(id)).map(([, c]) => c)
+  const tomorrow = mine.filter(c => c.due > today()).sort((a, b) => a.due.localeCompare(b.due))[0]?.due
+  const count = mine.filter(c => c.due === tomorrow).length
   return <Ground tone="sun"><main className="stage finish"><Cheer />
     <h2>{lesson.title} 완료</h2>
     <p className="scene">이번에 {minutes(Math.max(0, t.s - before))}, 오늘 모두 {minutes(t.s)} 학습했어요.</p>
-    {lesson.phrases.length > 0 && <ul className="learned">{lesson.phrases.map(p => <li key={p.id}><Sound voice="m" text={p.en} label={p.en + ' 듣기'} /><span><b lang="en">{p.en}</b><small>{p.ko}</small></span></li>)}</ul>}
+    {lesson.phrases.length > 0 && <ul className="learned">{lesson.phrases.map(p => <li key={p.id}><Sound voice="m" text={p.en} label={p.en + ' 듣기'} /><span><b lang={course.html}><Say text={p.en} /></b><small>{p.ko}</small></span></li>)}</ul>}
     {tomorrow && <p className="note">다음 복습은 {Number(tomorrow.slice(5, 7))}월 {Number(tomorrow.slice(8))}일, {count}개예요. 잊을 즈음 다시 물어볼게요.</p>}
     <div className="dock two">{next && <button type="button" onClick={() => go('/learn/' + next.id)}>다음 수업 하기</button>}<button type="button" className="primary" onClick={() => go('/')}>오늘은 여기까지</button></div>
   </main></Ground>
@@ -129,7 +132,7 @@ export function ReviewSession({ then }: { then?: string }) {
   }
   const phrase = phraseById.get(item.id)!
   return <Shell title="복습" tone="pink" value={i} total={queue.length}>
-    <Recall phrase={phrase} swap={item.streak % 2 === 1} title={item.again ? '한 번 더 해 볼까요?' : '영어로 말해 보세요'} onDone={r => {
+    <Recall phrase={phrase} swap={item.streak % 2 === 1} title={item.again ? '한 번 더 해 볼까요?' : course.name + '로 말해 보세요'} onDone={r => {
       if (!item.again) {
         update(d => d.cards[item.id] ? { ...d, cards: { ...d.cards, [item.id]: review(d.cards[item.id], r) } } : d)
         tally(t => { t.rev++ })
@@ -143,7 +146,7 @@ export function ReviewSession({ then }: { then?: string }) {
 // ── 시작 위치 찾기 ────────────────────────────────────────
 type Probe = { week: number; lesson: Lesson; kind: 'listen' | 'say'; phrase?: number }
 const probes: Probe[] = [1, 3, 5, 8, 12, 17, 22, 28, 34, 40].filter(w => w <= weeks.length).flatMap(week => {
-  const l = lessonById.get(`w${week}d6`)!, m = lessonById.get(`w${week}d3`)!
+  const l = lessonById.get(`${prefix[lang]}${week}d6`)!, m = lessonById.get(`${prefix[lang]}${week}d3`)!
   return [{ week, lesson: l, kind: 'listen' as const }, { week, lesson: m, kind: 'say' as const, phrase: 1 }]
 })
 export function Placement() {
@@ -156,7 +159,7 @@ export function Placement() {
       <p className="scene">듣기 {L}/{n}, 표현 고르기 {S}/{n}. 말하기와 쓰기는 수업을 하면서 확인합니다.</p>
       <div className="card"><b>{start.title}</b><p>{start.about}</p></div>
       <p className="note">가벼운 확인이라 정확한 등급은 아니에요. 어렵거나 쉬우면 ‘과정’에서 언제든 다른 수업을 고르세요.</p>
-      <div className="dock two"><button type="button" onClick={() => { setSettings({ start: 'w1d1' }); go('/') }}>1주차부터 할래요</button><button type="button" className="primary" onClick={() => { setSettings({ start: `w${level}d1` }); go('/') }}>{level}주차로 시작</button></div></main></Ground>
+      <div className="dock two"><button type="button" onClick={() => { setSettings({ [course.start]: course.first }); go('/') }}>1주차부터 할래요</button><button type="button" className="primary" onClick={() => { setSettings({ [course.start]: `${prefix[lang]}${level}d1` }); go('/') }}>{level}주차로 시작</button></div></main></Ground>
   }
   if (!p) return <Ground tone="sky"><main className="stage"><Cheer /><h2>나에게 맞는 시작 위치 찾기</h2><p>짧은 대화를 듣고 상황에 맞는 말을 고릅니다. 점점 어려워지며, 막히면 거기서 끝나요. 길어도 7분쯤 걸립니다.</p>
     <Next onClick={() => { unlock(); setI(0) }}>시작하기</Next><p className="links"><button type="button" className="ghost" onClick={() => go('/')}>나중에 하기</button></p></main></Ground>
@@ -176,10 +179,10 @@ function Question({ p, onNext }: { p: Probe; onNext: (ok: boolean) => void }) {
   const [ok, setOk] = useState<boolean | null>(null)
   const talk = useTalk(p.lesson)
   const ph = p.lesson.phrases, target = ph[p.phrase ?? 0]
-  const quiz = useRef(p.kind === 'listen' ? p.lesson.quiz : { q: `“${target.ko}”를 영어로 하면?`, options: [target.en, ...ph.filter(x => x !== target).map(x => x.en)] }).current
+  const quiz = useRef(p.kind === 'listen' ? p.lesson.quiz : { q: `“${target.ko}”를 ${course.name}로 하면?`, options: [target.en, ...ph.filter(x => x !== target).map(x => x.en)] }).current
   return <><h2>{p.kind === 'listen' ? '듣고 답하세요' : '알맞은 말을 고르세요'}</h2>
     <p className="scene">{p.lesson.scene}</p>
     {p.kind === 'listen' && <Player {...talk} lesson={p.lesson} />}
-    <Choice quiz={quiz} lang={p.kind === 'say' ? 'en' : undefined} onPick={setOk} onNext={() => onNext(!!ok)} />
+    <Choice quiz={quiz} lang={p.kind === 'say' ? course.html : undefined} onPick={setOk} onNext={() => onNext(!!ok)} />
     {ok === null && <p className="links"><button type="button" className="ghost" onClick={() => onNext(false)}>모르겠어요</button></p>}</>
 }

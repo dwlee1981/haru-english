@@ -10,6 +10,8 @@
     "e2e": "node tests/e2e.mjs",
     "fonts": "node scripts/make-fonts.mjs",
     "audio": "node scripts/make-audio.mjs",
+    "pinyin": "node scripts/make-pinyin.mjs",
+    "audio:zh": "python scripts/make-audio-zh.py",
     "deploy": "npm test && npm run build && wrangler deploy"
   },
   "keywords": [],
