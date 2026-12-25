@@ -6,6 +6,7 @@ import ja from '../src/content/ja/index'
 import { cells, sounds as jaSounds } from '../src/content/ja/sounds'
 import zh from '../src/content/zh/index'
 import { sounds } from '../src/content/zh/sounds'
+import { cardsOf, extraClips, levels } from '../src/extra'
 import { check, similarity } from '../src/grade'
 import { missing as missingJa } from '../src/grade-ja'
 import { missing, spell } from '../src/grade-zh'
@@ -13,7 +14,7 @@ import { bitsOf, kanji, romaji, sound } from '../src/kana'
 import { build } from '../src/lessons'
 import { stepsOf } from '../src/steps'
 
-const { lessons, plan, weeks } = build(en, 'en'), china = build(zh, 'zh'), japan = build(ja, 'ja')
+const english = build(en, 'en'), { lessons, plan, weeks } = english, china = build(zh, 'zh'), japan = build(ja, 'ja')
 
 test('주차와 수업 수가 과정표와 맞는다', () => {
   expect(plan).toHaveLength(52)
@@ -133,6 +134,42 @@ test('일본어 읽기가 원문과 맞고 모든 한자에 붙는다', () => {
   for (const c of cells) expect(romaji(c), c).toMatch(/^[a-z]+$/)
   for (const [t, r] of jaSounds.flatMap(s => s.list)) if (!kanji.test(t) && !r.includes(' ')) expect(romaji(t)).toBe(r)
 })
+test.each([['en', english], ['zh', china], ['ja', japan]] as const)('%s 문형·단어·소리 구별 자료', (lang, c) => {
+  expect(c.notes).toHaveLength(30); expect(c.topics).toHaveLength(12); expect(c.pairSets).toHaveLength(8)
+  for (const level of levels) { expect(c.notes.filter(n => n.level === level)).toHaveLength(10); expect(c.topics.filter(t => t.level === level)).toHaveLength(4) }
+  const ok = (a: string, t: string[]) => check(a, t, false, lang, c.pinyin), foreign = (t: string) => expect(t, '배우는 말에 한글이 섞임').not.toMatch(/[가-힣]/)
+  for (const n of c.notes) {
+    expect(new Set(n.quiz.options).size, n.title).toBe(3)
+    expect(n.trap && n.about && n.pattern).toBeTruthy()
+    for (const e of n.examples) {
+      foreign(e.en); expect(e.ko).toMatch(/[가-힣]/)
+      for (const a of [e.en, ...e.alts]) expect(ok(a, [e.en, ...e.alts]), a).toBe('right')
+      // 단어 조각을 이으면 원래 문장이 되고, 조각이 너무 많거나 적지 않다
+      expect(e.words.join('').replace(/ /g, '')).toBe(e.en.replace(/ /g, '')); expect(e.words.length, e.en).toBeGreaterThanOrEqual(2); expect(e.words.length, e.en).toBeLessThanOrEqual(13)
+    }
+    expect(ok(n.card.en, [n.card.swapEn]), n.title).not.toBe('right')
+  }
+  for (const t of c.topics) {
+    expect(t.words).toHaveLength(10); expect(new Set(t.words.map(w => w.ko)).size, t.title).toBe(10)
+    for (const w of t.words) {
+      foreign(w.en + w.swapEn); expect(w.swapKo).toMatch(/[가-힣]/)
+      // 예문에 그 단어가 들어 있어야 한다(활용한 모양은 앞부분으로 확인)
+      expect(w.swapEn.toLowerCase(), w.en).toContain(w.en.toLowerCase().slice(0, lang === 'en' ? Math.max(3, w.en.length - 2) : lang === 'ja' ? Math.max(1, w.en.length - 1) : lang === 'zh' && w.en !== '请假' ? w.en.length : 1))
+    }
+  }
+  const words = c.topics.flatMap(t => t.words.map(w => w.en)); expect(words.filter((w, i) => words.indexOf(w) !== i)).toEqual([])
+  for (const s of c.pairSets) {
+    expect(s.pairs).toHaveLength(5)
+    for (const [a, b] of s.pairs) { expect(a.text).not.toBe(b.text); if (lang === 'zh') { expect(a.reading).not.toBe(b.reading); for (const x of [a, b]) expect(x.reading.split(' ')).toHaveLength(hanOf(x.text).length) } if (lang === 'ja' && !kanji.test(a.text)) for (const x of [a, b]) expect(romaji(x.text)).toBe(x.reading) }
+  }
+  // 복습 카드는 번호로 찾을 수 있고 수업 표현과 번호가 겹치지 않는다
+  const cards = cardsOf(c); expect(cards).toHaveLength(150); for (const p of cards) expect(c.phraseById.get(p.id)).toBe(p)
+  expect(c.phraseById.size).toBe(c.lessons.flatMap(l => l.phrases).length + 150)
+  for (const t of c.pinyin.size ? cards.flatMap(p => [p.en, p.swapEn]) : []) expect(c.pinyin.has(t), t).toBe(true)
+})
+test('Cloudflare 무료 요금제의 파일 수 한도(20,000개)에 여유가 있다', () => {
+  expect(readdirSync('public/audio').length).toBeLessThan(19000)
+})
 test('같은 표현을 두 번 가르치지 않는다', () => {
   const all = lessons.flatMap(l => l.phrases.map(p => p.en.toLowerCase().replace(/[.!?]$/, '')))
   expect(all.filter((p, i) => all.indexOf(p) !== i)).toEqual([])
@@ -147,7 +184,7 @@ test('본문과 화면의 모든 글자가 내장 글꼴에 있다', () => {
   expect([...new Set(text)].filter(c => /[가-힣\u00e0-\u01dc]/.test(c) && !has.has(c))).toEqual([])
 })
 test('모든 문장에 음원이 있고 쓰지 않는 음원이 없다', () => {
-  const clips = [...lessons, ...china.lessons, ...japan.lessons].flatMap((l: Lesson) => clipsOf(l)).concat([...sounds, ...jaSounds].flatMap(s => s.list.map(([w]) => ['f', w] as ['f', string])), cells.map(c => ['f', c] as ['f', string]))
+  const clips = [...lessons, ...china.lessons, ...japan.lessons].flatMap((l: Lesson) => clipsOf(l)).concat([english, china, japan].flatMap(extraClips), [...sounds, ...jaSounds].flatMap(s => s.list.map(([w]) => ['f', w] as ['f', string])), cells.map(c => ['f', c] as ['f', string]))
   const need = new Set(clips.map(([v, t]) => clipName(v, t) + '.mp3'))
   expect([...need].filter(f => !existsSync('public/audio/' + f))).toEqual([])
   expect(readdirSync('public/audio').filter(f => !need.has(f))).toEqual([])

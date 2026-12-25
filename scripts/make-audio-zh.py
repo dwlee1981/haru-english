@@ -53,7 +53,7 @@ def mp3(x, rate):
 
 if __name__ == '__main__':
     shard, shards = map(int, (sys.argv[1] if len(sys.argv) > 1 else '0/1').split('/'))
-    jobs = json.loads(subprocess.run(['node', os.path.join(ROOT, 'scripts', 'clips-zh.mjs')], capture_output=True, check=True).stdout)
+    jobs = json.loads(subprocess.run(['node', os.path.join(ROOT, 'scripts', 'clips.mjs'), 'zh'], capture_output=True, check=True).stdout)
     todo = [j for i, j in enumerate(jobs) if i % shards == shard and not os.path.exists(os.path.join(OUT, j[0] + '.mp3'))]
     print(f'전체 {len(jobs)}개, 이번 작업 {len(todo)}개', flush=True)
     if todo:

@@ -27,7 +27,8 @@ export const emptyDoc = (epoch = 0): Doc => ({
 
 // ── 복습 규칙 ──────────────────────────────────────────────
 export type Result = 'ok' | 'hint' | 'miss'
-const gaps = [1, 3, 7, 14, 30, 60]
+/** 기억할수록 약 2.5배씩 늘어나는 간격(일) */
+export const gaps = [1, 3, 8, 20, 50, 120, 240]
 export function learn(old: Card | undefined, result: Result, now = Date.now()): Card {
   const date = today(now)
   // 이미 배운 표현을 수업에서 다시 본 경우, 틀렸을 때만 일정을 당긴다.
@@ -41,8 +42,8 @@ export function review(old: Card, result: Result, now = Date.now()): Card {
     const streak = old.streak + 1
     return { due: addDays(date, gaps[Math.min(streak, gaps.length - 1)]), streak, miss: false, at: now }
   }
-  // 힌트를 봤다면 한 단계만 낮추고, 틀렸다면 처음부터 다시 쌓는다.
-  return { due: addDays(date, 1), streak: result === 'hint' ? Math.max(0, old.streak - 1) : 0, miss: result === 'miss', at: now }
+  // 힌트를 봤다면 한 단계, 틀렸다면 절반을 낮춘다. 오래 기억한 표현은 다시 익히는 것도 빨라 처음으로 되돌리지 않는다.
+  return { due: addDays(date, 1), streak: result === 'hint' ? Math.max(0, old.streak - 1) : old.streak >> 1, miss: result === 'miss', at: now }
 }
 export const dueCards = (doc: Doc, date = today()) => Object.entries(doc.cards)
   .filter(([, c]) => c.due <= date)

@@ -1,7 +1,7 @@
 """일본어 음원 점검. 받아쓴 결과를 읽기로 바꿔 수업의 읽기와 비교한다. 앱 실행이나 배포에는 필요 없다.
 
 pip install sherpa-onnx numpy miniaudio pyopenjtalk-plus
-SENSE_VOICE_DIR=<sense-voice 폴더> python scripts/check-audio-ja.py [묶음/전체]          모델 주소는 check-audio-zh.py에 있다
+SENSE_VOICE_DIR=<sense-voice 폴더> python scripts/check-audio-ja.py [new] [묶음/전체]          모델 주소는 check-audio-zh.py에 있다
 """
 import difflib, json, os, re, subprocess, sys
 import miniaudio, numpy as np, pyopenjtalk, sherpa_onnx
@@ -27,9 +27,16 @@ def readings():
     return out
 
 
+def fresh(jobs):
+    """아직 커밋하지 않은 음원만 고른다"""
+    old = set(subprocess.run(['git', '-C', ROOT, 'ls-files', 'public/audio'], capture_output=True, text=True, check=True).stdout.split())
+    return [j for j in jobs if f'public/audio/{j[0]}.mp3' not in old]
+
+
 if __name__ == '__main__':
-    shard, shards = map(int, (sys.argv[1] if len(sys.argv) > 1 else '0/1').split('/'))
-    jobs = json.loads(subprocess.run(['node', os.path.join(ROOT, 'scripts', 'clips-ja.mjs')], capture_output=True, check=True).stdout)[shard::shards]
+    shard, shards = map(int, next((a for a in sys.argv if re.fullmatch(r'\d+/\d+', a)), '0/1').split('/'))
+    jobs = json.loads(subprocess.run(['node', os.path.join(ROOT, 'scripts', 'clips.mjs'), 'ja'], capture_output=True, check=True).stdout)
+    jobs = (fresh(jobs) if 'new' in sys.argv else jobs)[shard::shards]
     yomi = readings(); differ = 0
     for name, voice, text in jobs:
         a = miniaudio.decode(open(os.path.join(ROOT, 'public/audio', name + '.mp3'), 'rb').read(), output_format=miniaudio.SampleFormat.FLOAT32, nchannels=1)

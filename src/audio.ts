@@ -49,12 +49,15 @@ export async function play(voice: Voice, text: string, slow = false): Promise<Pl
     try { src = await fetchClip(voice, text) } catch { return mine === ticket ? speak(text, slow) : 'stopped' }
     if (mine !== ticket) return 'stopped'
   }
+  return start(src, slow)
+}
+function start(src: string, slow: boolean): Promise<Played> {
   return new Promise(resolve => {
     finish = resolve
     const done = (r: Played) => { if (finish === resolve) { finish = null; resolve(r) } }
     player.onended = () => done('end')
     player.onerror = () => done('error')
-    player.src = src!
+    player.src = src
     player.defaultPlaybackRate = player.playbackRate = slow ? 0.75 : 1
     // 자동 재생이 막힌 경우는 오류가 아니다. 버튼을 누르면 재생된다.
     player.play().catch(e => done((e as Error).name === 'NotAllowedError' || (e as Error).name === 'AbortError' ? 'stopped' : 'error'))
@@ -96,3 +99,20 @@ export function listen(onText: (t: string) => void, onDone: (error?: string) => 
   try { r.start() } catch { onDone('start') }
   return { stop: () => r.stop(), abort: () => { r.onend = null; r.onresult = null; r.abort() } }
 }
+
+// ── 내 목소리 녹음. 기기의 메모리에만 두고 어디에도 보내지 않는다 ──
+export const canRecord = typeof MediaRecorder !== 'undefined' && !!navigator.mediaDevices?.getUserMedia
+export async function record() {
+  stop()
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: true }), parts: Blob[] = []
+  const free = () => stream.getTracks().forEach(t => t.stop())
+  try {
+    const r = new MediaRecorder(stream)
+    r.ondataavailable = e => { if (e.data.size) parts.push(e.data) }
+    const ended = new Promise<void>(ok => { r.onstop = () => { free(); ok() } })
+    r.start()
+    const end = () => { if (r.state !== 'inactive') r.stop() }
+    return { finish: async () => { end(); await ended; return URL.createObjectURL(new Blob(parts, { type: r.mimeType })) }, cancel: end }
+  } catch (e) { free(); throw e }
+}
+export const playOwn = (url: string) => { stop(); return start(url, false) }

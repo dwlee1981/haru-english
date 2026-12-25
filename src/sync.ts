@@ -29,6 +29,8 @@ export function sync(): Promise<void> {
   running = run().finally(() => { running = null; if (again) { again = false; void sync() } })
   return running
 }
+/** 이 탭이 마지막으로 서버와 맞춘 상태. 서버의 버전이 그대로면 기록 전체를 다시 내려받지 않는다. */
+let known: { user: string; revision: number; text: string } | null = null
 async function run() {
   let email = state.email
   try {
@@ -43,6 +45,20 @@ async function run() {
     const owner = localStorage.getItem(OWNER)
     if (owner && owner !== user) clearLocal()
     localStorage.setItem(OWNER, user)
+    const mine = getDoc(), text = stable(mine)
+    if (known?.user === user) {
+      if (known.text === text) {
+        const { data, error } = await db.from('study_backups').select('revision').eq('owner', user).maybeSingle()
+        if (error) throw error
+        if (data?.revision === known.revision) { set({ phase: 'ok', email, at: Date.now() }); return }
+      } else {
+        const revision = known.revision + 1
+        const saved = await db.from('study_backups').update({ progress: mine, revision }).eq('owner', user).eq('revision', known.revision).select('revision')
+        if (saved.error) throw saved.error
+        if (saved.data.length) { known = { user, revision, text }; set({ phase: 'ok', email, at: Date.now() }); return }
+      }
+    }
+    // 처음이거나 그 사이 다른 기기가 저장했다면 기록 전체를 받아 합친다
     for (let tries = 0; tries < 4; tries++) {
       const { data, error } = await db.from('study_backups').select('revision,progress').eq('owner', user).maybeSingle()
       if (error) throw error
@@ -50,12 +66,13 @@ async function run() {
       if (data && !remote) throw Error('서버의 기록 형식을 읽을 수 없습니다. 앱을 새로고침해 최신 버전인지 확인하세요.')
       const next = remote ? merge(getDoc(), remote) : getDoc()
       absorb(next)
-      if (data && stable(next) === stable(data.progress)) { set({ phase: 'ok', email, at: Date.now() }); return }
+      const merged = stable(next)
+      if (data && merged === stable(data.progress)) { known = { user, revision: data.revision, text: merged }; set({ phase: 'ok', email, at: Date.now() }); return }
       const row = { progress: next, revision: (data?.revision ?? 0) + 1 }
       const saved = data
         ? await db.from('study_backups').update(row).eq('owner', user).eq('revision', data.revision).select('revision')
         : await db.from('study_backups').insert({ ...row, owner: user }).select('revision')
-      if (!saved.error && saved.data?.length) { set({ phase: 'ok', email, at: Date.now() }); return }
+      if (!saved.error && saved.data?.length) { known = { user, revision: row.revision, text: merged }; set({ phase: 'ok', email, at: Date.now() }); return }
       // 그 사이 다른 기기가 저장했다면(버전 불일치·중복 생성) 다시 읽어 합친다
       if (saved.error && saved.error.code !== '23505') throw saved.error
     }
@@ -67,14 +84,15 @@ async function run() {
   }
 }
 
+// 학습 중에는 몇 초마다 기록이 바뀐다. 1분에 한 번으로 모아 보내고, 수업을 나가거나 화면을 가리면 바로 보낸다.
+const EVERY = 60000
 let timer = 0
+const flush = () => { clearTimeout(timer); timer = 0; void sync() }
 export function startSync() {
   if (!configured) return
-  onLocalChange(() => {
-    if (!signedIn()) return
-    clearTimeout(timer); timer = window.setTimeout(sync, 5000)
-  })
-  document.addEventListener('visibilitychange', () => { if (signedIn()) { clearTimeout(timer); void sync() } })
+  onLocalChange(() => { if (signedIn() && !timer) timer = window.setTimeout(flush, EVERY) })
+  addEventListener('hashchange', () => { if (timer) { clearTimeout(timer); timer = window.setTimeout(flush, 800) } })
+  document.addEventListener('visibilitychange', () => { if (signedIn()) flush() })
   addEventListener('online', () => { if (signedIn()) void sync() })
   if (signedIn() || /access_token|code=|type=recovery/.test(location.hash + location.search)) void sync()
 }
@@ -110,7 +128,7 @@ export async function setPassword(password: string) {
 export async function signOut(force = false) {
   await sync()
   if (state.phase !== 'ok' && !force) return false // 아직 서버에 없는 기록이 있을 수 있다
-  clearTimeout(timer)
+  clearTimeout(timer); timer = 0; known = null
   const c = await connect()
   await c.auth.signOut({ scope: 'local' })
   localStorage.removeItem(OWNER)

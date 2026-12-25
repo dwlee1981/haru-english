@@ -1,0 +1,143 @@
+T 초급 | 집과 물건
+V key | 열쇠 | I can't find my key. | 열쇠를 못 찾겠어요.
+V towel | 수건 | I need a clean towel. | 깨끗한 수건이 필요해요.
+V blanket | 담요 | This blanket is warm. | 이 담요는 따뜻해요.
+V drawer | 서랍 | The scissors are in the drawer. | 가위는 서랍 안에 있어요.
+V mirror | 거울 | Look in the mirror. | 거울을 보세요.
+V trash | 쓰레기 | Can you take out the trash? | 쓰레기 좀 내다 버려 줄래요? | garbage
+V stairs | 계단 | Be careful on the stairs. | 계단 조심하세요.
+V ceiling | 천장 | The ceiling is very high. | 천장이 아주 높아요.
+V plug | 플러그 | Please pull out the plug. | 플러그를 뽑아 주세요.
+V roommate | 함께 사는 친구 | My roommate is quiet. | 제 룸메이트는 조용해요.
+
+T 초급 | 음식과 맛
+V salty | 짠 | The soup is too salty. | 국이 너무 짜요.
+V sour | 신 | Lemons are sour. | 레몬은 시어요.
+V bitter | 쓴 | This coffee tastes bitter. | 이 커피는 써요.
+V fresh | 신선한 | The fish is fresh today. | 오늘 생선이 신선해요.
+V vegetable | 채소 | Eat more vegetables. | 채소를 더 드세요.
+V beef | 소고기 | I don't eat beef. | 저는 소고기를 안 먹어요.
+V leftovers | 남은 음식 | We had leftovers for lunch. | 점심으로 남은 음식을 먹었어요.
+V recipe | 요리법 | Can you send me the recipe? | 요리법 좀 보내 줄래요?
+V boil | 끓이다 | Boil the water first. | 먼저 물을 끓이세요.
+V full | 배부른 | I'm full, thank you. | 배불러요, 고마워요.
+
+T 초급 | 시간과 날씨
+V weekend | 주말 | Have a good weekend. | 주말 잘 보내세요.
+V calendar | 달력 | It's on my calendar. | 제 달력에 적어 뒀어요.
+V early | 이른, 일찍 | I woke up early. | 일찍 일어났어요.
+V already | 벌써 | It's already dark. | 벌써 어두워요.
+V humid | 습한 | Summer here is hot and humid. | 여기 여름은 덥고 습해요.
+V cloudy | 흐린 | It's cloudy this morning. | 오늘 아침은 흐려요.
+V windy | 바람 부는 | It's too windy to walk. | 바람이 너무 불어서 걷기 힘들어요.
+V temperature | 온도, 기온 | The temperature dropped at night. | 밤에 기온이 떨어졌어요.
+V season | 계절 | Spring is my favorite season. | 봄은 제가 가장 좋아하는 계절이에요.
+V umbrella | 우산 | Take an umbrella with you. | 우산 가져가세요.
+
+T 초급 | 몸과 건강
+V headache | 두통 | I have a headache. | 머리가 아파요.
+V fever | 열 | Do you have a fever? | 열이 있어요?
+V cough | 기침 | I can't stop my cough. | 기침이 멈추지 않아요.
+V throat | 목구멍 | My throat hurts. | 목이 아파요.
+V shoulder | 어깨 | My shoulder is stiff. | 어깨가 뻐근해요.
+V medicine | 약 | Take this medicine after meals. | 식사 후에 이 약을 드세요.
+V allergy | 알레르기 | I have a nut allergy. | 저는 견과류 알레르기가 있어요.
+V exercise | 운동하다 | I exercise three times a week. | 일주일에 세 번 운동해요. | work out
+V healthy | 건강한 | She looks healthy. | 그녀는 건강해 보여요.
+V appointment | 진료 예약 | I have a dental appointment. | 치과 예약이 있어요.
+
+T 중급 | 교통과 길
+V transfer | 갈아타다 | Transfer to Line 2 here. | 여기서 2호선으로 갈아타세요. | change
+V platform | 승강장 | Which platform is it? | 몇 번 승강장이에요?
+V intersection | 교차로 | Turn right at the intersection. | 교차로에서 우회전하세요.
+V traffic | 교통량 | The traffic is terrible today. | 오늘 차가 너무 막혀요.
+V fare | 교통 요금 | The bus fare went up. | 버스 요금이 올랐어요.
+V detour | 우회로 | We had to take a detour. | 돌아가야 했어요.
+V pedestrian | 보행자 | This street is for pedestrians only. | 이 길은 보행자 전용이에요.
+V delay | 지연 | There is a two-hour delay. | 두 시간 지연되고 있어요.
+V shortcut | 지름길 | I know a shortcut. | 제가 지름길을 알아요.
+V commute | 통근하다 | I commute by subway. | 저는 지하철로 통근해요.
+
+T 중급 | 쇼핑과 돈
+V receipt | 영수증 | Keep the receipt, just in case. | 혹시 모르니 영수증을 보관하세요.
+V refund | 환불 | I'd like a refund, please. | 환불받고 싶어요.
+V discount | 할인 | Is there a student discount? | 학생 할인이 있나요?
+V warranty | 품질 보증 | It has a one-year warranty. | 1년 보증이 돼요.
+V expense | 비용, 지출 | We need to cut our expenses. | 지출을 줄여야 해요.
+V budget | 예산 | It's over my budget. | 제 예산을 넘어요.
+V afford | 살 여유가 되다 | I can't afford a new car. | 새 차를 살 여유가 없어요.
+V owe | 빚지다 | How much do I owe you? | 제가 얼마를 드리면 되죠?
+V out of stock | 품절인 | That size is out of stock. | 그 치수는 품절이에요. | sold out
+V worth | ~할 가치가 있는 | It's worth the price. | 그 값을 해요.
+
+T 중급 | 감정과 성격
+V nervous | 긴장한 | I'm nervous about the interview. | 면접 때문에 긴장돼요.
+V disappointed | 실망한 | I was disappointed with the result. | 결과에 실망했어요.
+V embarrassed | 창피한 | I was so embarrassed. | 정말 창피했어요.
+V jealous | 질투하는 | He's jealous of his brother. | 그는 형을 질투해요.
+V relieved | 안도한 | I'm relieved to hear that. | 그 말을 들으니 안심이 돼요.
+V stubborn | 고집 센 | My father is stubborn. | 저희 아버지는 고집이 세요.
+V outgoing | 사교적인 | She's friendly and outgoing. | 그녀는 다정하고 사교적이에요.
+V reliable | 믿을 만한 | He's a reliable friend. | 그는 믿을 만한 친구예요.
+V patient | 참을성 있는 | Please be patient with me. | 조금만 참고 기다려 주세요.
+V annoying | 짜증 나게 하는 | That noise is annoying. | 저 소리 짜증 나요.
+
+T 중급 | 일과 회사
+V deadline | 마감 | We missed the deadline. | 우리는 마감을 놓쳤어요.
+V colleague | 동료 | A colleague helped me. | 동료가 도와줬어요. | coworker
+V promotion | 승진 | She got a promotion. | 그녀는 승진했어요.
+V resign | 사임하다 | He decided to resign. | 그는 사임하기로 했어요.
+V salary | 월급, 연봉 | The salary is good. | 급여가 좋아요.
+V shift | 교대 근무 | I'm on the night shift. | 저는 야간 근무예요.
+V agenda | 회의 안건 | What's on the agenda? | 안건이 뭐예요?
+V attach | 첨부하다 | I forgot to attach the file. | 파일 첨부하는 걸 잊었어요.
+V urgent | 긴급한 | Is it urgent? | 급한 일인가요?
+V in charge of | ~을 맡은 | I'm in charge of sales. | 저는 영업을 맡고 있어요. | responsible for
+
+T 고급 | 뉴스와 사회
+V policy | 정책 | The new policy starts in March. | 새 정책은 3월에 시작돼요.
+V inequality | 불평등 | Inequality is growing in many countries. | 많은 나라에서 불평등이 커지고 있어요.
+V unemployment | 실업 | Unemployment has fallen slightly. | 실업률이 조금 내렸어요.
+V aging | 고령화하는 | We live in an aging society. | 우리는 고령화 사회에 살고 있어요.
+V welfare | 복지 | They want better child welfare. | 그들은 더 나은 아동 복지를 원해요.
+V bias | 편견, 편향 | Every source has some bias. | 모든 출처에는 어느 정도 편향이 있어요.
+V election | 선거 | The election is next month. | 선거가 다음 달이에요.
+V witness | 목격자 | The police are looking for a witness. | 경찰이 목격자를 찾고 있어요.
+V controversial | 논란이 많은 | It's a controversial topic. | 그건 논란이 많은 주제예요.
+V diversity | 다양성 | Diversity makes a team stronger. | 다양성은 팀을 더 강하게 해요.
+
+T 고급 | 기술과 인터넷
+V privacy | 사생활, 개인 정보 | I care about my privacy. | 저는 개인 정보를 중요하게 생각해요.
+V security | 보안 | We updated our security system. | 보안 시스템을 새로 했어요.
+V feature | 기능 | What's the best feature of this app? | 이 앱의 가장 좋은 기능은 뭐예요?
+V device | 기기 | You can use it on any device. | 어느 기기에서나 쓸 수 있어요.
+V subscribe | 구독하다 | I subscribe to two newsletters. | 저는 소식지 두 개를 구독해요.
+V automate | 자동화하다 | We automated the whole process. | 우리는 전체 과정을 자동화했어요.
+V storage | 저장 공간 | My phone is out of storage. | 휴대폰 저장 공간이 꽉 찼어요.
+V glitch | 일시적 오류 | It was just a glitch. | 그냥 일시적인 오류였어요.
+V addictive | 중독성 있는 | Short videos are addictive. | 짧은 영상은 중독성이 있어요.
+V cutting-edge | 최첨단의 | They use cutting-edge technology. | 그들은 최첨단 기술을 써요.
+
+T 고급 | 환경과 자연
+V pollution | 오염 | Air pollution is a serious problem. | 대기 오염은 심각한 문제예요.
+V recycle | 재활용하다 | We recycle paper and glass. | 우리는 종이와 유리를 재활용해요.
+V drought | 가뭄 | The drought lasted three months. | 가뭄이 석 달 동안 이어졌어요.
+V flood | 홍수 | The flood damaged many homes. | 홍수로 많은 집이 피해를 입었어요.
+V extinct | 멸종한 | Many species may become extinct. | 많은 종이 멸종할지도 몰라요.
+V renewable | 재생 가능한 | We need more renewable energy. | 재생 에너지가 더 필요해요.
+V emission | 배출 | The city wants to reduce emissions. | 시는 배출량을 줄이고 싶어 해요.
+V sustainable | 지속 가능한 | Is this plan sustainable? | 이 계획은 지속 가능한가요?
+V habitat | 서식지 | The forest is a habitat for owls. | 그 숲은 올빼미의 서식지예요.
+V consequence | 결과, 영향 | Every choice has consequences. | 모든 선택에는 결과가 따라요.
+
+T 고급 | 생각과 토론
+V assumption | 가정, 추정 | That's a dangerous assumption. | 그건 위험한 가정이에요.
+V evidence | 근거, 증거 | Is there any evidence for that? | 그걸 뒷받침할 근거가 있나요?
+V perspective | 관점 | Try to see it from her perspective. | 그녀의 관점에서 봐 보세요. | point of view
+V compromise | 타협 | We finally reached a compromise. | 우리는 마침내 타협했어요.
+V persuade | 설득하다 | She persuaded me to stay. | 그녀가 저를 남도록 설득했어요. | convince
+V drawback | 단점 | The main drawback is the cost. | 가장 큰 단점은 비용이에요. | disadvantage
+V priority | 우선순위 | Safety is our top priority. | 안전이 최우선이에요.
+V emphasize | 강조하다 | I want to emphasize one point. | 한 가지를 강조하고 싶어요. | stress
+V overlook | 간과하다 | We overlooked a small detail. | 우리는 작은 부분을 놓쳤어요.
+V conclusion | 결론 | Don't jump to conclusions. | 성급하게 결론 내리지 마세요.

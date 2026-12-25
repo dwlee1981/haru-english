@@ -1,18 +1,15 @@
 // 수업 음원 생성. 사용: npm run audio  (이미 있는 파일은 건너뛴다)
 // 음성 모델 Kokoro-82M은 Apache-2.0. 최초 1회 모델을 내려받는다. 앱 실행이나 배포에는 필요 없다.
 import { createRequire } from 'node:module'
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, renameSync } from 'node:fs'
+import { existsSync, mkdirSync, writeFileSync, renameSync } from 'node:fs'
 import { availableParallelism } from 'node:os'
 import { pathToFileURL } from 'node:url'
 import { dirname, join } from 'node:path'
-import { parseWeek, clipsOf, clipName } from '../src/course.ts'
+import { source } from './clips.mjs'
 
 const root = join(import.meta.dirname, '..'), out = join(root, 'public/audio')
 const [shard, shards] = (process.argv[2] ?? '0/1').split('/').map(Number)
-const jobs = new Map()
-for (const f of readdirSync(join(root, 'src/content')).filter(f => /^w\d+\.txt$/.test(f)))
-  for (const l of parseWeek(readFileSync(join(root, 'src/content', f), 'utf8'), Number(f.match(/\d+/)[0])).lessons)
-    for (const [v, t] of clipsOf(l)) jobs.set(clipName(v, t), [v, t])
+const jobs = source('en').clips
 const todo = [...jobs].filter(([name], i) => i % shards === shard && !existsSync(join(out, name + '.mp3')))
 console.log(`전체 ${jobs.size}개, 이번 작업 ${todo.length}개`)
 if (todo.length) {

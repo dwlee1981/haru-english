@@ -1,0 +1,55 @@
+S r과 l | r은 혀끝이 입안 어디에도 닿지 않게 뒤로 당기고 입술을 살짝 오므려요. l은 혀끝을 윗니 뒤에 꼭 붙입니다.
+P right | - | 오른쪽 | light | - | 빛
+P rice | - | 쌀 | lice | - | 이(벌레)
+P road | - | 도로 | load | - | 짐
+P wrong | - | 틀린 | long | - | 긴
+P correct | - | 맞는 | collect | - | 모으다
+
+S p와 f | p는 두 입술을 붙였다 터뜨리고, f는 윗니를 아랫입술에 대고 바람을 내보내요. 한국어 'ㅍ'은 p에 가깝습니다.
+P pan | - | 프라이팬 | fan | - | 선풍기, 팬
+P pine | - | 소나무 | fine | - | 좋은
+P copy | - | 복사 | coffee | - | 커피
+P pull | - | 당기다 | full | - | 가득 찬
+P pair | - | 한 쌍 | fair | - | 공평한
+
+S b와 v | b는 두 입술을 붙였다 떼고, v는 f와 같은 입 모양으로 목을 울려요. v는 길게 끌 수 있습니다.
+P berry | - | 딸기류 열매 | very | - | 아주
+P boat | - | 배 | vote | - | 투표하다
+P best | - | 최고의 | vest | - | 조끼
+P ban | - | 금지하다 | van | - | 승합차
+P curb | - | 도로 턱 | curve | - | 곡선
+
+S s와 th | th는 혀끝을 윗니와 아랫니 사이에 살짝 내밀고 바람을 내보내요. s는 혀가 이 뒤에 숨어 있습니다.
+P sink | - | 가라앉다 | think | - | 생각하다
+P sick | - | 아픈 | thick | - | 두꺼운
+P mouse | - | 쥐 | mouth | - | 입
+P sum | - | 합계 | thumb | - | 엄지손가락
+P pass | - | 지나가다 | path | - | 오솔길
+
+S 긴 '이'와 짧은 '이' | sheep의 모음은 입을 옆으로 당겨 길고 팽팽하게, ship의 모음은 힘을 빼고 '에' 쪽으로 짧게 내요.
+P sheep | - | 양 | ship | - | 배
+P seat | - | 좌석 | sit | - | 앉다
+P feel | - | 느끼다 | fill | - | 채우다
+P sleep | - | 자다 | slip | - | 미끄러지다
+P cheap | - | 싼 | chip | - | 조각, 감자칩
+
+S '에'와 '애' | bed는 입을 조금만, bad는 턱을 확 내리고 입을 크게 벌려요. 한국어에서는 거의 같아진 소리라 따로 연습해야 합니다.
+P bed | - | 침대 | bad | - | 나쁜
+P men | - | 남자들 | man | - | 남자
+P pen | - | 펜 | pan | - | 프라이팬
+P said | - | 말했다 | sad | - | 슬픈
+P guess | - | 추측하다 | gas | - | 기체, 휘발유
+
+S '오우'와 '오' | low는 '오'에서 '우'로 입술이 움직이고, law는 턱을 내린 채 입 모양이 그대로예요.
+P low | - | 낮은 | law | - | 법
+P coat | - | 외투 | caught | - | 잡았다
+P boat | - | 배 | bought | - | 샀다
+P hole | - | 구멍 | hall | - | 복도, 강당
+P cold | - | 추운 | called | - | 전화했다
+
+S 끝소리와 모음 길이 | 끝의 g, b, d, z, v는 약하게 들려요. 대신 그 앞 모음이 더 길어지니 길이를 듣고 구별하세요.
+P back | - | 뒤, 등 | bag | - | 가방
+P cap | - | 모자 | cab | - | 택시
+P seat | - | 좌석 | seed | - | 씨앗
+P bus | - | 버스 | buzz | - | 윙윙거리는 소리
+P leaf | - | 나뭇잎 | leave | - | 떠나다

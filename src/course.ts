@@ -28,7 +28,8 @@ export const tileOf = (w: string) => {
   const t = w.replace(/^[.,!?，。？！：“”、]+|[.,!?，。？！：“”、]+$/g, '')
   return t.includes('「') && t.includes('」') ? t : t.replace(/^[「」]+|[「」]+$/g, '')
 }
-const join = (s: string) => s.replace(/ (?=[^A-Za-z0-9])|(?<=[^A-Za-z0-9]) /g, '')
+/** 단어마다 띄어 쓴 중국어·일본어를 붙여 쓴다 */
+export const joinWords = (s: string) => s.replace(/ (?=[^A-Za-z0-9])|(?<=[^A-Za-z0-9]) /g, '')
 /** 병음을 붙일 한자 목록 */
 export const hanOf = (s: string) => s.match(/[\u4e00-\u9fff〇]/g) ?? []
 
@@ -56,7 +57,7 @@ export function parseWeek(source: string, week: number, lang: Lang = 'en'): Week
     else if (tag === 'P') {
       need(5)
       lesson.phrases.push({
-        id: `${lesson.id}p${lesson.phrases.length + 1}`, en: lang === 'en' ? f[0] : join(f[0]), words: f[0].split(' '), ko: f[1], note: f[2], swapKo: f[3], swapEn: f[4],
+        id: `${lesson.id}p${lesson.phrases.length + 1}`, en: lang === 'en' ? f[0] : joinWords(f[0]), words: f[0].split(' '), ko: f[1], note: f[2], swapKo: f[3], swapEn: f[4],
         alts: (f[5] ?? '').split(';').map(s => s.trim()).filter(Boolean)
       })
     }
@@ -90,9 +91,9 @@ export function clipsOf(l: Lesson): [Voice, string][] {
 export const missionClip = (l: Lesson) => spoken(l.mission.sample)
 
 /** 읽기가 필요한 중국어·일본어 문장. 이 순서대로 pinyin.txt와 yomi.txt에 한 줄씩 저장한다. */
-export const textsOf = (lessons: Lesson[]) => [...new Set(lessons.flatMap(l => [
+export const textsOf = (lessons: Lesson[], more: string[] = []) => [...new Set([...lessons.flatMap(l => [
   ...l.lines.map(x => x.en), ...l.phrases.flatMap(p => [p.en, p.swapEn, ...p.alts]), ...(l.read ? [l.read.text] : []), l.mission.sample
-]))]
+]), ...more])]
 
 /** 문장이 바뀌면 파일 이름도 바뀌어 예전 음원이 재생되지 않는다. (cyrb53) */
 export function clipName(voice: Voice, text: string) {

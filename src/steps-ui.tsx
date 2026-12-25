@@ -2,14 +2,14 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { canListen, listen, play, stop } from './audio'
 import { tileOf, missionClip, voiceOf, type Lesson, type Line, type Phrase } from './course'
 import type { Input, Result } from './doc'
-import { bitsOf } from './kana'
+import { bitsOf, sound } from './kana'
 import { course, lang } from './lang'
 import { pinyin } from './lessons'
 import { check, missing, words, type Verdict } from './grade'
 import { setSettings, tally, useDoc } from './store'
 import { Choice, Face, Icon, Next, Note, Say, Sound } from './ui'
 
-const score = (skill: 'L' | 'R' | 'S' | 'W', ok: boolean) => tally(t => { t[skill][1]++; if (ok) t[skill][0]++ })
+export const score = (skill: 'L' | 'R' | 'S' | 'W', ok: boolean) => tally(t => { t[skill][1]++; if (ok) t[skill][0]++ })
 
 /** 표현 끝의 문장부호를 뺀다 */
 const bare = (s: string) => s.replace(/[.!?。？！]$/, '')
@@ -95,7 +95,7 @@ export function Learn({ phrase, onDone }: { phrase: Phrase; onDone: () => void }
   </>
   return <Tiles phrase={phrase} onDone={onDone} />
 }
-function Tiles({ phrase, onDone }: { phrase: Phrase; onDone: () => void }) {
+export function Tiles({ phrase, onDone }: { phrase: Phrase; onDone: () => void }) {
   const pieces = useMemo(() => {
     // 중국어와 일본어는 글자가 아니라 단어 단위로 놓는다. at은 문장 안의 위치로, 읽기를 찾는 데 쓴다.
     let end = 0
@@ -126,7 +126,14 @@ function Tiles({ phrase, onDone }: { phrase: Phrase; onDone: () => void }) {
 }
 
 /** 일본어 힌트로 보일 첫 단어의 길이 */
-const headOf = (text: string) => { const w = bitsOf(pinyin.get(text)?.[0] ?? text), len = (n: number) => w.slice(0, n).flat().reduce((n, b) => n + b.t.length, 0); return len(1) > 1 || w.length < 3 ? len(1) : len(2) }
+const headJa = (text: string) => { const w = bitsOf(pinyin.get(text)?.[0] ?? text), len = (n: number) => w.slice(0, n).flat().reduce((n, b) => n + b.t.length, 0); return len(1) > 1 || w.length < 3 ? len(1) : len(2) }
+/** 힌트로 보일 첫머리. 한 단어짜리 답은 첫 글자만 보여 답이 드러나지 않게 한다. */
+function Head({ text }: { text: string }) {
+  if (lang === 'en') { const w = text.split(' '); return <>{w.length > 2 ? w.slice(0, 2).join(' ') : w.length > 1 ? w[0] : text[0]}</> }
+  const size = bare(text).length, n = lang === 'zh' ? 2 : headJa(text)
+  if (n < size) return <Say text={text} to={n} />
+  return <>{lang === 'zh' ? text[0] : sound(bitsOf(pinyin.get(text)?.[0] ?? text)[0])[0]}</>
+}
 // ── 떠올리기: 한국어 상황만 보고 배우는 말로 답한다 ─────────────
 const modes: [Input, string][] = [['type', '쓰기'], ['speak', '말하기'], ['think', '혼자 말하기']]
 export function Recall({ phrase, swap, title, onDone }: { phrase: Phrase; swap: boolean; title: string; onDone: (r: Result) => void }) {
@@ -135,9 +142,9 @@ export function Recall({ phrase, swap, title, onDone }: { phrase: Phrase; swap: 
   return <>
     <h2>{title}</h2>
     <p className="cue"><Note text={cue} /></p>
-    {hint && <p className="hint">첫머리: <b lang={course.html}>{lang === 'zh' ? <Say text={target} to={2} /> : lang === 'ja' ? <Say text={target} to={headOf(target)} /> : target.split(' ').slice(0, 2).join(' ')} …</b></p>}
+    {hint && <p className="hint">첫머리: <b lang={course.html}><Head text={target} /> …</b></p>}
     <Answer targets={swap ? [target] : [target, ...phrase.alts]} voice={swap ? 'f' : 'm'} hint={hint} onHint={() => setHint(true)}
-      note={swap ? <>바탕 표현: <span lang={course.html}><Say text={phrase.en} /></span></> : <Note text={phrase.note} />}
+      note={swap ? <>바탕 표현: <span lang={course.html}><Say text={phrase.en} /></span></> : pinyin.has(phrase.note) ? <span lang={course.html}><Say text={phrase.note} /></span> : <Note text={phrase.note} />}
       onDone={(v, input) => {
         const ok = v === 'right'
         score(input === 'type' ? 'W' : 'S', ok && !hint)
@@ -157,12 +164,7 @@ function Answer({ targets, voice, hint, onHint, note, onDone }: {
   if (verdict) {
     const self = verdict === 'self' || verdict === 'close'
     return <>
-      {text && <p className="mine"><small>내 답</small><span lang={course.html}>{text}</span></p>}
-      <div className={'card result ' + verdict}>
-        <p role="status">{verdict === 'right' ? '맞았어요!' : verdict === 'wrong' ? '이렇게 말해요' : verdict === 'close' ? '거의 비슷해요. 표시한 부분을 비교해 보세요' : '예시와 비교해 보세요'}</p>
-        <p className="phrase" lang={course.html}>{lang !== 'en' ? <Marked target={target} answer={text && verdict !== 'right' ? text : ''} /> : (text && verdict !== 'right' ? missing(text, target) : [{ text: target, miss: false }]).map((w, i) => <span key={i}>{w.miss ? <u>{w.text}</u> : w.text} </span>)}</p>
-        <Sound voice={voice} text={target} auto label="정답 듣기" />
-      </div>
+      <Compare text={text} target={target} verdict={verdict} voice={voice} label={verdict === 'right' ? '맞았어요!' : verdict === 'wrong' ? '이렇게 말해요' : verdict === 'close' ? '거의 비슷해요. 표시한 부분을 비교해 보세요' : '예시와 비교해 보세요'} />
       <p className="note">{note}</p>
       {self ? <div className="dock two">
         <button type="button" onClick={() => onDone('wrong', mode)}>다시 볼래요</button>
@@ -183,6 +185,15 @@ function Answer({ targets, voice, hint, onHint, note, onDone }: {
       <button type="button" className="ghost" onClick={() => setVerdict('wrong')}>모르겠어요</button></p>
   </>
 }
+
+/** 내 답과 정답을 나란히 보이고, 빠졌거나 다른 곳에 밑줄을 긋는다 */
+export const Compare = ({ text, target, verdict, voice, label }: { text: string; target: string; verdict: Verdict | 'self'; voice: 'f' | 'm'; label: string }) => <>
+  {text && <p className="mine"><small>내 답</small><span lang={course.html}>{text}</span></p>}
+  <div className={'card result ' + verdict}>
+    <p role="status">{label}</p>
+    <p className="phrase" lang={course.html}>{lang !== 'en' ? <Marked target={target} answer={text && verdict !== 'right' ? text : ''} /> : (text && verdict !== 'right' ? missing(text, target) : [{ text: target, miss: false }]).map((w, i) => <span key={i}>{w.miss ? <u>{w.text}</u> : w.text} </span>)}</p>
+    <Sound voice={voice} text={target} auto label="정답 듣기" />
+  </div></>
 
 /** 중국어·일본어 정답. 답안과 다른 글자에 밑줄을 긋는다. */
 function Marked({ target, answer }: { target: string; answer: string }) {

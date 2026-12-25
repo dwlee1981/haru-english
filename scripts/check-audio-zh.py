@@ -57,9 +57,16 @@ def cut(x, at, rate):
     return np.concatenate([np.zeros(rate // 25, np.float32), y / np.abs(y).max() * .85])
 
 
+def fresh(jobs):
+    """아직 커밋하지 않은 음원만 고른다"""
+    old = set(subprocess.run(['git', '-C', make.ROOT, 'ls-files', 'public/audio'], capture_output=True, text=True, check=True).stdout.split())
+    return [j for j in jobs if f'public/audio/{j[0]}.mp3' not in old]
+
+
 if __name__ == '__main__':
     args = sys.argv[1:]; fix = 'fix' in args; shard, shards = map(int, next((a for a in args if '/' in a), '0/1').split('/'))
-    jobs = json.loads(subprocess.run(['node', os.path.join(make.ROOT, 'scripts', 'clips-zh.mjs')], capture_output=True, check=True).stdout)
+    jobs = json.loads(subprocess.run(['node', os.path.join(make.ROOT, 'scripts', 'clips.mjs'), 'zh'], capture_output=True, check=True).stdout)
+    if 'new' in args: jobs = fresh(jobs)
     if fix: jobs = [j for j in jobs if 1 < len(han(j[2])) <= 6]
     jobs = jobs[shard::shards]; tts = make.load(2) if fix else None; errors = total = changed = 0
     for name, voice, text in jobs:

@@ -1,4 +1,4 @@
-import { describe, expect, test } from 'vitest'
+import { describe, expect, test, vi } from 'vitest'
 import { addDays, bump, dayTotal, dueCards, emptyDoc, learn, merge, review, stable, tallyKey, toDoc, today, type Doc } from '../src/doc'
 import { check, missing } from '../src/grade'
 import { missing as missingJa } from '../src/grade-ja'
@@ -9,7 +9,7 @@ import ja from '../src/content/ja/index'
 import type { Track } from '../src/course'
 import zh from '../src/content/zh/index'
 import { build, lessons } from '../src/lessons'
-import { nextLesson } from '../src/steps'
+import { nextLesson, reviewDaily } from '../src/steps'
 
 const T = Date.parse('2026-12-24T03:00:00Z') // 한국 시간 24일 정오
 describe('채점', () => {
@@ -87,17 +87,18 @@ test('고른 과정은 저장되고 모르는 값은 버린다', () => {
   expect(toDoc({ v: 2, settings: { tracks: { en: 'year' } } })!.settings).not.toHaveProperty('tracks')
 })
 describe('복습 일정', () => {
-  test('첫 학습은 내일, 이후 3·7·14·30·60·60일', () => {
+  test('첫 학습은 내일, 이후 3·8·20·50·120·240·240일', () => {
     let c = learn(undefined, 'ok', T), now = T
     expect(c.due).toBe('2026-12-25')
     const gaps = []
-    for (let i = 0; i < 6; i++) { now = Date.parse(c.due + 'T03:00:00Z'); const n = review(c, 'ok', now); gaps.push((Date.parse(n.due) - Date.parse(c.due)) / 864e5); c = n }
-    expect(gaps).toEqual([3, 7, 14, 30, 60, 60])
+    for (let i = 0; i < 7; i++) { now = Date.parse(c.due + 'T03:00:00Z'); const n = review(c, 'ok', now); gaps.push((Date.parse(n.due) - Date.parse(c.due)) / 864e5); c = n }
+    expect(gaps).toEqual([3, 8, 20, 50, 120, 240, 240])
   })
-  test('힌트는 한 단계, 오답은 처음으로, 미리 연습은 그대로', () => {
+  test('힌트는 한 단계, 오답은 절반으로, 미리 연습은 그대로', () => {
     const c = { due: '2026-12-20', streak: 3, miss: false, at: 1 }
     expect(review(c, 'hint', T)).toMatchObject({ streak: 2, due: '2026-12-25', miss: false })
-    expect(review(c, 'miss', T)).toMatchObject({ streak: 0, due: '2026-12-25', miss: true })
+    expect(review(c, 'miss', T)).toMatchObject({ streak: 1, due: '2026-12-25', miss: true })
+    expect(review({ ...c, streak: 6 }, 'miss', T).streak).toBe(3)
     const early = { ...c, due: '2026-12-30' }
     expect(review(early, 'ok', T)).toBe(early)
   })
@@ -144,4 +145,52 @@ test('다음 수업: 하던 수업 → 시작 위치 이후', () => {
   d.lessons.w2d2 = { step: 2, at: 1 }; expect(nextLesson(d, lessons)!.id).toBe('w2d2')
   for (const l of lessons) d.lessons[l.id] = { step: 0, done: '2026-01-01', at: 1 }
   expect(nextLesson(d, lessons)).toBeUndefined()
+})
+
+test('매일 새 표현 3개를 배우고 85%를 떠올리면 1년 동안 복습이 거의 밀리지 않는다', () => {
+  let seed = 7
+  const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647
+  let doc = emptyDoc(), late = 0, done = 0
+  for (let day = 0; day < 364; day++) {
+    const now = T + day * 864e5, date = today(now)
+    for (const id of dueCards(doc, date).slice(0, reviewDaily(20))) {
+      late += (Date.parse(date) - Date.parse(doc.cards[id].due)) / 864e5; done++
+      const r = random()
+      doc = { ...doc, cards: { ...doc.cards, [id]: review(doc.cards[id], r < .85 ? 'ok' : r < .9 ? 'hint' : 'miss', now) } }
+    }
+    if (day % 7 < 6) for (let i = 0; i < 3; i++) doc = { ...doc, cards: { ...doc.cards, [`c${day}p${i}`]: learn(undefined, 'ok', now) } }
+  }
+  expect(dueCards(doc, today(T + 364 * 864e5)).length).toBeLessThan(60)
+  expect(late / done).toBeLessThan(1)
+})
+describe('오늘 권할 연습', async () => {
+  vi.stubGlobal('window', {})
+  const p = await import('../src/practice')
+  const done = (ids: string[], at = T): Doc['lessons'] => Object.fromEntries(ids.map(id => [id, { step: 0, done: '2026-12-24', at }]))
+  test('처음에는 초급 문형부터, 과정을 바꾸면 그 난도부터 권한다', () => {
+    const d = emptyDoc()
+    expect(p.nextNote(d)!.id).toBe('wg1'); expect(p.nextTopic(d)!.id).toBe('wv1'); expect(p.levelNow(d)).toBe('초급')
+    expect(p.nextNote({ ...d, settings: { ...d.settings, tracks: { en: 'high' } } })!.level).toBe('고급')
+    expect(p.levelNow({ ...d, settings: { ...d.settings, start: 'w20d1' } })).toBe('중급')
+  })
+  test('위 난도를 다 하면 아래 난도로 돌아오고, 모두 하면 더 권하지 않는다', () => {
+    const d = { ...emptyDoc(), settings: { ...emptyDoc().settings, tracks: { en: 'high' as Track } } }
+    expect(p.nextNote({ ...d, lessons: done(Array.from({ length: 10 }, (_, i) => 'wg' + (i + 21))) })!.id).toBe('wg1')
+    expect(p.nextNote({ ...d, lessons: done(Array.from({ length: 30 }, (_, i) => 'wg' + (i + 1))) })).toBeUndefined()
+  })
+  test('할 수 없는 연습은 권하지 않고, 날마다 종류가 바뀐다', () => {
+    const paths = (d: Doc) => new Set(Array.from({ length: 7 }, (_, i) => p.suggest(d, addDays('2026-12-24', i))!.path.split('/')[1]))
+    expect([...paths(emptyDoc())].sort()).toEqual(['note', 'pair', 'word'])
+    const learned = { ...emptyDoc(), lessons: done(['w1d1']), cards: Object.fromEntries([1, 2, 3].map(i => ['w1d1p' + i, learn(undefined, 'ok', T)])) }
+    expect([...paths(learned)].sort()).toEqual(['dictation', 'note', 'pair', 'shadow', 'word'])
+  })
+  test('약한 표현은 틀린 것부터 나온다', () => {
+    const card = (streak: number, miss: boolean) => ({ due: '2026-12-30', streak, miss, at: 1 })
+    expect(p.weakCards({ ...emptyDoc(), cards: { w1d1p1: card(0, false), w1d1p2: card(2, true), w1d1p3: card(4, false), 없는표현: card(0, true) } })).toEqual(['w1d1p2', 'w1d1p1'])
+  })
+  test('연습 기록도 수업처럼 기기 사이에서 합쳐진다', () => {
+    const a = { ...emptyDoc(), lessons: done(['wg1']) }, b = { ...emptyDoc(), lessons: done(['wv1'], T + 5) }
+    const m = toDoc(JSON.parse(JSON.stringify(merge(a, b))))!
+    expect(p.isDone(m, 'wg1') && p.isDone(m, 'wv1')).toBe(true); expect(stable(merge(b, a))).toBe(stable(merge(a, b)))
+  })
 })

@@ -1,13 +1,14 @@
 import { useRef, useState } from 'react'
 import { fetchClip } from './audio'
 import { clipsOf, tracks } from './course'
+import { extraClips } from './extra'
 import { today, type Yomi } from './doc'
 import { lang } from './lang'
-import { lessons } from './lessons'
+import { lessons, notes, pairSets, topics } from './lessons'
 import { nextLesson } from './steps'
 import { absorb, getDoc, readDoc, resetAll, setSettings, trackLessons, trackNow, useDoc } from './store'
 import { sendReset, setPassword, signIn, signOut, signUp, sync, useSync } from './sync'
-import { go } from './Session'
+import { go } from './route'
 
 export function Settings() {
   const doc = useDoc(), { settings } = doc, track = trackNow(doc), level = track === 'year' ? '' : tracks.find(([t]) => t === track)![1] + ' 과정'
@@ -28,7 +29,7 @@ export function Settings() {
   }
   async function download(near: boolean) {
     const mine = trackLessons(track), from = level ? 0 : Math.max(0, mine.indexOf(nextLesson(getDoc(), mine)!)), part = near ? mine.slice(from, from + 28) : lessons
-    const all = new Map(part.flatMap(clipsOf).map(c => [c.join('|'), c]))
+    const all = new Map([...part.flatMap(clipsOf), ...(near ? [] : extraClips({ notes, topics, pairSets }))].map(c => [c.join('|'), c]))
     let n = 0, bad = 0
     const list = [...all.values()]
     await Promise.all(Array.from({ length: 6 }, async () => {
@@ -47,7 +48,7 @@ export function Settings() {
       {lang === 'ja' && <Pick label="읽기 표시" value={settings.yomi} options={[[undefined, '후리가나'], ['romaji', '로마자'], ['none', '숨기기']] as [Yomi | undefined, string][]} onChange={yomi => setSettings({ yomi })} />}
       <button type="button" onClick={() => go('/placement')}>시작 위치 다시 찾기</button></section>
     <section><h2>기록과 저장</h2>
-      <div className="row"><button type="button" onClick={() => download(true)}>{level || '다음 4주'} 음원 받기</button><button type="button" onClick={() => download(false)}>전체 받기 (약 {{ en: 76, zh: 97, ja: 94 }[lang]}MB)</button></div>
+      <div className="row"><button type="button" onClick={() => download(true)}>{level || '다음 4주'} 음원 받기</button><button type="button" onClick={() => download(false)}>전체 받기 (약 {{ en: 81, zh: 102, ja: 99 }[lang]}MB)</button></div>
       <p className="hint" role="status">{down || '미리 받아 두면 인터넷 없이도 듣고 데이터를 아낄 수 있어요. 한 번 들은 소리는 저절로 저장됩니다.'}</p>
       <div className="row"><button type="button" onClick={save}>기록 내보내기</button><button type="button" onClick={() => file.current?.click()}>기록 불러오기</button>
         <input ref={file} type="file" accept="application/json,.json" hidden onChange={e => { void restore(e.target.files?.[0]); e.target.value = '' }} /></div>

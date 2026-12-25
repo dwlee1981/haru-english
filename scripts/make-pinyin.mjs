@@ -1,11 +1,12 @@
 // 중국어 과정의 병음 생성. 사용: npm run pinyin  (중국어 수업을 고친 뒤 실행)
 // 결과는 src/content/zh/pinyin.txt에 저장하므로 앱 실행이나 배포에는 pinyin-pro가 필요 없다.
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { createRequire } from 'node:module'
-import { hanOf, parseWeek, textsOf, weekFiles } from '../src/course.ts'
+import { hanOf } from '../src/course.ts'
+import { source } from './clips.mjs'
 
-const root = join(import.meta.dirname, '..'), dir = join(root, 'src/content/zh')
+const root = join(import.meta.dirname, '..')
 const req = createRequire(join(process.env.PINYIN_DIR ?? root, 'package.json'))
 const { pinyin } = req('pinyin-pro')
 
@@ -22,7 +23,7 @@ const fix = [
   [/倒霉/g, 0, 'dǎo'], [/切一下/g, 0, 'qiē'], [/教训/g, 0, 'jiào'], [/因为/g, 1, 'wèi'], [/时候还(?=。)/g, 2, 'huán'], [/伞把/g, 1, 'bà'], [/还有空的/g, 2, 'kōng'],
   [/会计时/g, 0, 'huì'], [/不着/g, 1, 'zháo'], [/带着/g, 1, 'zhe'], [/没收/g, 0, 'méi'], [/了/g, 0, 'le'], [/不了/g, 1, 'liǎo'], [/了解(?!决)/g, 0, 'liǎo'], [/间/g, 0, 'jiān'],
   [/空房/g, 0, 'kōng'], [/空闲/g, 0, 'kòng'], [/晚上|早上|路上/g, 1, 'shang'], [/天假/g, 1, 'jià'], [/数钱/g, 0, 'shǔ'], [/朴这个姓/g, 0, 'piáo'],
-  [/(?<![本当场土外工天])地(?![方点址铁图毯板区下面球道])/g, 0, 'de'], [/儿/g, 0, 'r'], [/儿子|儿童/g, 0, 'ér'], [/[女婴幼]儿/g, 1, 'ér'], [/提供/g, 1, 'gōng'], [/不好意思/g, 3, 'si']
+  [/(?<![本当场土外工天])地(?![方点址铁图毯板区下面球道震])/g, 0, 'de'], [/儿/g, 0, 'r'], [/儿子|儿童/g, 0, 'ér'], [/[女婴幼]儿/g, 1, 'ér'], [/提供/g, 1, 'gōng'], [/不好意思/g, 3, 'si']
 ]
 // 둘째 글자를 가볍게 읽는 낱말과 겹친 동사
 const light = /谢谢|妹妹|朋友|先生|东西|学生(?!活)|名字|时候|告诉|喜欢|明白(?!天)|清楚|舒服|麻烦|关系|衣服|商量|事情(?!况)|地方|消息|干净|窗户|客气|护士|故事|生意(?!见)|主意(?!见)|合同|厉害|困难|收拾|笑话|学问(?!题)|看看|试试|想想|说说|听听|问问(?!题)|聊聊|谈谈/g
@@ -54,7 +55,6 @@ export function read(text) {
   return out.join(' ')
 }
 
-const lessons = weekFiles(readdirSync(dir)).map(w => parseWeek(readFileSync(join(dir, `w${w}.txt`), 'utf8'), w, 'zh')).flatMap(w => w.lessons)
-const texts = textsOf(lessons)
+const { texts, dir } = source('zh')
 writeFileSync(join(dir, 'pinyin.txt'), texts.map(read).join('\n') + '\n')
 console.log(`${texts.length}개 문장의 병음을 저장했습니다`)

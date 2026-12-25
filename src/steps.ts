@@ -27,4 +27,7 @@ export function nextLesson(doc: Doc, all: Lesson[]): Lesson | undefined {
   const start = Math.max(0, all.findIndex(l => [doc.settings.start, doc.settings.startZh, doc.settings.startJa].includes(l.id)))
   return open.find(l => all.indexOf(l) >= start) ?? open[0]
 }
-export const reviewCap = (goal: number) => goal === 10 ? 4 : goal === 20 ? 8 : 12
+/** 복습은 한 번에 12개씩 끊어서 한다 */
+export const reviewSet = 12
+/** 하루에 권하는 복습 수. 매일 새 표현 3개를 배우면 하루 20~27개가 돌아오므로, 20분 목표에서 거의 밀리지 않는 값이다. */
+export const reviewDaily = (goal: number) => goal === 10 ? 12 : goal === 20 ? 24 : 36
